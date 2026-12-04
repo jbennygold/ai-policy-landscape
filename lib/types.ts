@@ -247,6 +247,8 @@ export interface PodcastQuote {
 /** A newer version of a proposal, and what it changes from the tracked text. */
 export interface Revision {
   label: string;
+  /** Column heading for the earlier version. Defaults to "As introduced". */
+  beforeLabel?: string;
   /** YYYY-MM-DD the revision became public. */
   date: string;
   /** What the revision is and what the analysis rests on. */

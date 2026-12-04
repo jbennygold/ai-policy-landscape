@@ -31,7 +31,7 @@ export const frontierFamily: Family = {
   subtitle:
     "Ten proposals built on one design, and how they differ on who checks, who can stop a model, and what states keep",
   intro: [
-    "The most common design for frontier-model regulation began as a California transparency law and now runs through two state laws that adopted it, a House discussion draft, an introduced House bill, an unpublished Senate draft, two industry proposals, California's plan to rebuild SB 53 around state supervision, and a bipartisan House outline. Every member shares the same skeleton: covered developers write and follow a safety framework, publish a report when they release a new model, and report critical safety incidents on a short clock. Catastrophic risk is typically defined by a casualty-or-damage threshold: more than 50 deaths or $1 billion from a single incident in SB 53, the FRONTIER Act, and Anthropic's text.",
+    "The most common design for frontier-model regulation began as a California transparency law and now runs through two state laws that adopted it, a House discussion draft, an introduced House bill, an unpublished Senate draft, two industry proposals, California's plan to rebuild SB 53 around state supervision, and a bipartisan House discussion draft. Every member shares the same skeleton: covered developers write and follow a safety framework, publish a report when they release a new model, and report critical safety incidents on a short clock. Catastrophic risk is typically defined by a casualty-or-damage threshold: more than 50 deaths or $1 billion from a single incident in SB 53, the FRONTIER Act, and Anthropic's text.",
     "What changes from one version to the next is what is built on top of that skeleton. Read in order, the table shows three additions: someone outside the developer checking its claims, someone able to stop a model in an emergency, and, in the federal versions, preemption of exactly the state laws the design began as.",
   ],
   columns: [
@@ -70,8 +70,8 @@ export const frontierFamily: Family = {
     {
       slug: "ca-sb53",
       cells: {
-        form: "State law, in force",
-        coverage: "Large frontier developers above $500M in revenue",
+        form: "State law, in force since Jan 1, 2026",
+        coverage: "Frontier developers above 10^26 operations; frameworks and penalties only above $500M in revenue",
         checks: "No one — developers describe their own risk management",
         incidents: "15 days; 24 hours if imminent harm",
         stop: "No one",
@@ -81,9 +81,9 @@ export const frontierFamily: Family = {
     {
       slug: "ny-raise",
       cells: {
-        form: "State law, in force",
-        coverage: "Frontier developers above $500M in revenue",
-        checks: "No one — published safety and security protocols",
+        form: "State law, enacted; takes effect Jan 1, 2027",
+        coverage: "Same tiers as SB 53 after the 2026 chapter amendment",
+        checks: "No one — published frontier AI frameworks, filed with a DFS oversight office",
         incidents: "72 hours",
         stop: "No one",
         preemption: "State law",
@@ -106,12 +106,12 @@ export const frontierFamily: Family = {
       slug: "gaaia",
       cells: {
         form: "House discussion draft; its frontier title became the FRONTIER Act",
-        coverage: "Large frontier developers above $500M in revenue",
-        checks: "Independent Verification Organizations, licensed by CAISI, audit developer frameworks",
-        incidents: "15 days; 24 hours if imminent",
+        coverage: "Frontier developers above 10^26 operations and $50M in revenue; frameworks and audits above $500M",
+        checks: "Independent Verification Organizations, licensed by CAISI, audit large developers' frameworks",
+        incidents: "15 days to CAISI; 24 hours to law enforcement if imminent",
         stop: "No one",
         preemption:
-          "Narrow: state laws targeting model development only, sunsetting after three years",
+          "Narrow: state laws specifically regulating model development only; lapses after three years with the rest of the frontier title",
       },
     },
     {
@@ -143,9 +143,9 @@ export const frontierFamily: Family = {
     {
       slug: "thune-klobuchar",
       cells: {
-        form: "Unpublished Senate draft; stalled",
+        form: "Unpublished Senate draft; stalled, and its Republican sponsors lose the majority in January",
         coverage: "Frontier developers (thresholds not reported)",
-        checks: "Developers test their own models and present results to Commerce",
+        checks: "Developers test their own models and present results to Commerce, reportedly for deployment approval",
         incidents: "Prompt notice of significant capability advances (incident clock not reported)",
         stop: "A federal court, on Commerce's application, for a developer that fails its risk-management obligations",
         preemption: "State catastrophic-risk laws; scope contested",
@@ -160,7 +160,7 @@ export const frontierFamily: Family = {
         checks:
           "A registered independent evaluator every 180 days, with published reports; findings are advisory",
         incidents: "15 days; 24 hours if imminent",
-        stop: "The D.C. District Court, on application by the head of Commerce, for 45 days at a time, if Commerce proves imminent risk through one of four named pathways and that nothing less restrictive would work, with the court weighing the harm an order would cause",
+        stop: "The D.C. District Court, on application by the head of Commerce, for 45 days at a time (7 days ex parte), if Commerce proves imminent risk through one of four named pathways and that nothing less restrictive would work, with the court weighing the harm an order would cause",
         preemption:
           "Disclosure, third-party evaluation, and incident reporting, for every AI developer; void if the federal requirements fall. Anthropic says it will narrow this to leave states evaluator standards and labs' shutdown capability",
       },
@@ -198,7 +198,7 @@ export const frontierFamily: Family = {
     },
     {
       slug: "cantwell",
-      note: "Same components — federal standards, independent audits, incident reporting — but the audit is a gate: no release until it confirms the standards are met. Opposes the preemption the federal members carry.",
+      note: "Same components — federal standards, independent audits, incident reporting — but the audit is a gate: no release until it confirms the standards are met. The framework is silent on preemption, though Cantwell has opposed it in the Senate draft.",
     },
     {
       slug: "ari-blueprint",
@@ -206,7 +206,7 @@ export const frontierFamily: Family = {
     },
     {
       slug: "ca-newsom-eo",
-      note: "The order that commissioned California's plan: it asked for recommendations on certified verifiers embedded in labs, independent verification of SB 53 filings, and a verified kill switch, and the plan delivered all three.",
+      note: "The order that commissioned California's plan: it asked for recommendations on four proposals — certified verifiers embedded in labs, independent verification of SB 53 filings, a verified kill switch, and loss-of-control incident reporting. The plan delivered the last three and left on-site presence to the verifiers' discretion.",
     },
     {
       slug: "rsi-safety-act",
@@ -226,7 +226,7 @@ export const frontierFamily: Family = {
     "Verification moved from absent to standard. The 2025 state laws relied on developers' own descriptions; every member from mid-2026 has someone outside the developer reviewing its claims, though the reviewers range from the developer's own testers reporting to Commerce to licensed verifiers with a substantive adequacy standard.",
     "The emergency brake arrived in mid-2026 and is placed differently in each version: with a cabinet secretary in the FRONTIER Act, with a federal judge in the Senate draft and Anthropic's text, with the Commerce Secretary in the SAFE AI Act, on CAISI's recommendation and lapsing after 72 hours unless a court extends it, alongside CAISI's own power to halt a model whose mitigations it finds inadequate, and, in California's plan, with the state itself, effective immediately and in force during review. Anthropic's version puts the burden of proof on the government, requires the least restrictive measure, and directs the court to weigh the harm an order would cause but not the harm of declining to act.",
     "Broader coverage does not mean a stricter bill. The industry-drafted Anthropic bill reaches further down (10^25 operations, a single revenue-or-spending test) than the FRONTIER Act (10^26, revenue-and-spending tiers), but the developers it adds owe only disclosure and incident reports, and its evaluators have less authority over anyone.",
-    "Federal preemption is aimed at the states where the design began. Every federal member through October displaces state transparency, auditing, and incident-reporting rules — the subjects of SB 53, RAISE, and SB 315 — while preserving child safety, deployment rules, and general state law. They differ on duration (three-year sunset in GAAIA, permanent in FRONTIER) and on reach (Anthropic's covers every AI developer, not just covered ones).",
-    "The newest members turn the checker into the government. California's plan and the SAFE AI Act, both released in November 2026, move past developer-retained verifiers: the state sets the standard and licenses verifiers with full access in California, and in SAFE a resident CAISI team examines every developer, with any private verifiers assigned, rotated, and paid from a pool rather than by the lab, and CAISI alone making the call. Both also return to a floor rather than preemption, reversing the trade the earlier federal members made — and a day later the FRONTIER Act's own 2.0 draft did the same, adding government-assigned verifiers paid from a pool, onsite verifier teams, a 10^25 threshold, and a ten-year sunset.",
+    "Federal preemption is aimed at the states where the design began. Every federal member through October displaces state transparency, auditing, and incident-reporting rules — the subjects of SB 53, RAISE, and SB 315 — while preserving child safety, deployment rules, and general state law. They differ on duration: a three-year sunset in GAAIA, permanent in FRONTIER as introduced.",
+    "The newest members turn the checker into the government. California's plan and the SAFE AI Act, both released in November 2026, move past developer-retained verifiers: the state sets the standard and licenses verifiers with full access in California, and in SAFE a resident CAISI team examines every developer, with any private verifiers assigned, rotated, and paid from a pool rather than by the lab, and CAISI alone making the call. Both also return to a floor rather than preemption, reversing the trade the earlier federal members made — and the same week the FRONTIER Act's own 2.0 draft did the same, adding government-assigned verifiers paid from a pool, onsite verifier teams, a 10^25 threshold, and a ten-year sunset.",
   ],
 };

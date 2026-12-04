@@ -29,7 +29,9 @@ export function Revisions({ proposal }: { proposal: Proposal }) {
               <thead>
                 <tr className="border-b border-stone-300 text-xs uppercase tracking-wide text-stone-500">
                   <th className="py-2 pr-4 font-medium">Area</th>
-                  <th className="py-2 pr-4 font-medium">As introduced</th>
+                  <th className="py-2 pr-4 font-medium">
+                    {r.beforeLabel ?? "As introduced"}
+                  </th>
                   <th className="py-2 font-medium">{r.label}</th>
                 </tr>
               </thead>

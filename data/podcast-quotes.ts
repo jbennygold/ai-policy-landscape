@@ -422,7 +422,7 @@ export const podcastQuotes: Partial<Record<ProposalSlug, PodcastQuote[]>> = {
     {
       quote: "Right now, our tax structure actually incentivizes laying people off to invest in AI. We put huge taxes on hiring a human or keeping a human hired. We have employment taxes. We have payroll taxes. We have requirements for benefits. And we put huge discounts on using AI.",
       speaker: "Alex Bores",
-      speakerDescription: "NY Assemblymember, congressional candidate, AI Dividend author",
+      speakerDescription: "NY Assemblymember, then a congressional candidate, AI Dividend author",
       stance: "supportive",
       podcast: "The Indicator from Planet Money",
       episode: "Should we tax AI?",

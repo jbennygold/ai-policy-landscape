@@ -77,7 +77,7 @@ export const rsiRows: RsiRow[] = [
     },
     check: {
       level: "yes",
-      text: "A resident CAISI team writes its own quarterly assessment to compare with each filing; sabotage of research is a 1-hour reportable incident",
+      text: "A resident CAISI team writes its own quarterly assessment to compare with each filing; sabotage that hits a frontier training run or pre-deployment evaluation is a 1-hour reportable incident",
     },
     stop: {
       level: "yes",
@@ -98,7 +98,7 @@ export const rsiRows: RsiRow[] = [
     },
     check: {
       level: "yes",
-      text: "Very large developers retain a licensed verifier dedicated to automated R&D risk",
+      text: "Very large developers retain an independent verifier dedicated to automated R&D risk, government-assigned once licensed capacity exists",
     },
     stop: {
       level: "yes",
@@ -111,7 +111,7 @@ export const rsiRows: RsiRow[] = [
     status: "Advocacy blueprint, Aug 6, 2026",
     measure: {
       level: "yes",
-      text: "Quarterly confidential filings on auditable measures such as compute share and review-sampling rates, a meaningful-oversight test, and 4-day material-change filings",
+      text: "Quarterly confidential filings on auditable measures such as compute share and review-sampling rates, a meaningful-oversight test, and 4-business-day material-change filings",
     },
     check: {
       level: "yes",
@@ -165,7 +165,7 @@ export const rsiRows: RsiRow[] = [
     status: "Industry blueprint, Jun 2, 2026",
     measure: {
       level: "partial",
-      text: "Mandatory severe-risk evaluations that include RSI, which it calls the defining governance challenge of the decade",
+      text: "Mandatory severe-risk evaluations that include RSI, which it says may become the defining governance challenge of the decade",
     },
     check: {
       level: "partial",
@@ -211,12 +211,12 @@ export const rsiRows: RsiRow[] = [
 ];
 
 export const rsiFootnote =
-  "Illinois SB 315 and the FRONTIER Act as introduced require reports on catastrophic risk from internal use, which reaches automated research only indirectly. SB 53, the RAISE Act, the Senate draft, Anthropic's draft bill, and the White House's actions say nothing specific about it.";
+  "California's SB 53, New York's RAISE Act, Illinois SB 315, and the FRONTIER Act as introduced require reports on catastrophic risk from internal use, including a model circumventing oversight, which reaches automated research only indirectly. The Senate draft, Anthropic's draft bill, and the White House's actions say nothing specific about it.";
 
 export const rsiObservations: string[] = [
   "Measurement is the common core. Five proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, and the RSI Safety Act — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
   "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research.",
   "Limits are rare and conditional. Only California's plan recommends a direct power to cap RSI. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. No federal text caps automation itself.",
   "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California, SAFE, FRONTIER 2.0, ARI — can halt development or internal use, not only public release, which is where automated research happens.",
-  "The industry documents name the risk but stop short of the machinery. OpenAI calls RSI the defining governance challenge and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it.",
+  "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it.",
 ];

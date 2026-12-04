@@ -17,50 +17,53 @@ export const proposals: Proposal[] = [
     summary:
       "The White House released legislative recommendations outlining a National Policy Framework for Artificial Intelligence, structured around seven pillars addressed to Congress. The framework covers child safety, community protection, intellectual property, anti-censorship, innovation, workforce, and federal preemption. It positions state regulation as the primary threat to U.S. competitiveness and frames preemption as the central legislative priority.",
     keyProvisions: [
-      "Commercially reasonable age-assurance requirements and child safety protections",
-      "Residential ratepayers must not bear increased electricity costs from data centers",
-      "Regulatory sandboxes and federal datasets made AI-ready for startups",
-      "Preemption of state AI laws that impose undue burdens on AI development",
-      "Non-regulatory workforce training and education incorporation",
+      "Commercially reasonable age-assurance requirements, and a requirement that AI platforms likely to be used by minors build features that reduce risks of sexual exploitation and self-harm",
+      "Residential ratepayers must not bear increased electricity costs from data centers, while federal permitting is streamlined so developers can build on-site and behind-the-meter power",
+      "Regulatory sandboxes, and federal datasets made AI-ready and accessible to industry and academia",
+      "No new federal rulemaking body for AI; sector-specific regulation through existing agencies",
+      "Preemption: states may not regulate AI development or penalize developers for a third party's unlawful conduct, but keep general police-power laws (child protection, fraud, consumer protection), zoning and siting of AI infrastructure, and rules for their own use of AI",
+      "National-security agencies should build capacity to understand frontier capabilities, in consultation with frontier developers",
+      "Non-regulatory workforce training, plus federal study of task-level workforce realignment and land-grant technical assistance",
       "Federal digital replica protection framework and collective licensing support",
     ],
     regulatoryPhilosophy:
-      "Light-touch, innovation-first. The framework explicitly avoids creating a new regulatory body or mandatory compliance regime for AI developers. Enforcement of existing laws, not new AI-specific mandates, is the preferred mechanism.",
+      "Light-touch, innovation-first. The framework says Congress 'should not create any new federal rulemaking body to regulate AI' and asks for no compliance regime for AI developers beyond child-safety requirements on platforms. Enforcement of existing laws and sector regulators, not new AI-specific mandates, is the preferred mechanism.",
     strengths: [
       "Protects residential ratepayers from bearing data center electricity costs, addressing a concrete consumer harm that other proposals ignore",
-      "Regulatory sandboxes and AI-ready federal datasets give startups access to compute and data resources otherwise monopolized by large incumbents",
+      "Regulatory sandboxes and AI-ready federal datasets open data resources to industry and academia rather than leaving them to large incumbents",
       "Preserves state police powers for fraud, child protection, and consumer protection, maintaining proven enforcement mechanisms",
       "Federal digital replica protection and collective licensing support address creator concerns without imposing rigid copyright mandates",
       "Clarity on preemption reduces compliance fragmentation for companies operating across multiple states",
     ],
     weaknesses: [
-      "Amounts to a regulatory blank check for the AI industry — no new mandatory obligations, no new enforcement authority, and no accountability mechanisms for harms that existing laws were never designed to address",
+      "Amounts to a regulatory blank check for the AI industry — beyond child safety, no new mandatory obligations, no new enforcement authority, and no accountability mechanisms for harms that existing laws were never designed to address",
       "Preemption of state laws strips the only governments actually regulating AI of their authority, while offering nothing meaningful in return at the federal level",
-      "Conspicuously silent on worker displacement — offering only 'non-regulatory' training suggestions while entire job categories face elimination",
+      "Offers workers only study and 'non-regulatory' training while entire job categories face elimination",
       "Defers copyright questions to courts, effectively stalling protections for creators whose work is already being used to train models without compensation",
       "The 'innovation-first' framing is indistinguishable from the lobbying position of the companies it would regulate, raising serious questions about regulatory capture",
     ],
     layers: {
       incidence: {
         frontier: "none",
-        apps: "indirect",
+        apps: "secondary",
         hyperscalers: "secondary",
         chips: "none",
       },
       base:
         "Data center electricity cost allocation; age assurance",
       note:
-        "A framework whose net effect is to remove cost rather than impose it. Preemption and regulatory sandboxes are transfers toward the frontier and app layers. The only genuine burden is on the hyperscalers, through the requirement that residential ratepayers not absorb data center electricity costs, which converts a cost the buildout currently externalizes into one the builder carries. Age assurance reaches consumer-facing apps as a compliance cost.",
+        "A framework whose net effect is to remove cost rather than impose it. Preemption and regulatory sandboxes are transfers toward the frontier and app layers. The burdens that remain fall on two layers. Hyperscalers carry the requirement that residential ratepayers not absorb data center electricity costs, which converts a cost the buildout currently externalizes into one the builder carries, though streamlined permitting for on-site power offsets some of it. Consumer-facing apps carry age assurance and the child-safety feature requirements.",
     },
     dataCenter: {
       posture: "ratepayer-only",
       addresses: [
         "electricity",
+        "siting",
       ],
       decisionMaker:
-        "Utility regulators, on cost allocation only",
+        "States and localities on siting, which the framework exempts from preemption; utility regulators on cost allocation",
       summary:
-        "Engages data centers on exactly one question: residential ratepayers must not bear increased electricity costs. Siting, water, emissions, noise, subsidies, and local authority are all left untouched, and the framework's preemption agenda cuts against the state and local rules that currently govern them.",
+        "Engages data centers on electricity and permitting: residential ratepayers must not bear increased electricity costs, and Congress should streamline federal permitting so developers can build on-site and behind-the-meter power. It expressly leaves state zoning and the placement of AI infrastructure outside preemption. Water, emissions, noise, and subsidies are not addressed.",
     },
     chartPositions: {
       "enforcement-scope": { x: 20, y: 25 },
@@ -208,14 +211,15 @@ export const proposals: Proposal[] = [
     color: "#dc2626",
     primaryFrame: "Comprehensive federal regulation",
     summary:
-      "The most comprehensive federal AI bill to date, spanning 17 titles and hundreds of pages. Despite being framed as implementing the White House's deregulatory vision, the bill contains significantly more regulatory density than the White House framework suggests. It creates multiple enforcement pathways, mandatory reporting obligations, and a risk-based evaluation program.",
+      "The most comprehensive federal AI bill to date, spanning 17 titles and hundreds of pages. Despite being framed as implementing the White House's deregulatory vision, the bill contains significantly more regulatory density than the White House framework suggests. It creates multiple enforcement pathways, mandatory reporting obligations, and a Department of Energy evaluation program that developers of systems above 10^26 operations must join before deploying. Its preemption is narrow: conflict-only clauses in individual titles, plus a general rule (Sec. 1701) that nothing in the Act preempts generally applicable state or common law that may address AI. It remains a discussion draft with no bill number.",
     keyProvisions: [
       "Duty of care requiring AI chatbot developers to exercise reasonable care in design and operation",
       "Quarterly AI-related workforce change disclosures to the Bureau of Labor Statistics",
-      "Full repeal of Section 230 of the Communications Act",
-      "Risk-based advanced AI evaluation program with penalties for non-participation",
+      "Repeal of Section 230 of the Communications Act, effective two years after enactment",
+      "Mandatory Advanced AI Evaluation Program at the Department of Energy: developers of systems trained above 10^26 operations must participate and hand over code, training data, and weights on request, may not deploy unless compliant, and face fines of at least $1 million per day",
+      "Training AI on copyrighted works without authorization is declared not to be fair use, and output that reproduces copyrighted works is infringement (Title XV)",
       "Developer and deployer liability with a federal cause of action",
-      "Federal preemption of state laws governing frontier AI risk management",
+      "Limited preemption: conflict-only clauses in some titles (state child-safety and chatbot laws may be more protective), a NO FAKES preemption of state digital-replica claims, and a general savings clause for generally applicable state and common law",
     ],
     regulatoryPhilosophy:
       "Comprehensive and interventionist, despite the deregulatory framing. The bill creates multiple enforcement pathways (FTC, state AGs, private right of action), mandatory reporting obligations, and a risk-based evaluation program. The tension between its stated purpose and its actual scope is one of its most notable features.",
@@ -223,14 +227,14 @@ export const proposals: Proposal[] = [
       "Creates a duty of care for AI chatbot developers, establishing a legal standard that does not currently exist in federal law",
       "Quarterly workforce change disclosures to BLS would generate the first systematic national data on AI-driven job displacement",
       "Multiple overlapping enforcement pathways — FTC, state AGs, and private right of action — ensure accountability cannot be blocked by a single captured regulator",
-      "Risk-based evaluation program establishes pre-deployment accountability for the most dangerous systems",
+      "The DOE evaluation program is a real pre-deployment gate: no system above 10^26 operations can be deployed unless its developer participates, backed by a $1 million-per-day minimum fine",
       "Content provenance requirements and the NO FAKES Act address deepfakes and digital replicas with specific enforceable standards",
     ],
     weaknesses: [
       "A 17-title, hundreds-of-pages bill branded as 'deregulation' is an exercise in doublespeak — the gap between its stated purpose and actual scope undermines trust in the legislative process",
       "Full repeal of Section 230 would devastate small platforms and startups while doing nothing to address AI-specific harms, a reckless giveaway to trial lawyers",
       "The bill's sheer complexity makes it a lobbyist's playground — by the time it passes committee, industry carve-outs will render the strongest provisions toothless",
-      "Aggressive federal preemption wipes out state laws that are already working, replacing democratic experimentation with a one-size-fits-all federal mandate",
+      "Declaring AI training categorically not fair use would expose every model trained on the open web to infringement claims, a result that would hand the frontier to whichever foreign labs ignore U.S. copyright",
       "Developer and deployer liability frameworks are so broadly drawn that they will chill open-source development and academic research, concentrating AI power further among deep-pocketed incumbents",
     ],
     layers: {
@@ -249,15 +253,15 @@ export const proposals: Proposal[] = [
       "enforcement-scope": { x: 80, y: 85 },
       "prevention-authority": { x: 70, y: 70 },
       "innovation-worker": { x: 45, y: 50 },
-      "preemption-obligations": { x: 85, y: 90 },
+      "preemption-obligations": { x: 85, y: 45 },
     },
   },
   {
     slug: "openai-lehane",
     name: "OpenAI / Chris Lehane Policy Position",
     shortName: "OpenAI/Lehane",
-    sponsor: "OpenAI (Chris Lehane, Sasha Baker)",
-    year: "2026",
+    sponsor: "OpenAI (Chris Lehane, Chief Global Affairs Officer)",
+    year: "2025",
     introduced: "2025-12",
     instrument: "industry",
     themes: ["frontier-safety"],
@@ -266,27 +270,26 @@ export const proposals: Proposal[] = [
     color: "#0891b2",
     primaryFrame: "Prevention-first safety",
     summary:
-      "OpenAI advocates for a specific sequencing of governance: federal framework first, state alignment second, federal incentive third. The position endorses mandatory federal testing of frontier systems using classified government capabilities before deployment. CAISI would serve as the primary evaluative institution.",
+      "In a December 2025 LinkedIn post, OpenAI's chief global affairs officer argued that frontier safety standards should be set nationally because frontier models are tested on classified systems 'which only the federal government has access to,' making federal testing a prevention approach where state laws rely on liability after harm. He offered three alternative paths to a national standard, any of which would do: federal legislation enabling CAISI testing and setting national standards for frontier safety; states voluntarily aligning their laws with federal testing, as California had begun to do; or an executive order exempting companies that take part in voluntary CAISI testing and reporting from state frontier-safety rules. 'All three of these paths get us to our North Star.' By September 2026 the position had moved to a call for mandatory national regulation.",
     keyProvisions: [
-      "Legislation requiring frontier labs to test systems using classified government capabilities",
-      "National safety standards addressing catastrophic risks and child protection",
-      "Targeted preemption contingent on a meaningful federal framework",
-      "CAISI as the primary evaluative institution for pre-deployment testing",
-      "State laws should include mechanisms recognizing federal testing satisfies state requirements",
-      "Global AI Safety Institute network for coordinated evaluation methods",
+      "Frontier safety testing should run through CAISI because only the federal government can test on classified systems",
+      "Path one: federal legislation enabling CAISI testing and setting national frontier-safety standards, leaving states free to legislate outside frontier safety",
+      "Path two: states align their requirements with federal testing, so that California and New York together form a national standard ('reverse federalism')",
+      "Path three: an executive order exempting companies in voluntary CAISI testing and reporting from state frontier-safety rules",
+      "Cites OpenAI's own voluntary testing agreement with CAISI and its published preparedness framework",
     ],
     regulatoryPhilosophy:
-      "Prevention-first with strong federal institutional capacity. OpenAI endorses a meaningful federal testing regime, not merely voluntary commitments, while arguing that only the federal government has the capabilities to implement effective pre-deployment evaluation. This positions them to the left of the White House on federal oversight while supporting preemption of state regulation.",
+      "Prevention-first, federal, and flexible about the means. The post argues that only the federal government can do pre-deployment evaluation on classified systems, so frontier safety belongs with CAISI rather than the states. It is agnostic between legislation, state alignment, and an executive order, and one of its three paths rests entirely on voluntary testing rewarded with relief from state law. This puts OpenAI to the left of the White House on federal testing capacity while seeking to displace state frontier-safety rules.",
     strengths: [
-      "Endorses mandatory federal pre-deployment testing, not just voluntary commitments — a stronger safety stance than most industry players",
+      "Makes the case for federal pre-deployment testing on classified systems, a prevention model that state liability regimes cannot offer",
       "Leveraging classified government capabilities for testing frontier systems would identify national security risks that private audits cannot",
-      "The sequenced approach — federal framework first, then state alignment — offers a coherent path out of regulatory fragmentation",
+      "Offering several routes to one national standard, including states aligning on their own, gives a practical way out of regulatory fragmentation",
       "CAISI as a cornerstone institution would create durable, non-partisan technical evaluation capacity",
-      "Global AI Safety Institute network proposal addresses the international coordination gap that most domestic proposals ignore entirely",
+      "Leaves states free to legislate on everything outside frontier safety",
     ],
     weaknesses: [
       "This is the fox designing the henhouse — an AI company writing the rules for its own industry, then positioning that as public safety leadership",
-      "Conditional preemption is a Trojan horse: once states lose regulatory authority, the 'meaningful federal framework' it depends on may never materialize or may be gutted by industry lobbying",
+      "The executive-order path is a Trojan horse: companies would trade voluntary testing for exemption from state law, so states lose authority without any federal framework ever being enacted",
       "Conspicuously silent on worker displacement, economic concentration, and distributional impacts — the issues that actually affect most Americans",
       "Classified testing creates an opaque system where the public has no way to verify that safety evaluations are rigorous or independent",
       "The position conveniently ensures that only the largest, best-resourced companies can navigate federal compliance, locking out smaller competitors and open-source alternatives",
@@ -299,16 +302,57 @@ export const proposals: Proposal[] = [
         chips: "none",
       },
       base:
-        "Frontier model developers, via mandatory pre-deployment testing",
+        "Frontier model developers, via federal pre-deployment testing",
       note:
-        "Nominally the most burdensome proposal for the frontier layer, and proposed by a member of it. Mandatory classified testing is a fixed compliance cost, which is regressive across firm size: it is an annoyance at OpenAI's scale and a barrier at a startup's. This is the layer's characteristic move — accept regulation that raises the cost of entry — and no other layer pays anything.",
+        "A burden on the frontier layer, proposed by a member of it. Federal testing is a fixed compliance cost, which is regressive across firm size: it is an annoyance at OpenAI's scale and a barrier at a startup's. This is the layer's characteristic move — accept oversight that raises the cost of entry while seeking relief from state law — and no other layer pays anything.",
     },
     chartPositions: {
       "enforcement-scope": { x: 25, y: 30 },
       "prevention-authority": { x: 80, y: 90 },
       "innovation-worker": { x: 20, y: 80 },
-      "preemption-obligations": { x: 30, y: 35 },
+      "preemption-obligations": { x: 30, y: 60 },
     },
+    revisions: [
+      {
+        label: "\"The AI policy window is open\" (September 2026)",
+        beforeLabel: "December 2025 post",
+        date: "2026-09-09",
+        status:
+          "Post by Chris Lehane on openai.com, September 9, 2026, following OpenAI's June 2026 Blueprint for a Federal Framework (a separate entry on this map).",
+        summary:
+          "Nine months later OpenAI's position is that voluntary commitments are not enough. It asks Congress for mandatory national regulation before it adjourns, backs state laws in the meantime, and says AI-accelerated research is the reason.",
+        changes: [
+          {
+            area: "Mandatory or voluntary",
+            before:
+              "Legislation enabling CAISI testing, or an executive order rewarding voluntary testing",
+            after:
+              "'Mandatory, capability-based national regulation that can evolve as the technology does,' limited to the handful of labs at the frontier",
+          },
+          {
+            area: "States",
+            before:
+              "State frontier-safety rules should align with federal testing or be displaced",
+            after:
+              "'Until Congress acts, states should continue to move to fill the vacuum and raise the bar'; endorses California's SB 813, AB 1405, SB 1119, and AB 1864",
+          },
+          {
+            area: "Recursive self-improvement",
+            before: "Not addressed",
+            after:
+              "Governments should measure AI-accelerated research, preserve meaningful human control, and set 'shared safety bars for when and how development should slow or stop'",
+          },
+          {
+            area: "Verification",
+            before: "CAISI testing on classified systems",
+            after:
+              "Common testing and independent-assessment requirements, with 'independent verification' replacing private self-governance",
+          },
+        ],
+        direction:
+          "From federal testing as an alternative to state law toward a mandatory federal floor, with the states encouraged to keep legislating until it arrives.",
+      },
+    ],
   },
   {
     slug: "openai-industrial",
@@ -324,15 +368,16 @@ export const proposals: Proposal[] = [
     color: "#10b981",
     primaryFrame: "Industrial policy and shared prosperity",
     summary:
-      "OpenAI's most expansive policy document to date, moving well beyond its earlier safety-focused position to propose a comprehensive industrial policy agenda for the transition to superintelligence. The document is organized around two pillars: building an open economy with broad participation and shared prosperity, and building a resilient society through safety systems, alignment, and governance. It proposes a Public Wealth Fund giving every citizen a stake in AI-driven growth, portable benefits decoupled from employers, adaptive safety nets with automatic triggers, a 32-hour workweek pilot, modernized taxation of capital over labor, and a global network of AI Safety Institutes. The framing explicitly invokes the Progressive Era and the New Deal as precedents for the scale of institutional response required.",
+      "OpenAI's most expansive policy document to date, moving well beyond its earlier safety-focused position to propose a comprehensive industrial policy agenda for the transition to superintelligence. The document is organized around two pillars: building an open economy with broad participation and shared prosperity, and building a resilient society through safety systems, alignment, and governance. It proposes a Public Wealth Fund giving every citizen a stake in AI-driven growth, portable benefits decoupled from employers, adaptive safety nets with automatic triggers, a 32-hour workweek pilot, modernized taxation of capital over labor, and a global network of AI Institutes. The framing explicitly invokes the Progressive Era and the New Deal as precedents for the scale of institutional response required.",
     keyProvisions: [
       "Public Wealth Fund providing every citizen a direct stake in AI-driven economic growth",
       "Adaptive safety nets that automatically scale up when displacement metrics exceed pre-defined thresholds",
       "32-hour / four-day workweek pilots with no loss in pay, converting AI efficiency gains into worker time",
       "Modernized tax base shifting from labor/payroll taxes toward capital gains, corporate income, and automated labor taxes",
       "Portable benefits (healthcare, retirement, training) decoupled from any single employer",
-      "Pre- and post-deployment auditing of frontier models for CBRN risks, with CAISI as the anchor institution",
-      "Global network of AI Safety Institutes for international information-sharing and coordinated evaluation",
+      "Says a narrow set of highly capable models that could materially advance CBRN or cyber risks may eventually need stronger controls, including pre- and post-deployment audits by a competitive market of auditors working to CAISI standards",
+      "Global network of AI Institutes for international information-sharing and coordinated evaluation",
+      "AI data centers should pay their own way on energy and generate local jobs and tax revenue",
       "Worker voice mechanisms giving employees formal input on workplace AI deployment",
     ],
     regulatoryPhilosophy:
@@ -342,13 +387,13 @@ export const proposals: Proposal[] = [
       "Adaptive safety nets with automatic triggers avoid the political paralysis of waiting for Congress to act during each wave of disruption — a genuinely novel institutional design",
       "Explicitly names OpenAI itself as a potential vector for wealth concentration, a rare instance of corporate self-awareness in a policy document",
       "The 32-hour workweek pilot and efficiency dividend proposals directly translate productivity gains into worker benefits, addressing the core 'who captures the surplus' question",
-      "International coordination through a global AI Safety Institute network addresses the governance gap that purely domestic proposals cannot reach",
+      "International coordination through a global network of AI Institutes addresses the governance gap that purely domestic proposals cannot reach",
     ],
     weaknesses: [
       "This is the single most ambitious lobbying document in history disguised as progressive policy — OpenAI is writing the rules for the entire economy while positioning itself as the public's champion",
       "The Public Wealth Fund is deliberately vague on funding: 'policymakers and AI companies should work together to determine how to best seed the Fund' is a commitment to nothing",
-      "Conspicuously avoids any mention of antitrust, corporate breakup, or structural limits on AI company power — the one intervention that would actually threaten OpenAI's market position",
-      "The document calls for 'mission-aligned corporate governance' while OpenAI itself just completed a controversial conversion from nonprofit to capped-profit, undermining its credibility as a governance model",
+      "Mentions antitrust only to ask for safe harbors so companies can share safety information without running afoul of it, and proposes no breakup or structural limit on AI company power — the one intervention that would actually threaten OpenAI's market position",
+      "The document calls for 'mission-aligned corporate governance' while OpenAI itself only months earlier completed a contested restructuring into a for-profit public benefit corporation, undermining its credibility as a governance model",
       "Every proposal that could constrain OpenAI (auditing, testing) is scoped to 'a small number of companies and the most advanced models' — conveniently the regulatory moat that protects incumbents from competition",
     ],
     layers: {
@@ -361,7 +406,7 @@ export const proposals: Proposal[] = [
       base:
         "Capital ownership, via modernized taxation of capital over labor",
       note:
-        "The document's tax proposal is the tell. A frontier lab proposing to shift the burden from labor toward capital is proposing to tax the layers that own physical assets more heavily than the one that increasingly rents them. Incidence lands on the hyperscalers and, through them, on the chip layer that sells the assets. CBRN auditing is a real but narrow frontier cost, scoped to a small number of companies and models.",
+        "The document's tax proposal is the tell. A frontier lab proposing to shift the burden from labor toward capital is proposing to tax the layers that own physical assets more heavily than the one that increasingly rents them. Incidence lands on the hyperscalers and, through them, on the chip layer that sells the assets. Audits for CBRN and cyber risk are a possible future frontier cost, scoped to a small number of companies and models.",
     },
     chartPositions: {
       "enforcement-scope": { x: 60, y: 55 },
@@ -384,7 +429,7 @@ export const proposals: Proposal[] = [
     color: "#0e7490",
     primaryFrame: "Reverse federalism + frontier safety",
     summary:
-      "OpenAI's June 2026 blueprint for federal frontier-AI governance, framed around 'democratic governance' — the principle that democratic governments, not private companies, should set the rules. It advances a three-part strategy. First, 'reverse federalism': Congress should codify the emerging consensus from state frontier-safety laws (California's SB 53, New York's RAISE Act, Illinois's SB 315) into a national framework — severe-risk evaluations (cyber, CBRN, loss-of-control, misalignment, and recursive self-improvement), public safety frameworks and transparency reports, annual third-party audits, critical-incident reporting, model-weight security, and whistleblower protections — and then preempt state laws covering the same frontier-safety risks, while leaving states authority over youth protection, energy and environment, and AI literacy. Second, build CAISI into the premier federal institution for frontier evaluation, with statutory authority, CHIPS-style hiring, classified compute, and a mandatory pre-release evaluation of the most capable models — though CAISI would only evaluate and recommend, never approve or block deployment, and developers could ship if CAISI misses a statutory deadline. Third, a whole-of-government resilience strategy: international safety coordination, compute-advantage protection via export controls, a ban on government use of unevaluated frontier systems, and biodefense and cyber investment so defense outpaces offense. Recursive self-improvement (RSI) is treated as the defining governance challenge of the decade.",
+      "OpenAI's June 2026 blueprint for federal frontier-AI governance, framed around 'democratic governance' — the principle that democratic governments, not private companies, should set the rules. It advances a three-part strategy. First, 'reverse federalism': Congress should codify the emerging consensus from state frontier-safety laws (California's SB 53, New York's RAISE Act, Illinois's SB 315) into a national framework — severe-risk evaluations (cyber, CBRN, loss-of-control, misalignment, and recursive self-improvement), public safety frameworks and transparency reports, annual third-party audits, critical-incident reporting, model-weight security, and whistleblower protections — and then preempt state laws covering the same frontier-safety risks, while leaving states authority over youth protection, energy and environment, and AI literacy. Second, build CAISI into the premier federal institution for frontier evaluation, with statutory authority, CHIPS-style hiring, classified compute, and a mandatory pre-release evaluation of the most capable models — though CAISI would only evaluate and recommend, never approve or block deployment, and developers could ship if CAISI misses a statutory deadline. Third, a whole-of-government resilience strategy: international safety coordination, compute-advantage protection via export controls, a ban on government use of unevaluated frontier systems, and biodefense and cyber investment so defense outpaces offense. It singles out recursive self-improvement (RSI) as what 'may become the defining frontier safety and governance challenge of the coming decade.' The mandatory CAISI evaluation is phased in once CAISI has the expertise and capacity, and developers must publicly disclose evaluation findings and how they responded.",
     keyProvisions: [
       "'Reverse federalism': codify the state frontier-safety consensus (SB 53, RAISE, Illinois SB 315) into a federal framework, then preempt state laws covering the same frontier-safety risks",
       "Mandatory severe-risk evaluations and mitigations for cyber, CBRN, loss-of-control, misalignment, and recursive self-improvement (RSI), plus public frontier-safety frameworks and transparency reports",
@@ -447,11 +492,11 @@ export const proposals: Proposal[] = [
     color: "#9a3412",
     primaryFrame: "Tested, evaluated, and published risk + agency power to bar deployment",
     summary:
-      "Published June 10, 2026 alongside an Economic Policy Framework under the banner 'Policy on the AI Exponential,' the Advanced AI Framework is Anthropic's statement of what governments should do about the most serious risks from frontier AI. It is the source document for the company's later draft bill, which its federal affairs lead described in October as a translation of the framework into legislative language. Part 1 sets obligations for developers that both train models above 10^25 operations and earn more than $500M in AI revenue or spend more than $1B a year on AI R&D. They must test for four enumerated risks (biological weapons, offensive cyber operations, loss of control, and automated AI R&D that amplifies the others), publish a safety framework, certify compliance annually, publish risk reports every six months that cover substantially riskier internal models, publish system cards for materially more capable or less safeguarded releases, report critical safety incidents within 15 days, maintain a security program with penetration testing, and engage at least one qualified independent evaluator who sees unredacted reports and the most capable models and publishes a review. The framework floats evaluator licensing, government or pooled funding so evaluators are not paid by the labs they assess, ratings, and random assignment of highly rated evaluators to prevent 'evaluator shopping.' For enforcement it offers a menu rather than a design: an agency could find violations, from missing reports or an unqualified or under-resourced evaluator to a significant risk of catastrophic harm that persists after safeguards, and respond with fines, a bar on deploying further covered models until the violation is corrected, or, in extreme cases, restrictions on deployed models. It pairs that with optional safeguards: court enforcement with provisional remedies, discretion confined to listed violations, and expedited judicial review. On preemption it says Congress should not preempt state law unless it enacts a rigorous federal regime that 'meets or exceeds the strongest measures proposed in this framework,' and then only for the specific functions Congress occupies, with no safe harbor and ambiguity resolved for the states. Part 2 is a societal-resilience agenda for biological and cyber threats: gene synthesis screening, pathogen-agnostic biosurveillance, stockpiles and countermeasures, open-source and legacy software security, coordinated vulnerability remediation at scale, and binding patch-deployment schedules for critical-infrastructure operators.",
+      "Published June 10, 2026 alongside an Economic Policy Framework under the banner 'Policy on the AI Exponential,' the Advanced AI Framework is Anthropic's statement of what governments should do about the most serious risks from frontier AI. It is the source document for the company's later draft bill, which its federal affairs lead described in October as a translation of the framework into legislative language. Part 1 sets obligations for developers that both train models above 10^25 operations and earn more than $500M in AI revenue or spend more than $1B a year on AI R&D. They must test for four enumerated risks (biological weapons, offensive cyber operations, loss of control, and automated AI R&D that amplifies the others), publish a safety framework, certify compliance annually, publish risk reports every six months that cover substantially riskier internal models, publish system cards for materially more capable or less safeguarded releases, report critical safety incidents within 15 days, maintain a security program with penetration testing, and engage at least one qualified independent evaluator who sees unredacted reports and the most capable models and publishes a review. The framework floats evaluator licensing, government or pooled funding so evaluators are not paid by the labs they assess, ratings, and random assignment of highly rated evaluators to prevent 'evaluator shopping.' For enforcement it offers a menu rather than a design: an agency could find violations, from missing reports or an evaluator without sufficient time or access to a significant risk of catastrophic harm that persists after safeguards, and respond with fines, a bar on deploying further covered models until the violation is corrected, or, in extreme cases, restrictions on deployed models. It pairs that with optional safeguards: court enforcement with provisional remedies, discretion confined to listed violations, and expedited judicial review. On preemption it says Congress should not preempt state law unless it enacts a rigorous federal regime that 'meets or exceeds the strongest measures proposed in this framework,' and then only for the specific functions Congress occupies, with no safe harbor and ambiguity resolved for the states. Part 2 is a societal-resilience agenda for biological and cyber threats: gene synthesis screening, pathogen-agnostic biosurveillance, stockpiles and countermeasures, open-source and legacy software security, coordinated vulnerability remediation at scale, and binding patch-deployment schedules for critical-infrastructure operators.",
     keyProvisions: [
       "Coverage: developers meeting both a compute test (above 10^25 training operations) and a money test (above $500M in annual AI revenue or $1B a year in AI R&D), with a capability threshold suggested for later; criteria reviewed at least annually",
       "Catastrophic risk defined in line with California's SB 53; obligations focused on biological weapons, offensive cyber operations, loss of control, and automated AI R&D that could amplify them",
-      "Published safety framework naming an accountable officer, annual compliance certification, risk reports every six months (more often if progress accelerates) covering substantially riskier internal deployments, and system cards for materially more capable or less safeguarded releases",
+      "Published safety framework naming an accountable officer, annual compliance certification, risk reports every six months (possibly more often if progress accelerates) covering substantially riskier internal deployments, and system cards for materially more capable or less safeguarded releases",
       "Critical safety incidents reported to the agency within 15 days, shared with federal agencies and national laboratories, exempt from public records laws",
       "Independent evaluation within six months of enactment: an evaluator with no financial interest in the developer, unredacted reports, access to the most capable models, and the right to publish its review and concerns",
       "Evaluator ecosystem: published standards, a licensing system to be explored, government or pooled funding for financial independence, ratings, random assignment in high-stakes cases, and an eventual government evaluation function",
@@ -466,7 +511,7 @@ export const proposals: Proposal[] = [
     strengths: [
       "Sets an explicit, testable condition on preemption — a federal regime must meet or exceed the framework's strongest measures — and insists on narrow construction, no safe harbor, and full state authority absent strong federal law",
       "Names evaluator shopping as a problem and proposes concrete fixes: pooled or government funding, ratings, random assignment, cooling-off periods, and licensing",
-      "Its strongest enforcement option lets an agency bar a developer from deploying further covered models for procedural failures, such as a missing risk report or an evaluator without enough access, not only for proven imminent danger",
+      "One of its enforcement options lets an agency bar a developer from deploying further covered models for procedural failures, such as a missing risk report or an evaluator without enough access, not only for proven imminent danger",
       "Reaches internal deployments and puts automated AI R&D on the list of enumerated risks",
       "Pairs developer obligations with a substantial resilience agenda for biological and cyber threats, recognizing that defenses must work wherever a capability originates",
     ],
@@ -515,7 +560,7 @@ export const proposals: Proposal[] = [
     color: "#c2410c",
     primaryFrame: "Audited transparency + court-ordered blocking",
     summary:
-      "First reported by Politico on October 16, 2026 and confirmed by Anthropic the next day, this is full legislative text, dated September 29, that a frontier developer has written and circulated to Congress. Its working titles are the Artificial Intelligence Evaluation, Governance, and Incident Safety (AEGIS) Act and the Advanced Artificial Intelligence Accountability Act of 2026. Its structure tracks the FRONTIER Act closely, with Commerce as the sole regulator. Every frontier developer (a foundation model trained above 10^25 operations, counting fine-tuning and RL) must publish a transparency report at each new deployment and report critical safety incidents within 15 days, or within 24 hours to Commerce and law enforcement if there is an imminent risk of death or serious injury. Large frontier developers, those with more than $500M in AI revenue or more than $1B in AI development spending, must also publish and follow a safety framework, certify compliance annually, publish risk reports every 180 days that cover internally used models substantially riskier than anything deployed, and maintain a security program audited against a Commerce-designated standard. They must also engage a registered independent evaluator every 180 days. The evaluator gets access comparable to the developer's own risk teams, publishes its findings, and must tell Commerce within 72 hours if it finds conditions that could produce catastrophic harm. Only a federal judge can stop a model. On application by the head of Commerce, the D.C. District Court may issue a 45-day blocking order suspending development, deployment, or internal use, but only if Commerce proves by a preponderance of the evidence that the model presents an imminent risk of more than 50 deaths or $1B in damage through one of four enumerated pathways: biological weapons, loss of control, offensive cyber operations, or automated AI research that amplifies those risks. Commerce must also show that no less restrictive measure would work. Preemption covers state disclosure, third-party evaluation, and incident-reporting obligations on any AI developer, and falls away if the federal requirements are struck down. On October 18, Anthony Cimino, who leads Anthropic's federal affairs team, described the text as a translation of the company's Advanced AI Framework into bill form, shared with a small number of congressional offices, and said it was intended to be the strongest proposal on the table. He said Anthropic would revise the preemption language so that states keep a role in standards for independent evaluators and in regulating a lab's capacity to shut down a model; defended the blocking-order standard as guarding a substantial power against abuse, while noting that it leaves other national-security authorities and export controls in place; said the thresholds were worth re-evaluating; and said the company was developing stricter incident-reporting requirements, evaluator standards, safeguards against 'evaluator shopping,' and policies for adjusting the industry-wide pace of frontier development.",
+      "First reported by Politico on October 16, 2026 and confirmed by Anthropic the same day, this is full legislative text, dated September 29, that a frontier developer has written and circulated to Congress. Its working titles are the Artificial Intelligence Evaluation, Governance, and Incident Safety (AEGIS) Act and the Advanced Artificial Intelligence Accountability Act of 2026. Its structure tracks the FRONTIER Act closely, with Commerce as the sole regulator. Every frontier developer (a foundation model trained above 10^25 operations, counting fine-tuning and RL) must publish a transparency report at each new deployment and report critical safety incidents within 15 days, or within 24 hours to Commerce and law enforcement if there is an imminent risk of death or serious injury. Large frontier developers, those with more than $500M in AI revenue or more than $1B in AI development spending, must also publish and follow a safety framework, certify compliance annually, publish risk reports every 180 days that cover internally used models substantially riskier than anything deployed, and maintain a security program audited against a Commerce-designated standard. They must also engage a registered independent evaluator every 180 days. The evaluator gets access comparable to the developer's own risk teams, publishes its findings, and must send Commerce any assessment finding an imminent risk of an enumerated harm within 72 hours, after giving the developer at least 48 hours to respond. Under the Act, only a federal judge can stop a model. On application by the head of Commerce, the D.C. District Court may issue a 45-day blocking order suspending development, deployment, or internal use, but only if Commerce proves by a preponderance of the evidence that the model presents an imminent risk of more than 50 deaths or $1B in damage through one of four enumerated pathways: biological weapons, loss of control, offensive cyber operations, or automated AI research that amplifies those risks. Commerce must also show that no less restrictive measure would work. Preemption covers state disclosure, third-party evaluation, and incident-reporting obligations on any AI developer, and falls away if the federal requirements are struck down. That weekend Anthony Cimino, who leads Anthropic's federal affairs team, described the text as a translation of the company's Advanced AI Framework into bill form, shared with a small number of congressional offices, and said it was intended to be the strongest proposal on the table. He said Anthropic would revise the preemption language so that states keep a role in standards for independent evaluators and in regulating a lab's capacity to shut down a model; defended the blocking-order standard as guarding a substantial power against abuse, while noting that it leaves other national-security authorities and export controls in place; said the thresholds were worth re-evaluating; and said the company was developing stricter incident-reporting requirements, evaluator standards, safeguards against 'evaluator shopping,' and policies for adjusting the industry-wide pace of frontier development.",
     keyProvisions: [
       "Coverage: frontier models above 10^25 operations including fine-tuning and RL; large frontier developers above $500M in AI revenue or $1B in AI development spending, aggregated across affiliates",
       "Large developers: published safety framework naming a responsible officer, annual compliance certification, material changes published within 30 days with a justification",
@@ -524,7 +569,7 @@ export const proposals: Proposal[] = [
       "Critical safety incidents (weight theft, catastrophic harm, loss of control causing injury, deceptive subversion of controls, containment failures) reported within 15 days; imminent risk to life within 24 hours to Commerce and law enforcement",
       "Security program over weights and training and inference infrastructure, annual red-teaming and penetration testing including for distillation attacks, and an accredited independent audit against a Commerce-designated standard",
       "Qualified independent evaluators registered and rated by Commerce, engaged every 180 days, paid by the developer only if payment is not tied to results; published reports, 72-hour referral of present or impending enumerated harm, and Commerce required to act or publish a no-action determination within 30 days",
-      "Blocking orders: only the D.C. District Court, on application by the head of Commerce without delegation, for 45 days at a time; preponderance standard, least-restrictive-means and narrow-tailoring findings, de novo review, an independent assessment required, no order resting on information the developer has not seen, and no order requiring deletion or disclosure of weights; in judging whether a less restrictive measure would work, the court must weigh the harm an order would cause to the developer, users, and the public",
+      "Blocking orders: only the D.C. District Court, on application by the head of Commerce without delegation, for 45 days at a time, with ex parte orders of up to 7 days before the developer is heard; preponderance standard, least-restrictive-means and narrow-tailoring findings, de novo review, an independent assessment required, no order resting on information the developer has not seen, and no order requiring deletion or disclosure of weights; in judging whether a less restrictive measure would work, the court must weigh the harm an order would cause to the developer, users, and the public",
       "Whistleblower protections for employees and contractors of developers and evaluators: no NDAs or arbitration waivers, an anonymous internal channel, double back pay, and jury trials",
       "Civil penalties of the greater of $1M or an unspecified percentage of global revenue ($3M for repeat violations), imposed only by a federal court in suits brought by Commerce alone",
       "Rulemaking limited to adjusting the numerical coverage thresholds (in either direction, at most once every 24 months unless the change expands coverage), forms, the security standard, and accreditation bodies; definitions otherwise changeable only by Congress",
@@ -533,7 +578,7 @@ export const proposals: Proposal[] = [
     regulatoryPhilosophy:
       "Verification by default, intervention by a court. The draft accepts almost everything the safety community has asked for on information — frameworks, recurring risk reports, independent evaluators with real access and a public voice, incident reporting, security audits, whistleblower protection — and then fences the power to act on that information as tightly as any proposal on this map. Evaluators can only advise. Commerce can only ask. The decision to stop a model belongs to a federal judge applying a statutory test, with the burden on the government at every stage and each order lasting 45 days. The design reads as the view of a developer that wants to be checked and does not want to be stopped by anyone who has not proved the case.",
     strengths: [
-      "Complete, operative statutory text, the most detailed proposal any frontier developer has put before Congress",
+      "Near-complete statutory text, with a few bracketed placeholders, the most detailed proposal any frontier developer has put before Congress",
       "Its coverage threshold of 10^25 operations is lower than the FRONTIER Act's 10^26, and large-developer status turns on revenue or spending rather than both, though developers below the large tier owe only transparency and incident reports",
       "Commerce can lower the coverage thresholds as well as raise them, and changes that expand coverage are exempt from the once-every-24-months limit; the FRONTIER Act allows only increases",
       "Independent evaluators get access comparable to the developer's internal risk teams, may publish over the developer's objection, and must state whether redactions affected their conclusions",
@@ -544,7 +589,7 @@ export const proposals: Proposal[] = [
     weaknesses: [
       "Written by a company it would regulate, and every procedural safeguard on blocking orders protects the developer: head-of-agency signoff, an independent assessment, least-restrictive-means findings, de novo review, 45-day automatic expiry, and a bar on orders based on information the developer has not seen",
       "10^25 operations is GPT-4-era compute, well below current frontier training runs, and because compute from a preceding foundation model counts toward the total, anyone who fine-tunes a large open-weight model arguably becomes a frontier developer, owing incident reports on a model it may be unable to monitor once released; Anthropic's own June framework covered only developers that also passed the revenue-or-spending test",
-      "Falls short of the condition Anthropic's June framework set for preemption, a federal regime that 'meets or exceeds the strongest measures proposed': the framework let an agency bar further deployments for missing reports, an unqualified or under-resourced evaluator, or significant catastrophic risk after safeguards, and proposed licensing, pooled funding, and random assignment for evaluators; the draft keeps only a court order for imminent risk and developer-paid, unlicensed evaluators",
+      "Falls short of the condition Anthropic's June framework set for preemption, a federal regime that 'meets or exceeds the strongest measures proposed': the framework let an agency bar further deployments for missing reports, an evaluator without sufficient time or access, or significant catastrophic risk after safeguards, and proposed licensing, pooled funding, and random assignment for evaluators; the draft keeps only a court order for imminent risk and developer-paid, unlicensed evaluators",
       "The test for a blocking order weighs only one side: the court must consider the harm an order would cause to the developer, users, and the public, with no matching instruction to weigh the harm of letting the model run",
       "Drops the FRONTIER Act's substantive standard and corrective-action cycle: no one must judge whether a developer's mitigation is adequate, and nothing requires a developer to fix what an evaluator finds",
       "The enumerated risks that can justify a blocking order are narrower than those in its own catastrophic-risk definition: biological but not chemical, radiological, or nuclear weapons, and no autonomous crime short of offensive cyber operations",
@@ -574,7 +619,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "frontier-act",
       title: "The developer's version of the FRONTIER Act",
-      body: "Anthropic's draft borrows the FRONTIER Act's architecture — tiered developers, independent evaluators on a recurring cycle, mandatory referral of imminent risks, catastrophic risk set at 50 deaths or $1B, an exclusive federal mechanism for stopping a model, and preemption of three named subject areas — and changes who decides and how. Coverage is broader: 10^25 operations rather than 10^26, and a single large-developer tier reached by revenue or spending. Oversight is lighter: evaluators are registered and rated rather than licensed, and their findings bind no one. The emergency power moves from the Commerce Secretary to a federal judge, who may act only on a preponderance of the evidence, for 45 days at a time, after finding that nothing less restrictive would work. The FRONTIER Act's requirement that verifiers judge whether mitigation is adequate, and its corrective-action cycle, are gone. The draft also defines state suspension of a model, including by judicial decree, as a fourth preempted function, effective once the blocking-order section is enacted; it is meant to leave the power to stop a model with the federal government alone, and only a drafting error, a preemption clause that cites the first three functions, keeps it from doing so. Reaction from safety advocates ranged from qualified to sharply critical. The Institute for Law & AI's Charlie Bullock called it reasonable and more than other labs have offered, but weaker than the FRONTIER Act; Nathan Calvin argued that passing it would leave the public less protected against catastrophic risk than current law; and Alex Bores, author of New York's RAISE Act, noted that Anthropic's own June framework conditioned preemption on a federal regime that meets or exceeds its strongest measures, which on blocking authority and evaluator independence the draft does not. Anthropic's federal affairs lead answered that the draft is meant to be the strongest proposal on the table and that its preemption language would be narrowed. Measured against the FRONTIER Act, it is stronger on coverage, evaluator access, and whistleblower protection, and weaker on rulemaking, emergency authority, penalties, and the adequacy standard.",
+      body: "Anthropic's draft borrows the FRONTIER Act's architecture — tiered developers, independent evaluators on a recurring cycle, mandatory referral of imminent risks, catastrophic risk set at 50 deaths or $1B, an exclusive federal mechanism for stopping a model, and preemption of three named subject areas — and changes who decides and how. Coverage is broader: 10^25 operations rather than 10^26, and a single large-developer tier reached by revenue or spending. Oversight is lighter: evaluators are registered and rated rather than licensed, and their findings bind no one. The emergency power moves from the Commerce Secretary to a federal judge, who may act only on a preponderance of the evidence, for 45 days at a time, after finding that nothing less restrictive would work. The FRONTIER Act's requirement that verifiers judge whether mitigation is adequate, and its corrective-action cycle, are gone. The draft also defines state suspension of a model, including by judicial decree, as a fourth preempted function, effective once the blocking-order section is enacted; it is meant to leave the power to stop a model with the federal government alone, and only a drafting error, a preemption clause that cites the first three functions, keeps it from doing so. Reaction from safety advocates ranged from qualified to sharply critical. The Institute for Law & AI's Charlie Bullock called it reasonable and more than other labs have offered, but weaker than the FRONTIER Act; Nathan Calvin argued that passing it would leave the public less protected against catastrophic risk than current law; and Alex Bores, author of New York's RAISE Act, said the bill is weaker than the framework and in places weaker than existing state laws, citing internal use, reporting timelines, and the types of risk covered, so that by Anthropic's own June standard it should not preempt anything. On blocking authority and evaluator independence, too, it falls short of the framework's strongest measures. Anthropic's federal affairs lead answered that the draft is meant to be the strongest proposal on the table and that its preemption language would be narrowed. Measured against the FRONTIER Act, it is stronger on coverage, evaluator access, and whistleblower protection, and weaker on rulemaking, emergency authority, penalties, and the adequacy standard.",
     },
   },
   {
@@ -661,7 +706,7 @@ export const proposals: Proposal[] = [
       "Government assurance from day one: federal evaluation teams test models against the standards and each framework's thresholds, while a standing oversight team examines safety practices; incident reports, statutorily protected whistleblowers, and examiner findings can each trigger a for-cause examination",
       "Accredited independent verification organizations (IVOs) phased in only where the regulator certifies capacity: first government alone, then government plus a developer-chosen IVO, then a developer-chosen and a government-assigned IVO, with the government keeping a share of examinations in every domain and supervising IVOs on the PCAOB model",
       "Verifier independence: examination fees routed through a regulator-administered fund, a cap on any IVO's revenue from one developer, mandatory rotation of IVOs and government teams, revolving-door limits, and review of divergent assessments; IVOs lose liability protection once their examinations are load-bearing",
-      "AI R&D automation disclosure: confidential quarterly filings and four-day material-change filings anchored on auditable measures such as the share of compute spent on autonomous work, with a statutory test of meaningful human oversight and review-sampling rates; public summaries only for the safety, evaluation, and oversight category; penalties for knowingly false statements or lost records, protection for good-faith corrections",
+      "AI R&D automation disclosure: confidential quarterly filings and four-business-day material-change filings anchored on auditable measures such as the share of compute spent on autonomous work, with a statutory test of meaningful human oversight and review-sampling rates; public summaries only for the safety, evaluation, and oversight category; penalties for knowingly false statements or lost records, protection for good-faith corrections",
       "Preemption by compliance equivalence only: federal compliance satisfies a state requirement that covers the same conduct and is no more protective; states remain free to legislate above the floor, and compliance creates no immunity, safe harbor, or presumption against liability",
       "Nine-year sunset unless reauthorized, with staggered efficacy reviews of each function and a GAO review before expiry",
     ],
@@ -671,7 +716,7 @@ export const proposals: Proposal[] = [
       "Makes the adequacy of each developer's framework a government judgment that is never delegated, closing the gap the state laws leave open: a developer can comply perfectly with a framework too weak to matter",
       "The ratchet, under which standards cannot fall below the last cycle's and statutory risk domains cannot be removed, ends developers' ability to quietly revise their own safety commitments downward",
       "Does not depend on a private verifier market existing, and when one does, guards it against capture with pooled fees, revenue caps, rotation, revolving-door limits, and no immunity for verifiers whose work is load-bearing, the reverse of the FRONTIER Act's IVO liability shield",
-      "The most detailed treatment of AI R&D automation on the map: auditable measures, a test of meaningful human oversight, and a four-day clock for material changes, aimed at the capability most likely to outrun any fixed review cycle",
+      "The most detailed treatment of AI R&D automation on the map: auditable measures, a test of meaningful human oversight, and a four-business-day clock for material changes, aimed at the capability most likely to outrun any fixed review cycle",
       "Bounds the emergency power tightly: named officials, a 72-hour default lapse, and a substantial-evidence standard, with the conditions for stopping written into each developer's own framework in advance",
       "The most state-protective federal frontier design: a floor rather than a ceiling, no safe harbor from state liability, and a nine-year sunset",
     ],
@@ -704,7 +749,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "frontier-act",
       title: "Who does the checking",
-      body: "ARI's blueprint and the FRONTIER Act start in the same place, published frameworks at the 10^26 frontier with internal use covered, and both add someone outside the developer who judges whether its mitigation is adequate, plus an executive power to stop a model in an emergency. They split on who that someone is. The FRONTIER Act hands ongoing assessment of its largest developers to federally licensed private verifiers from the start and shields them from suit over the models they assess. ARI keeps all examination in government hands until the regulator certifies that a private market can carry it, phases verifiers in domain by domain while the government keeps a share of the work and sole authority over adequacy, and warns that 'there could be nothing worse for frontier AI safety than a robust IVO market that enjoys immunity from its own negligent conduct.' The emergency powers differ in duration: FRONTIER's Commerce Secretary issues 45-day provisional and 90-day renewable orders, while ARI's lapse after 72 hours unless a court extends them. And on the states they point in opposite directions: FRONTIER permanently preempts state transparency, auditing, and incident-reporting rules for frontier developers, while ARI lets federal compliance satisfy only state requirements that are no stricter, leaves states free to go further, and sunsets itself after nine years.",
+      body: "ARI's blueprint and the FRONTIER Act start in the same place, published frameworks at the 10^26 frontier with internal use covered, and both add someone outside the developer who judges whether its mitigation is adequate, plus an executive power to stop a model in an emergency. They split on who that someone is. The FRONTIER Act hands ongoing assessment of its largest developers to federally licensed private verifiers from the start and shields them from suit over the models they assess. ARI keeps all examination in government hands until the regulator certifies that a private market can carry it, phases verifiers in domain by domain while the government keeps a share of the work and sole authority over adequacy, and warns that 'there could be nothing worse for frontier AI safety than a robust IVO market that enjoys immunity from its own negligent conduct.' The emergency powers differ in duration: FRONTIER's Commerce Secretary issues 45-day provisional and 90-day renewable orders, while ARI's lapse after 72 hours unless a court extends them. And on the states they point in opposite directions: FRONTIER as introduced permanently preempts state transparency, auditing, and incident-reporting rules on catastrophic risk for every AI developer (its November 2.0 draft turns this into a floor), while ARI lets federal compliance satisfy only state requirements that are no stricter, leaves states free to go further, and sunsets itself after nine years.",
     },
   },
   {
@@ -712,7 +757,7 @@ export const proposals: Proposal[] = [
     name: "Sen. Mark Warner — Comprehensive AI Legislative Agenda",
     shortName: "Warner",
     sponsor:
-      "Sen. Mark Warner, Vice Chairman of the Senate Intelligence Committee (with Sens. Hawley, Rounds, Young, and others)",
+      "Sen. Mark Warner, Vice Chairman of the Senate Intelligence Committee (earlier workforce bills with Sens. Hawley and Rounds)",
     year: "2026",
     introduced: "2026-07-21",
     instrument: "bill",
@@ -722,35 +767,35 @@ export const proposals: Proposal[] = [
     color: "#0284c7",
     primaryFrame: "Responsible innovation across four pillars",
     summary:
-      "Rolled out July 21, 2026, Warner's agenda is the most legislatively dense package any single member of Congress has put behind AI — seven bills organized around four stated priorities: building AI infrastructure responsibly, promoting competition and safety, preparing workers for economic disruption, and strengthening America's national security advantage. The framing is explicitly anti-tradeoff: \"Artificial intelligence will reshape nearly every aspect of our economy and society. The only question is whether Congress is going to help shape that future or spend the next decade scrambling to catch up.\" On infrastructure, the Data Center Tax Accountability and Disclosure Act forces large AI data centers to publish energy, water, emissions, and backup generation data, and conditions federal bonus depreciation on meeting efficiency standards — with the revenue from limiting that depreciation dedicated to a National Workforce Transition Fund. On competition and safety, the AI AGENT Act builds a rights-and-duties regime for consumer-facing AI agents accessing major platforms, and the SAFE AI Act bans federal procurement of models that generate CSAM or non-consensual intimate imagery while creating private remedies for survivors. On national security, the Secure AI Development Act mandates secure testing environments for advanced models before deployment and imports aviation-style voluntary incident reporting into AI. The agenda builds on Warner's earlier workforce measures — the AI-Related Job Impacts Clarity Act with Sen. Hawley, the Economy of the Future Commission with Sen. Rounds, and the Investing in American Workers Act — converting what had been a data-and-commission strategy into a full regulatory program.",
+      "Rolled out July 21, 2026, Warner's agenda is the most legislatively dense package any single member of Congress has put behind AI — seven bills (six new, plus a reintroduced financial-risk bill) organized around four stated priorities: building AI infrastructure responsibly, promoting competition and safety, preparing workers for economic disruption, and strengthening America's national security advantage. The framing is explicitly anti-tradeoff: \"Artificial intelligence will reshape nearly every aspect of our economy and society. The only question is whether Congress is going to help shape that future or spend the next decade scrambling to catch up.\" On infrastructure, the Data Center Tax Accountability and Disclosure Act forces large AI data centers to publish energy, water, emissions, and backup generation data, and denies them bonus depreciation unless they reach LEED Gold or Platinum certification. A separate National Workforce Transition Fund Act disallows bonus depreciation on AI data center property outright for five years and sends that money to a temporary fund for displaced workers. On competition and safety, the AI AGENT Act builds a rights-and-duties regime for consumer-facing AI agents accessing major platforms, and the SAFE AI Act bans federal procurement of models that generate CSAM or non-consensual intimate imagery while creating private remedies for survivors. On national security, the Secure AI Development Act (S. 5061) is a binding pre-release regime: providers must give the NSA's AI Security Center access to a frontier model, including its weights, at least 21 days before putting it into commerce, and must register it in a public NIST registry, with Attorney General enforcement and fines of at least $100,000 a day. It also creates an Artificial Intelligence Risk Board at NIST to define dangerous capabilities, and a voluntary, aviation-style database for AI security incidents. Warner's September bill, S. 5576, expands this access model into a full risk-management regime. The agenda builds on Warner's earlier workforce measures — the AI-Related Job Impacts Clarity Act with Sen. Hawley, the Economy of the Future Commission with Sen. Rounds, and the Investing in American Workers Act — converting what had been a data-and-commission strategy into a full regulatory program.",
     keyProvisions: [
-      "Data Center Tax Accountability and Disclosure Act: mandatory public disclosure of energy consumption, water usage, emissions, and backup generation by large AI data centers, with federal bonus depreciation benefits conditioned on meeting efficiency and sustainability standards (backed by the Chesapeake Bay Foundation, Sierra Club, and Virginia League of Conservation Voters)",
-      "National Workforce Transition Fund: dedicates the revenue from limiting data center bonus depreciation to worker retraining, individual training accounts, employer retention grants, tuition assistance, workforce data modernization, and pilot programs — an explicit pay-for linking AI infrastructure subsidies to AI displacement",
+      "Data Center Tax Accountability and Disclosure Act: mandatory public disclosure of energy consumption, water usage, emissions, and backup generation by large AI data centers, with bonus depreciation available only to data centers that reach LEED Gold or Platinum certification (backed by the Chesapeake Bay Foundation, Sierra Club, and Virginia League of Conservation Voters)",
+      "National Workforce Transition Fund Act: disallows bonus depreciation on AI data center property for five years and transfers the money to a temporary fund, run by a Labor Department-led board, for worker retraining, individual training accounts, employer retention grants, tuition assistance, workforce data modernization, and pilot programs — an explicit pay-for linking AI infrastructure subsidies to AI displacement",
       "AI AGENT Act (Artificial Intelligence Access, Gatekeeper Exchange, and Nondiscriminatory Transfer Act): establishes rights and responsibilities for consumer-facing AI agents, permitting trusted agents to access major platforms while requiring them to act in the user's interest, secure personal data, and meet privacy and cybersecurity standards; directs NIST to write the technical standards and creates an FTC registry",
       "SAFE AI Act (Safeguarding Against Fabricated Exploitation Through Artificial Intelligence Act): NIST-led testing of AI models, a ban on federal procurement of systems that generate child sexual abuse material or non-consensual intimate images, prohibition of circumvention software, and private legal remedies for survivors",
-      "Secure AI Development Act: mandatory secure testing environments for advanced models before deployment, modernized federal cybersecurity vulnerability identification, structured government–developer information sharing, voluntary safety incident reporting modeled on aviation protocols, and hardened protections against foreign adversaries targeting AI technologies and supply chains",
-      "Financial Artificial Intelligence Risk Reduction Act (bipartisan, to be reintroduced): requires financial regulators to address the risk that AI-generated content disrupts markets",
+      "Secure AI Development Act (S. 5061): providers must give the NSA AI Security Center access to a frontier model, weights included, at least 21 days before release and register it in a public NIST registry; Attorney General enforcement with fines of at least $100,000 per day and a 7-day cure; a NIST Artificial Intelligence Risk Board to define high-risk capabilities and best practices; and a voluntary AI security incident database modeled on aviation reporting",
+      "Financial Artificial Intelligence Risk Reduction Act (bipartisan reintroduction, since filed as S. 5358): directs FSOC to coordinate on AI risks to financial stability and requires SEC rules on AI governance and testing",
       "PHD Talent Act: expands undergraduate-to-doctoral pathways in AI, cybersecurity, semiconductors, and quantum computing (endorsed by Virginia Tech, Purdue, UVA, and the Southeastern Universities Research Association)",
       "AI-Related Job Impacts Clarity Act (with Sen. Hawley): quarterly disclosures from publicly traded companies and federal agencies to the Bureau of Labor Statistics on AI-driven layoffs, hires, unfilled positions, and retraining, each tagged with NAICS codes, with rulemaking authority to extend reporting to large private companies",
-      "Economy of the Future Commission Act (S.4046, with Sen. Rounds): a 10-member bipartisan legislative commission with subpoena power, required to deliver 5- and 10-year AI employment projections by 6-digit NAICS code within 7 months and consensus legislative recommendations within 13 months",
+      "Economy of the Future Commission Act (S.4046, with Sen. Rounds): a bipartisan commission of 10 congressionally appointed voting members plus 4 nonvoting agency deputies, with subpoena power, required to deliver 5- and 10-year AI employment projections by 6-digit NAICS code within 7 months and consensus legislative recommendations within 13 months",
       "Investing in American Workers Act: employer tax credits for worker training",
-      "Bipartisan letter (Warner, Hawley, Banks, Hassan, Kelly, Kaine, Hickenlooper, Young, Rounds) directing BLS and Census to add AI questions to the CPS, JOLTS, and the National Longitudinal Survey",
+      "Bipartisan letter led by Sens. Kelly, Warner, and Hawley (with Banks, Hassan, Kaine, Hickenlooper, Young, and Rounds) urging BLS and Census to add AI questions to the CPS, JOLTS, and the National Longitudinal Survey",
     ],
     regulatoryPhilosophy:
-      "Regulate the seams, not the models. Warner's agenda conspicuously declines the two positions that dominate the federal debate — it neither imposes a licensing or liability regime on frontier developers nor endorses preemption of the states. Instead it attaches obligations at the points where AI touches something Congress already regulates: the tax code (bonus depreciation for data centers), federal procurement (the CSAM and NCII ban), platform access (the agent registry), financial market integrity, immigration and education pipelines, and classified national security infrastructure. The pay-for structure is the tell — the same provision that limits a tax subsidy for AI infrastructure funds the retraining of the workers that infrastructure displaces, making the agenda internally financed rather than dependent on new revenue. As Vice Chairman of the Intelligence Committee, Warner also treats AI security as a supply chain and counterintelligence problem rather than an alignment problem, which is why the Secure AI Development Act reaches for aviation's incident-reporting model instead of a safety regulator.",
+      "Regulate the seams, and reach the models through national security. Warner's agenda declines both a licensing agency and preemption of the states. Most of it attaches obligations at the points where AI touches something Congress already regulates: the tax code (bonus depreciation for data centers), federal procurement (the CSAM and NCII ban), platform access (the agent registry), financial market integrity, immigration and education pipelines, and classified national security infrastructure. The pay-for structure is the tell — withdrawing a tax subsidy for AI infrastructure funds the retraining of the workers that infrastructure displaces, making the agenda internally financed rather than dependent on new revenue. The frontier models themselves are reached through the Intelligence Committee's lens: the Secure AI Development Act makes pre-release access for the NSA mandatory, but treats the danger as a national-security and supply-chain problem, leaving incident reporting voluntary and creating no agency that can block a release.",
     strengths: [
       "Seven bills spanning tax, procurement, competition, workforce, education, financial regulation, and national security make this the broadest legislative agenda from any single member — it addresses infrastructure, environment, and security gaps that most AI proposals in this landscape leave entirely blank",
-      "Conditioning bonus depreciation on efficiency standards and dedicating the recovered revenue to worker transition is the rare AI worker proposal that identifies its own funding source, avoiding the unfunded-aspiration problem that afflicts the Kelly Horizon Fund and most commission-based approaches",
+      "Withdrawing data center bonus depreciation for five years and dedicating the money to worker transition is the rare AI worker proposal that identifies its own funding source, avoiding the unfunded-aspiration problem that afflicts the Kelly Horizon Fund and most commission-based approaches",
       "Mandatory data center disclosure of energy, water, and emissions is the most concrete response yet to the environmental footprint of AI infrastructure, an area this landscape otherwise treats only glancingly",
       "The AI AGENT Act anticipates a market structure problem before it hardens — whether platforms can exclude third-party agents — rather than litigating it a decade later, and pairs it with NIST standards and an FTC registry instead of a new regulator",
       "The procurement lever in the SAFE AI Act is enforceable without new regulatory machinery: the federal government simply declines to buy, which sidesteps the constitutional and administrative fights that a content mandate would trigger",
-      "Warner's Intelligence Committee position gives the Secure AI Development Act credibility on classified testing environments and adversary supply chain threats that a non-committee sponsor could not claim, and the aviation incident-reporting model is a proven design for surfacing near-misses without punitive exposure",
+      "The Secure AI Development Act gives the NSA a mandatory 21-day look at every frontier model before release, enforced by daily fines, and Warner's Intelligence Committee position gives it credibility on classified testing and adversary supply chain threats that a non-committee sponsor could not claim",
     ],
     weaknesses: [
       "Seven separate bills across at least five committees of jurisdiction is a strategy for producing press releases, not laws — the agenda has no vehicle, no floor path, and no named Republican co-sponsors on the new measures, and its most substantive pieces will die in committee separately",
-      "Regulating at the seams means never regulating the thing itself: nothing in the agenda constrains what a frontier model may do once it is deployed commercially, so the entire question of catastrophic capability is handed to a voluntary reporting scheme",
-      "Voluntary safety incident reporting modeled on aviation misreads the analogy — aviation's system works because the NTSB has subpoena power, mandatory accident reporting, and grounding authority, none of which this bill provides",
-      "Conditioning tax benefits on efficiency standards invites exactly the compliance theater the data center industry has already perfected with renewable energy credits and water-use accounting, letting firms claim standards while shifting environmental costs onto host communities and ratepayers",
+      "Pre-release access is not pre-release approval: the NSA gets 21 days with a frontier model but no power to stop its release, so the agenda can detect a catastrophic capability without being able to act on it",
+      "Voluntary incident reporting modeled on aviation misreads the analogy — aviation's system works because the NTSB has subpoena power, mandatory accident reporting, and grounding authority, none of which the incident database provides",
+      "Conditioning tax benefits on LEED certification invites exactly the compliance theater the data center industry has already perfected with renewable energy credits and water-use accounting, letting firms claim standards while shifting environmental costs onto host communities and ratepayers",
       "The agenda is silent on federal preemption, the deepest fault line in AI policy, which is a choice that allows Warner to avoid alienating either state attorneys general or the industry but leaves the central jurisdictional question unresolved",
       "Warner's earlier workforce package remains what it always was — a commission that will spend 13 months studying displacement while it happens, and quarterly corporate self-reports that companies will game by classifying AI-driven layoffs as ordinary restructuring",
       "For a package built on disclosure and accountability, exempting the Economy of the Future Commission from FACA and FOIA is a conspicuous carve-out from the transparency the agenda demands of everyone else",
@@ -763,9 +808,9 @@ export const proposals: Proposal[] = [
         chips: "none",
       },
       base:
-        "Data center bonus depreciation, conditioned on efficiency standards",
+        "Data center bonus depreciation, disallowed for five years and otherwise conditioned on LEED certification",
       note:
-        "The clearest hyperscaler-incidence proposal in the landscape, and the only one that names its base precisely. Conditioning bonus depreciation on efficiency standards and dedicating the recovered revenue to worker transition assesses the layer that owns the buildings and the machines. The AI AGENT Act reaches the app and platform layer through gatekeeper access rules, and secure testing environments reach the frontier, but the money comes from capacity.",
+        "The clearest hyperscaler-incidence proposal in the landscape, and the only one that names its base precisely. Disallowing bonus depreciation on AI data center property and dedicating the money to worker transition assesses the layer that owns the buildings and the machines. The AI AGENT Act reaches the app and platform layer through gatekeeper access rules, and mandatory NSA pre-release access reaches the frontier, but the money comes from capacity.",
     },
     dataCenter: {
       posture: "conditional",
@@ -776,9 +821,9 @@ export const proposals: Proposal[] = [
         "tax",
       ],
       decisionMaker:
-        "The federal tax code, through conditioned depreciation",
+        "The federal tax code, through conditioned and suspended depreciation",
       summary:
-        "The most precisely engineered instrument aimed at data centers. Mandatory public disclosure of energy, water, emissions, and backup generation, with federal bonus depreciation conditioned on meeting efficiency standards — and the revenue recovered from limiting that subsidy dedicated to the workers the infrastructure displaces.",
+        "The most precisely engineered instrument aimed at data centers. Mandatory public disclosure of energy, water, emissions, and backup generation, with bonus depreciation tied to LEED Gold or Platinum certification — and, in a companion bill, suspended for five years with the money dedicated to the workers the infrastructure displaces.",
     },
     chartPositions: {
       "enforcement-scope": { x: 72, y: 68 },
@@ -801,7 +846,7 @@ export const proposals: Proposal[] = [
     color: "#3f6212",
     primaryFrame: "Mandatory federal standards + pre-release model access",
     summary:
-      "Introduced September 29, 2026 and referred to the Commerce Committee, S. 5576 was put up for passage by unanimous consent the same day, and Sen. Ted Cruz objected, saying Congress must not legislate on AI 'hastily or in a closed manner.' The bill creates a permanent Artificial Intelligence Safety Board within Commerce. Its government members come from NIST, Commerce, CISA, the NSA, and Treasury, and they sit alongside outside technical experts, some unaffiliated with AI developers and some affiliated, plus evaluation and consumer-protection specialists, all cleared to the Top Secret/SCI level and briefed by the intelligence community. Within 90 days the Board must propose standards: a process for deciding which capabilities pose a serious risk to national security, economic security, or public safety; risk metrics that cover unreleased checkpoints; formats for model cards; cybersecurity, insider-risk, and resourcing recommendations; and security controls for evaluation environments, including real-time monitoring and prompt termination of any evaluation in which a model escapes its controls. The Secretary must adopt them by rule within 30 days, and compliance is mandatory, enforced by civil penalties of up to $250,000 per violation per day and injunctions sought by the Attorney General. Every frontier developer must give the Board access to a model, including its weights, at least 45 days before release, and must file a Model Safety Plan for each model it creates, substantially modifies, or uses to train or evaluate others. Developers and providers of frontier models, and critical-infrastructure operators that use AI in industrial controls, must report confirmed safety or security incidents within 30 days, or 72 hours if they threaten national security, critical infrastructure, or public safety, into a NIST–CISA database that also tracks recurring flaws across models. NIST must also develop an agentic AI profile of its risk management framework and a common template for documenting AI agents.",
+      "Introduced September 29, 2026 and referred to the Commerce Committee, S. 5576 was put up for passage by unanimous consent the same day, and Sen. Ted Cruz objected, saying Congress must not legislate on AI 'hastily or in a closed manner.' The bill creates a permanent Artificial Intelligence Safety Board within Commerce. Its government members come from NIST, Commerce, CISA, the NSA, and Treasury, and they sit alongside outside technical experts, some unaffiliated with AI developers and some affiliated, plus evaluation and consumer-protection specialists, all cleared to the Top Secret/SCI level and briefed by the intelligence community. Within 90 days the Board must propose standards: a process for deciding which capabilities pose a serious risk to national security, economic security, or public safety; risk metrics that cover unreleased checkpoints; formats for model cards; cybersecurity, insider-risk, and resourcing recommendations; and security controls for evaluation environments, including real-time monitoring and prompt termination of any evaluation in which a model escapes its controls. The Secretary must adopt them by rule within 30 days, and compliance is mandatory, enforced by civil penalties of up to $250,000 per violation per day and injunctions sought by the Attorney General. Every frontier developer must give the Board access to a model, including its weights, at least 45 days before release, and must file a Model Safety Plan for each model it creates, substantially modifies, or uses to train or evaluate others. Developers and providers of frontier models, and critical-infrastructure operators that use AI in industrial controls, must report confirmed safety or security incidents within 30 days, or 72 hours if they threaten national security, critical infrastructure, or public safety, into a NIST–CISA database that also tracks recurring flaws across models. NIST must also develop an agentic AI profile of its risk management framework and a common template for documenting AI agents. The bill expands Warner's July Secure AI Development Act (S. 5061), which gave the NSA 21 days of pre-release access, into a full standards-and-enforcement regime.",
     keyProvisions: [
       "Permanent Artificial Intelligence Safety Board in Commerce: members selected by NIST, Commerce, CISA, the NSA, and Treasury, plus nongovernmental experts both unaffiliated with and affiliated with developers; Top Secret/SCI clearances; public conflict-of-interest disclosures; staffed by CAISI",
       "Board standards due within 90 days and adopted by the Secretary by rule within 30 days: risk-capability evaluations, metrics covering unreleased checkpoints, model card formats, cybersecurity and insider-risk controls, and secure evaluation environments with real-time monitoring and termination conditions",
@@ -880,7 +925,7 @@ export const proposals: Proposal[] = [
       "Global pillar: allied standards alignment, ISO/IEC leadership, secure incident sharing among allies, a Soviet-era-style 'red phone' crisis channel with China, and export controls limiting access to countries that uphold U.S.-led safety standards",
     ],
     regulatoryPhilosophy:
-      "Licensing-adjacent prevention without a new licensing agency. Cantwell keeps NIST as the standard-setter and outsources verification to a private audit profession on the financial-reporting model, but makes the audit a precondition of release — which, if legislated, would be the hardest pre-deployment gate on this map short of Sanders's moratorium. The disclosure model is securities law rather than the SB 53 / RAISE transparency-report model: material risks in plain language, with liability left fully intact rather than traded for safe harbors. The framework is silent on preemption, the question the rest of the federal debate is organized around, though Cantwell has publicly opposed the preemption language in the Senate Thune–Klobuchar draft.",
+      "Licensing-adjacent prevention without a new licensing agency. Cantwell keeps NIST, working with DOE, DOD, and NSA, as the standard-setter, and relies chiefly on a private audit profession on the financial-reporting model, alongside government and independent experts who stress-test models, including in secure facilities — but makes the audit a precondition of release — which, if legislated, would be the hardest pre-deployment gate on this map short of Sanders's moratorium. The disclosure model is securities law rather than the SB 53 / RAISE transparency-report model: material risks in plain language, with liability left fully intact rather than traded for safe harbors. The framework is silent on preemption, the question the rest of the federal debate is organized around, though Cantwell has publicly opposed the preemption language in the Senate Thune–Klobuchar draft.",
     strengths: [
       "The only federal proposal on the map that makes an independent audit a precondition of release rather than a post-release disclosure — the OpenAI Blueprint's CAISI only recommends, and GAAIA has no evaluation gate at all",
       "Preserves civil and criminal liability for foreseeable harms instead of trading it for compliance safe harbors, so the audit regime adds to accountability rather than replacing it",
@@ -891,7 +936,7 @@ export const proposals: Proposal[] = [
     ],
     weaknesses: [
       "A framework of 'shoulds', not bill text — 'covered models' is never defined, so the threshold that determines who faces the release gate is left blank",
-      "The framework is silent on preemption, the axis on which every other federal proposal is negotiated; Cantwell has separately opposed the preemption in the Thune–Klobuchar draft as 'a backdoor for wiping out stronger state protections,' but the framework itself does not say whether its standards would be a floor for state law",
+      "The framework is silent on preemption, the axis on which every other federal proposal is negotiated; Cantwell has separately opposed the preemption in the Thune–Klobuchar draft, but the framework itself does not say whether its standards would be a floor for state law",
       "Relies on a private audit industry that does not yet exist at the needed scale and that will be paid by the companies it audits — the same independence problem financial auditing has never fully solved",
       "Worker provisions are thin: companies 'help fund' training and are 'incentivized' to improve rather than eliminate jobs, with no revenue mechanism, no safety net expansion, and no displacement measure",
       "Says nothing about data centers, energy, or water — the infrastructure fight that has become the most locally salient AI issue",
@@ -936,19 +981,19 @@ export const proposals: Proposal[] = [
     color: "#7c2d12",
     primaryFrame: "Duty of care + federal authority to block unsafe releases",
     summary:
-      "A bipartisan Senate frontier-safety bill negotiated through the summer of 2026 by the Majority Leader, the Commerce Committee chair, and Sen. Klobuchar, building on the Thune–Klobuchar AI Research, Innovation, and Accountability Act that cleared committee in the previous Congress but organized around catastrophic risk rather than that bill's risk-tiered transparency. The text has not been published or introduced; draft language circulated to stakeholders in mid-September, and its provisions are known from reporting. As reported, it would impose a legal duty of care on frontier developers to manage catastrophic risks — cyberattacks, biological and nuclear weapons, and loss of control — require them to promptly notify the Commerce Department of significant capability advances, and have developers test their own models and present the results to the Commerce Secretary. Commerce could go to federal court to block the release of a model whose developer failed its risk-management obligations, with companies able to challenge the decision. It would preempt state laws on the same catastrophic risks. Talks stalled in late September: Cruz said any markup would have to wait for the lame duck, Klobuchar blamed the President's 'opposition to common-sense, bipartisan guardrails,' Ranking Member Cantwell opposed both the self-testing model and the preemption language, and a coalition of researchers and 19 advocacy groups wrote to Senate leaders objecting to the draft.",
+      "A bipartisan Senate frontier-safety bill negotiated through the summer of 2026 by the Majority Leader, the Commerce Committee chair, and Sen. Klobuchar, building on the Thune–Klobuchar AI Research, Innovation, and Accountability Act that cleared committee in the previous Congress but organized around catastrophic risk rather than that bill's risk-tiered transparency. The text has not been published or introduced; draft language circulated to stakeholders in mid-September, and its provisions are known from reporting. As reported, it would impose a legal duty of care on frontier developers to manage catastrophic risks — cyberattacks, biological and nuclear weapons, and loss of control — require them to promptly notify the Commerce Department of significant capability advances, and have developers test their own models and present the results to the Commerce Secretary, who in some accounts would approve deployment. Commerce could go to federal court to block the release of a model whose developer failed its risk-management obligations, with companies able to challenge the decision. It would preempt state laws on the same catastrophic risks. Talks stalled in late September: Cruz said any markup would have to wait for the lame duck, Klobuchar blamed the President's 'opposition to common-sense, bipartisan guardrails,' Ranking Member Cantwell opposed both the self-testing model and the preemption language, and a coalition of researchers and 19 advocacy groups wrote to Senate leaders objecting to the draft. Democrats then won control of the Senate in the November 3 elections, so in January Thune and Cruz lose the leadership and committee posts that were the draft's main asset, and Cantwell is in line to chair Commerce.",
     keyProvisions: [
       "Legal duty of care on frontier developers to manage catastrophic risks, including cyberattacks, biological and nuclear weapons, and loss of control",
       "Prompt notification to the Commerce Department of significant capability advances in frontier models",
       "Developers test their own models and present the results to the Commerce Secretary; Klobuchar describes developers working 'with government experts to verify and test models'",
       "Commerce may seek a federal court injunction blocking the release of a model whose developer has failed its risk-management obligations, and companies may challenge blocking decisions in court",
       "Preemption of state laws on catastrophic AI risk, establishing a single national standard — scope contested in negotiations",
-      "Text unpublished and not introduced as of October 2026; any committee markup deferred to the post-election lame duck",
+      "Text unpublished and not introduced as of early December 2026; any committee markup was deferred to the post-election lame duck",
     ],
     regulatoryPhilosophy:
-      "Liability-backed prevention through the courts. Rather than build a licensing agency or a pre-release approval process, the draft converts catastrophic-risk management into a legal duty and gives the Commerce Department a judicial route to stop a release when that duty is breached. The design keeps the test in the developer's hands and puts the brake in a judge's — a structure Cruz has defended against proposals that would concentrate authority in Commerce itself. Preemption is the price of the federal duty, following the trade most federal frontier proposals now make: a real national obligation in exchange for displacing state law on the same risks.",
+      "Liability-backed prevention through the courts. Rather than build a licensing agency, the draft converts catastrophic-risk management into a legal duty and gives the Commerce Department a judicial route to stop a release when that duty is breached. The design keeps the test in the developer's hands and puts the brake in a judge's — a structure Cruz has defended against proposals that would concentrate authority in Commerce itself. Preemption is the price of the federal duty, following the trade most federal frontier proposals now make: a real national obligation in exchange for displacing state law on the same risks.",
     strengths: [
-      "Led by the Majority Leader and the Commerce chair, giving it the clearest path to the floor of any frontier-safety bill in the Senate",
+      "Negotiated by the Majority Leader and the Commerce chair with a senior Democrat, the most senior bipartisan backing any frontier-safety text has had in the Senate",
       "A duty of care creates liability at the design stage rather than only after harm, reaching decisions made before a model ships",
       "Gives the government a real, if judicial, mechanism to stop an unsafe release — something the June executive order expressly forecloses and the White House accord never contemplates",
       "Capability-advance notification gives Commerce early warning without requiring it to run its own evaluations of every model",
@@ -956,10 +1001,10 @@ export const proposals: Proposal[] = [
     ],
     weaknesses: [
       "The text is unpublished — the public, and most of Congress, are evaluating a bill they cannot read, and every provision here is reported rather than verified",
-      "Self-testing keeps the evaluation in the hands of the developer whose release is at stake; Cantwell's alternative, testing by national-lab scientists before deployment, was rejected in the draft",
+      "Self-testing keeps the evaluation in the hands of the developer whose release is at stake; Cantwell's alternative, testing by national-lab scientists before deployment, has not been adopted, according to reporting",
       "A court injunction is a slow brake for a fast risk: Commerce must first establish that a developer failed its obligations, and litigation runs on a timeline frontier releases do not",
-      "Preempting state catastrophic-risk laws would displace California and New York's frontier statutes in exchange for a federal duty whose content is still being negotiated — the 'weak federal standard that becomes a backdoor for wiping out stronger state protections' Cantwell warned against",
-      "Stalled before the election and dependent on a White House that prefers voluntary commitments, it may not survive into the next Congress",
+      "Preempting state catastrophic-risk laws would displace California and New York's frontier statutes in exchange for a federal duty whose content is still being negotiated — the weak federal standard Cantwell warned against",
+      "Stalled before the election, and the election cost its Republican sponsors the Senate majority; with Democrats taking control in January, it is unlikely to survive into the next Congress in this form",
       "Reported scope is catastrophic risk only — no workers, children, consumers, or copyright",
     ],
     layers: {
@@ -1000,12 +1045,12 @@ export const proposals: Proposal[] = [
     color: "#f97316",
     primaryFrame: "Contingency-based economic insurance",
     summary:
-      "A federal policy proposal from the New York Assemblymember who authored the RAISE Act, now pitching a contingency-based direct payment program designed to activate automatically if AI meaningfully displaces American workers. The AI Dividend is explicitly framed as 'fire insurance' — not a prediction that mass unemployment will occur, but preparation in case it does. The proposal is notable for three novel funding mechanisms: a token tax on AI computation, federal equity warrants in frontier AI companies (out-of-the-money, exercisable only if companies multiply dramatically in value), and tax reform eliminating the accelerated depreciation subsidy for AI capital that currently makes automation cheaper than hiring. Revenue flows to three buckets: direct payments to Americans, workforce transition and education investment, and public AI safety/oversight infrastructure. Bores frames the timing urgency around a closing political window — demanding equity stakes in AI companies after they have already captured the value is far harder than structuring it now.",
+      "A federal policy proposal from the New York Assemblymember who authored the RAISE Act, released during his campaign for Congress in New York's 12th District (he lost the June 23, 2026 Democratic primary to Micah Lasher): a contingency-based direct payment program designed to activate automatically if AI meaningfully displaces American workers. The AI Dividend is explicitly framed as 'fire insurance' — not a prediction that mass unemployment will occur, but preparation in case it does. The proposal is notable for three novel funding mechanisms: a token tax on AI computation, federal equity warrants in frontier AI companies (out-of-the-money, exercisable only if companies multiply dramatically in value), and tax reform reducing opportunities to depreciate AI investment when it leads to less work, which Bores says requires nuanced policy. Revenue flows to three buckets: direct payments to Americans, workforce transition and education investment, and public AI safety/oversight infrastructure. Bores frames the timing urgency around a closing political window — demanding equity stakes in AI companies after they have already captured the value is far harder than structuring it now.",
     keyProvisions: [
       "Direct payments to Americans triggered by economic conditions — sustained labor force participation declines, wage compression, or AI-driven productivity gains without corresponding job growth",
       "Token tax: a per-unit tax on AI computation (tokens) that scales automatically as AI adoption scales",
       "Federal equity warrants in frontier AI firms — out-of-the-money, exercisable only if companies multiply dramatically, creating a windfall for the public precisely when displacement is worst",
-      "Tax reform eliminating accelerated depreciation for AI capital investment that displaces labor — fixing the current ~5% tax on robots vs. ~30% on hiring humans",
+      "Tax reform reducing opportunities to depreciate AI investment when it leads to less work",
       "Revenue allocated three ways: direct payments, workforce transition/education, and public AI safety and oversight infrastructure",
       "Activation tied to clear economic triggers rather than political discretion, ensuring the program responds to real-world conditions",
     ],
@@ -1013,15 +1058,15 @@ export const proposals: Proposal[] = [
       "Contingency-based economic insurance with automatic triggers. Bores explicitly avoids both the accelerationist claim that AI will only create jobs and the doomer claim that mass unemployment is certain. Instead, the framing is risk management: if there is even a meaningful probability of large-scale displacement, responsible governance requires preparation now while the political window is open and AI companies are still in early growth. The philosophy is closer to options pricing than traditional regulation — the equity warrants pay off precisely in the scenario where the dividend is most needed. Notable for treating the tax code as the primary policy lever: if AI substitutes for labor rather than complementing it, the current tax system is actively subsidizing job elimination.",
     strengths: [
       "The equity warrant structure is genuinely novel — it creates automatic fiscal alignment where the government's windfall is largest exactly when displacement is worst, without diluting AI company shares unless they succeed enormously",
-      "The token tax is the first concrete proposal to tax AI at the unit of computation rather than the corporate level, creating a funding mechanism that scales automatically with adoption without requiring new legislation each cycle",
+      "The token tax, one of three approaches the memo says are worth exploring, would tax AI at the unit of computation rather than the corporate level, creating a funding mechanism that scales automatically with adoption without requiring new legislation each cycle",
       "Framing as 'insurance, not punishment' is politically deft — it sidesteps the innovation-vs-regulation frame that paralyzes most AI policy debates and makes the proposal legible to both business and labor audiences",
-      "The closing-window timing argument is substantively correct: structuring equity participation in AI companies is orders of magnitude easier before they reach $10T valuations than after",
+      "The closing-window timing argument is substantively correct: structuring equity participation in AI companies is far easier before they capture the value than after",
       "Bores has actual legislative credibility on AI — he authored the RAISE Act that passed in New York, giving this proposal a concrete track record to point to rather than being purely aspirational",
     ],
     weaknesses: [
       "A state assemblymember's policy paper for a congressional race is not legislation — there are no bill numbers, no committee referrals, no CBO score, and no co-sponsors; this is a campaign document dressed up as policy",
       "The token tax is trivially evadable: AI companies would simply restructure computation to minimize taxable units, move inference offshore, or redefine what constitutes a 'token' — the analog of the carried-interest loophole for compute",
-      "Federal equity warrants in private companies have no legal precedent and would face immediate Fifth Amendment takings challenges — the government cannot compel private equity participation without triggering constitutional litigation that would delay implementation by years",
+      "Unlike the warrants Treasury took from banks that accepted TARP money, federal equity warrants imposed on companies that receive nothing in return would face immediate Fifth Amendment takings challenges — the government cannot compel private equity participation without triggering constitutional litigation that would delay implementation by years",
       "Economic triggers sound precise but are politically manipulable in both directions — administrations hostile to the program can redefine thresholds to prevent activation, while sympathetic ones can cherry-pick metrics to trigger it prematurely",
       "The proposal is silent on how direct payments interact with existing safety net programs (SNAP, Medicaid, unemployment insurance, SSDI) — layering a new cash benefit on top of a patchwork system without addressing integration creates administrative chaos and potential benefit cliffs",
     ],
@@ -1058,44 +1103,43 @@ export const proposals: Proposal[] = [
     color: "#059669",
     primaryFrame: "Economic redistribution",
     summary:
-      "A September 2025 roadmap organized around a single funding question most AI roadmaps skip: who pays? Kelly's answer is the AI Horizon Fund, a federal trust fund financed by revenue from the largest frontier AI companies and spent through mandatory spending outside the annual appropriations process. Candidate bases are floated rather than chosen — large-scale use of public resources such as power, water, and land, profits from AI-powered digital ad tools, or AI revenue windfalls. The Fund pays for worker upskilling through union apprenticeships and community colleges, an AI economic adjustment program with more generous unemployment insurance, and energy and water infrastructure. A full chapter on data centers holds that they must pay for the grid assets they require rather than leaving stranded costs to ratepayers, and calls for disclosure standards on energy, water, and emissions. A shorter trust chapter says models must be rigorously tested before release, including red-teaming by trusted entities such as government agencies and national labs supported by the Fund.",
+      "A September 2025 roadmap organized around a single funding question most AI roadmaps skip: who pays? Kelly's answer is the AI Horizon Fund, a federal trust fund financed by revenue from the largest frontier AI companies and spent through mandatory spending outside the annual appropriations process. Candidate bases are floated rather than chosen — large-scale use of public resources such as power, water, and land, profits from AI-powered digital ad tools, or AI revenue windfalls. The Fund pays for worker upskilling through union apprenticeships and community colleges, an AI economic adjustment program with more generous unemployment insurance, and energy and water infrastructure. A full chapter on data centers holds that they must pay for the grid assets they require rather than leaving stranded costs to ratepayers, and calls for disclosure standards on energy, water, and emissions. A shorter trust chapter says models must be rigorously tested before release, including red-teaming by trusted entities such as government agencies and national labs supported by the Fund. A year later Kelly put the Fund into bill text: the Make AI Work for Americans Act (S. 5518, September 24, 2026) chooses its taxes — on digital advertising, on AI-generated output, and on AI companies' excess profits.",
     keyProvisions: [
       "AI Horizon Fund: a federal trust fund with mandatory spending, financed by the largest frontier AI companies, with candidate bases including use of power, water, and land, AI-powered ad profits, or AI revenue windfalls",
-      "Advance notice requirements for AI-driven workforce changes",
+      "More advance notice for workers whose jobs AI disrupts",
       "Strengthened safety nets including enhanced unemployment aid",
       "BLS data collection expansion on retraining outcomes and deployment patterns",
       "Data center principles: fair cost sharing with no stranded costs for ratepayers, new financing mechanisms for utilities, data centers as grid assets, smart permitting, and standards for disclosing energy, water, and emissions",
       "Pre-release testing and evaluation of new models, including red-teaming by trusted entities such as government agencies and national labs supported by the Fund",
-      "Advanced AI Security Readiness Act for security standards (bipartisan with Sen. Young)",
-      "Guidance on AI use in NDAA for Pentagon-AI company relationships",
+      "Make AI Work for Americans Act (S. 5518, 2026): funds the Horizon Fund with a 5% tax on digital advertising revenue from U.S. users, a usage tax on AI-generated content of $1.10 per million 10-kilobyte units (about 11 cents a gigabyte, paid by users above an annual exemption), and a 50% tax on AI companies' taxable income above 40% of gross receipts, for firms with more than $100M in revenue; plus a $30B repayable start-up advance, and unemployment insurance of at least 26 weeks with higher benefits",
     ],
     regulatoryPhilosophy:
       "Government-facilitated redistribution and proactive workforce adjustment. Kelly's approach treats AI primarily as an economic disruption problem requiring institutional investment, not just a safety or innovation problem. His emphasis on industry-funded transition mechanisms rather than taxpayer-funded programs distinguishes him from both the White House and progressive approaches.",
     strengths: [
       "The AI Horizon Fund creates a concrete, industry-funded mechanism for worker transition rather than leaving displaced workers to fend for themselves",
-      "Advance notice requirements for AI-driven workforce changes give workers and communities time to prepare, modeled on proven WARN Act principles",
+      "S. 5518 turns the Fund into legislation with named taxes and a $30 billion advance, so the worker programs do not wait for the revenue to arrive",
       "BLS data collection expansion would finally give policymakers real numbers on AI-driven job creation, displacement, and retraining outcomes",
-      "Bipartisan security provisions with Sen. Young demonstrate the proposal can attract cross-aisle support",
+      "Pairs economic adjustment with pre-release red-teaming by government agencies and national labs, rather than treating safety and jobs as separate debates",
       "Industry-funded rather than taxpayer-funded transition mechanisms place costs on the companies profiting from disruption",
     ],
     weaknesses: [
-      "The Horizon Fund's financing is a list of possibilities rather than a mechanism — use of power, water, and land, AI-powered ad profits, or AI windfalls are offered as 'a starting point for conversation', so the roadmap commits to a payer without committing to a tax",
+      "The roadmap offered financing as 'a starting point for conversation'; the bill that followed stacks three new federal taxes, including a 50% excess-profits tax and a per-gigabyte tax on AI output that falls on users, which critics will call a tax on adoption",
       "Safety gets two pages: pre-release testing and red-teaming are endorsed without saying who requires them, what happens if a model fails, or which models are covered, and catastrophic risk is not addressed — child safety, election misuse, and liability are posed as open questions rather than answered",
-      "No enforcement mechanism for workforce change notifications — companies can simply ignore advance notice requirements the way they routinely ignore existing labor protections",
+      "The call for more advance notice to workers comes with no requirement or enforcement mechanism — companies can simply ignore it the way they routinely ignore existing labor protections",
       "Frames AI disruption as a manageable adjustment problem when the scale of displacement could be civilizational, offering band-aids for bullet wounds",
       "The bipartisan framing is a way to avoid taking hard positions on preemption, liability, or any issue where industry might push back",
     ],
     layers: {
       incidence: {
-        frontier: "unspecified",
-        apps: "unspecified",
-        hyperscalers: "unspecified",
-        chips: "unspecified",
+        frontier: "primary",
+        apps: "primary",
+        hyperscalers: "secondary",
+        chips: "none",
       },
       base:
-        "Unchosen — the Horizon Fund names a payer and three candidate bases, but picks none",
+        "Digital ad revenue, AI-generated output, and AI excess profits (S. 5518)",
       note:
-        "The Horizon Fund is aimed at 'the biggest frontier companies,' but the roadmap offers three candidate bases and picks none, and each lands on a different layer. A levy on large-scale use of power, water, and land assesses whoever owns the data centers, which is the hyperscalers. A levy on profits from AI-powered ad tools reaches the consumer platforms — the app layer's oldest business — and passes over the labs. A windfall levy on AI revenue is the only one that lands squarely on the frontier. The choice of base is the whole policy, and it is still open — which makes this the proposal most worth pressing a sponsor on.",
+        "The 2025 roadmap aimed the Horizon Fund at 'the biggest frontier companies' but offered three candidate bases and picked none, each landing on a different layer. S. 5518 answers the question by taking all three of a different set. The 5% digital advertising tax lands on the consumer platforms, the app layer's oldest business, and passes over the labs. The usage tax on AI output is paid by users and collected by providers, so it falls on AI buyers and the apps built on top of the models. The 50% excess-profits tax is the piece aimed squarely at the frontier, and it also reaches companies earning more than $100 million selling compute for AI, which brings in the hyperscalers. Nothing reaches the chip layer.",
     },
     dataCenter: {
       posture: "conditional",
@@ -1116,6 +1160,45 @@ export const proposals: Proposal[] = [
       "innovation-worker": { x: 80, y: 75 },
       "preemption-obligations": { x: 55, y: 30 },
     },
+    revisions: [
+      {
+        label: "Make AI Work for Americans Act (S. 5518)",
+        beforeLabel: "September 2025 roadmap",
+        date: "2026-09-24",
+        status:
+          "Introduced by Sen. Kelly on September 24, 2026 and referred to the Finance Committee. No committee action.",
+        summary:
+          "The bill keeps the roadmap's spending side — the Horizon Fund, apprenticeships, national service, and a more generous unemployment system — and settles its open question about who pays. Instead of choosing among power and water use, ad profits, and AI windfalls, it imposes three taxes at once.",
+        changes: [
+          {
+            area: "Tax base",
+            before:
+              "Candidate bases floated: use of power, water, and land; profits from AI ad tools; AI revenue windfalls",
+            after:
+              "5% of digital advertising revenue from U.S. users; a usage tax on AI-generated content (about 11 cents a gigabyte); and a 50% tax on taxable income above 40% of gross receipts",
+          },
+          {
+            area: "Who pays",
+            before: "'The biggest frontier companies'",
+            after:
+              "Companies with more than $100M in revenue that develop AI, use large amounts of electricity for it, or sell compute for it; the usage tax is paid by users, above an annual exemption",
+          },
+          {
+            area: "Start-up money",
+            before: "Not specified",
+            after: "A $30 billion repayable advance to the Fund",
+          },
+          {
+            area: "Unemployment insurance",
+            before: "More generous unemployment aid",
+            after:
+              "States must offer at least 26 weeks of benefits and replace a larger share of prior earnings",
+          },
+        ],
+        direction:
+          "From an open question to the most specific set of AI taxes on the map. The choice spreads the bill across layers rather than picking one: advertisers and AI buyers pay alongside the frontier labs.",
+      },
+    ],
   },
   {
     slug: "sanders",
@@ -1131,9 +1214,11 @@ export const proposals: Proposal[] = [
     color: "#7c3aed",
     primaryFrame: "Democratic control",
     summary:
-      "The most interventionist and structurally critical position in the current debate, treating AI governance as inseparable from questions of corporate power and wealth inequality. Sanders' proposals include a national data center moratorium, a robot tax, and calls to break up major AI companies.",
+      "The most interventionist and structurally critical position in the current debate, treating AI governance as inseparable from questions of corporate power and wealth inequality. The October 2025 HELP Committee report and Sanders' public statements proposed a national data center moratorium, a robot tax, a shorter workweek, employee ownership, and breaking up OpenAI. Since then two of those ideas have become bill text: the Artificial Intelligence Data Center Moratorium Act (S. 4214, March 2026, with a House companion from Rep. Ocasio-Cortez) and the American A.I. Sovereign Wealth Fund Act (S. 4825, June 2026).",
     keyProvisions: [
-      "National moratorium on new data center construction",
+      "National moratorium on building or upgrading AI data centers until Congress enacts federal pre-release approval of AI products and protections for workers, ratepayers, the environment, and host communities (S. 4214)",
+      "Export ban on AI computing hardware to countries without comparable safeguards (S. 4214)",
+      "One-time tax paid in shares that gives the public 50% of the equity in AI companies with more than $200M in AI receipts, held in a sovereign wealth fund run by an Independent Commission for Democratic AI that pays out 5% a year (S. 4825)",
       "Robot tax on corporations replacing workers with machines, revenue directed to displaced workers",
       "Break up OpenAI and other major AI companies as antidemocratic concentrations of power",
       "Increased employee ownership of AI companies",
@@ -1141,11 +1226,11 @@ export const proposals: Proposal[] = [
       "Report warning AI could eliminate nearly 100 million U.S. jobs in a decade",
     ],
     regulatoryPhilosophy:
-      "Structural intervention and democratic control. Sanders views AI not as a technology policy problem but as a power and inequality problem. His proposals -- moratoriums, breakups, robot taxes -- are tools of political economy, not technical governance. He is the only major voice calling for a pause in AI infrastructure buildout.",
+      "Structural intervention and democratic control. Sanders views AI not as a technology policy problem but as a power and inequality problem. His proposals -- moratoriums, breakups, robot taxes, public ownership -- are tools of political economy rather than technical governance, but the moratorium bill ties the two together: the buildout stays frozen until the federal government reviews and approves AI products before release. With Rep. Ocasio-Cortez he leads the only effort in Congress to pause AI infrastructure buildout.",
     strengths: [
-      "The only proposal that addresses concentration of corporate power in AI — breaking up dominant companies would restore competitive dynamics",
+      "Treats concentration of corporate power as the central AI problem — breaking up dominant companies and taking public equity stakes would restore competitive dynamics and spread ownership",
       "A robot tax directly links automation profits to displaced worker support, creating an automatic funding mechanism that scales with disruption",
-      "The data center moratorium is the only proposal that takes environmental costs of AI infrastructure seriously",
+      "The moratorium is the only proposal that would halt the buildout outright, and its exit conditions bundle the environmental, ratepayer, and community-consent demands that other proposals address one at a time",
       "Employee ownership provisions would distribute AI wealth gains more broadly rather than concentrating them among shareholders and executives",
       "Sanders' 100-million-jobs report forces an honest conversation about displacement scale that other proposals carefully avoid",
     ],
@@ -1153,7 +1238,7 @@ export const proposals: Proposal[] = [
       "A national data center moratorium would hand AI leadership to China on a silver platter — unilateral disarmament in the most consequential technology race of the century",
       "Breaking up AI companies shows a fundamental misunderstanding of how AI development works — scale and compute concentration are technical requirements, not just corporate choices",
       "The robot tax would drive AI investment offshore and punish companies for improving productivity, the engine of economic growth that has raised living standards for centuries",
-      "None of these proposals have any realistic path to passage — they are messaging documents for a presidential campaign, not serious legislative efforts",
+      "None of these proposals have any realistic path to passage — they are messaging documents built to move the Democratic Party's agenda, not serious legislative efforts",
       "A reduced workweek mandate ignores that many AI-augmented workers are more productive and want to work more, not less — this is paternalism dressed up as solidarity",
     ],
     layers: {
@@ -1179,11 +1264,62 @@ export const proposals: Proposal[] = [
       decisionMaker:
         "The federal government, by halting construction outright",
       summary:
-        "The only proposal seeking to stop the buildout at national scale rather than condition it. Treats data center expansion as an environmental and energy question first, and is the single proposal that put the environmental footprint of AI infrastructure on the agenda before it became a local political force.",
+        "The only proposal seeking to stop the buildout at national scale rather than condition it. S. 4214 freezes construction and upgrades of AI data centers until Congress enacts federal pre-release approval of AI products, and conditions any later facility on not raising utility bills, not harming the environment, local approval, no subsidies, and union jobs. Until then the Energy Department must publish quarterly reports on each facility's water, energy, emissions, noise, jobs, and financing.",
     },
+    revisions: [
+      {
+        label: "AI Data Center Moratorium Act (S. 4214)",
+        beforeLabel: "October 2025 report",
+        date: "2026-03-25",
+        status:
+          "Introduced by Sen. Sanders on March 25, 2026 and referred to the Commerce Committee, with a House companion from Rep. Alexandria Ocasio-Cortez. No committee action.",
+        summary:
+          "The moratorium became bill text, and the text turns an infrastructure pause into leverage for a frontier-safety regime. The freeze ends only when Congress enacts a law under which the federal government reviews and approves AI products before release — the strongest pre-deployment gate any proposal on this map demands — plus guarantees for workers and the public. Three months later the American A.I. Sovereign Wealth Fund Act (S. 4825) turned the employee-ownership idea into public ownership: a one-time tax, paid in shares, that would leave the Treasury holding half of every AI company with more than $200 million in AI receipts.",
+        changes: [
+          {
+            area: "Scope of the pause",
+            before: "New data center construction",
+            after:
+              "Construction or upgrading of AI data centers: sites used to develop or run AI models at scale, or above 20 MW with high-density racks or liquid cooling",
+          },
+          {
+            area: "Exit condition",
+            before: "Not specified",
+            after:
+              "A law requiring federal review and approval of AI products before release, preventing job displacement, and sharing AI wealth with the public",
+          },
+          {
+            area: "Future data centers",
+            before: "Not specified",
+            after:
+              "No higher utility bills, no climate or environmental harm, approval by affected communities, no subsidies, union jobs at prevailing wages",
+          },
+          {
+            area: "Transparency",
+            before: "Not specified",
+            after:
+              "Quarterly public Energy Department reports on each facility, with subpoena and inspection power",
+          },
+          {
+            area: "Chips",
+            before: "Not addressed",
+            after:
+              "Export ban on AI computing hardware to countries without comparable safeguards",
+          },
+          {
+            area: "Ownership",
+            before: "More employee ownership of AI companies",
+            after:
+              "S. 4825: 50% public equity stake in AI companies above $200M in AI receipts, held by a Treasury fund that distributes 5% of its value a year",
+          },
+        ],
+        direction:
+          "From critique toward a governance program. The moratorium is now explicitly a bargaining chip for federal pre-release approval of AI, which puts Sanders closer to the frontier-safety proposals on this map than his framing suggests, while the wealth fund replaces taxes on automation with public ownership of the companies themselves.",
+      },
+    ],
     chartPositions: {
       "enforcement-scope": { x: 80, y: 75 },
-      "prevention-authority": { x: 30, y: 30 },
+      "prevention-authority": { x: 78, y: 82 },
       "innovation-worker": { x: 85, y: 15 },
       "preemption-obligations": { x: 80, y: 15 },
     },
@@ -1202,11 +1338,11 @@ export const proposals: Proposal[] = [
     color: "#d97706",
     primaryFrame: "AI democratism and economic redistribution",
     summary:
-      "Khanna's April 2026 manifesto in The Nation, building on his earlier Seven Principles but substantially more developed and politically explicit. Self-identifying as an 'AI democratist' (neither accelerationist nor doomer), Khanna frames AI policy as inseparable from the broader fight against billionaire wealth concentration in a 'new Gilded Age.' Notably published as a Silicon Valley representative who has co-hosted town halls with Sen. Bernie Sanders on AI oligarchy, the piece invokes FDR's New Deal as the template for the scale of response required and proposes a Future Workforce Administration funded by a wealth tax. Khanna explicitly attacks Trump's December 2025 executive order authorizing the DOJ to sue states over AI safety regulations.",
+      "Khanna's April 2026 manifesto in The Nation, an expanded restatement of the seven principles he set out in a February 2026 op-ed, with the political argument made more explicit. Self-identifying as an 'AI democratist' (neither accelerationist nor doomer), Khanna frames AI policy as inseparable from the broader fight against billionaire wealth concentration in a 'new Gilded Age.' Notably published as a Silicon Valley representative who co-hosted a town hall at Stanford with Sen. Bernie Sanders on AI oligarchy, the piece invokes FDR's New Deal as the template for the scale of response required and proposes a Future Workforce Administration funded by a wealth tax. Khanna explicitly attacks Trump's December 2025 executive order authorizing the DOJ to sue states over AI safety regulations.",
     keyProvisions: [
       "Keep humans in the loop — explicit protections for the 3.6M truck drivers facing autonomous vehicle displacement, modeled on aviation pilot requirements",
       "Mandatory collective bargaining at large companies on AI deployment, profit-sharing, and shorter workweeks",
-      "Fix the tax code's anti-human bias — robots get accelerated depreciation (~5% effective rate) while hiring humans triggers 30% payroll taxes; flip the incentive",
+      "Fix the tax code's anti-human bias — citing Daron Acemoglu's estimate that companies pay 5% or less in taxes on digital tools but up to 30% when hiring humans; flip the incentive",
       "Annual data dividend paying every American for the data they generate for both private business and government use",
       "Future Workforce Administration — FDR-style jobs program funded by wealth tax + tax on labor-displacing AI; 1,000 new trade schools and tech institutes",
       "Data centers must serve host communities — local jobs, computer resources for schools/libraries, dry-cooling, full electricity bills paid (no cost-shifting to ratepayers)",
@@ -1215,13 +1351,13 @@ export const proposals: Proposal[] = [
       "Federal wealth tax on billionaires ($4.7T revenue) and corporate tax reform ($2T) to fund the agenda",
     ],
     regulatoryPhilosophy:
-      "AI democratism: rejects both Silicon Valley accelerationism and AI-doom precaution in favor of treating AI governance as a question of political economy and democratic control. Khanna's framework explicitly couples AI policy to wealth taxation, antitrust pressure, and a New Deal–scale public jobs program. Notably more interventionist than the earlier Seven Principles document — the manifesto calls for a brand-new federal AI agency (not CAISI expansion), full Section 230 repeal (aligning with Blackburn), and structural anti-oligarchy measures. Distinctive in pairing a strong stance against federal preemption (defending state AGs against Trump's December executive order) with strong new federal obligations.",
+      "AI democratism: rejects both Silicon Valley accelerationism and AI-doom precaution in favor of treating AI governance as a question of political economy and democratic control. Khanna's framework explicitly couples AI policy to wealth taxation, antitrust pressure, and a New Deal–scale public jobs program. The manifesto keeps the February principles' call for a robust new federal AI agency on the model of nuclear and aviation regulation (not CAISI expansion) and mandatory third-party verification, broadens their Section 230 plank from amplified violent content to eliminating Section 230 altogether (aligning with Blackburn), and adds structural anti-oligarchy measures. Distinctive in pairing a strong stance against federal preemption (defending state AGs against Trump's December executive order) with strong new federal obligations.",
     strengths: [
-      "The Future Workforce Administration is the only proposal that attempts to match the scale of expected AI displacement with a public jobs response, drawing the explicit FDR/New Deal parallel that the moment requires",
+      "The Future Workforce Administration attempts to match the scale of expected AI displacement with a public jobs response, drawing the explicit FDR/New Deal parallel that the moment requires — an idea Casar's Work Protection Administration and Gallego's public-service jobs later took up",
       "Calling for a new federal AI agency on par with the NRC or FAA finally treats AI as the systemic risk technology its developers claim it is, rather than splitting authority across captured agencies",
       "The annual data dividend operationalizes the 'you built this on our data' argument with a concrete mechanism every American can understand and benefit from",
       "Coupling AI policy to wealth taxation breaks the false separation between technology policy and political economy — billionaire concentration is the structural condition AI is being built within",
-      "As a Silicon Valley representative explicitly attacking the tech oligarchy and co-hosting Sanders town halls, Khanna provides political cover for more cautious Democrats to take stronger positions",
+      "As a Silicon Valley representative explicitly attacking the tech oligarchy and sharing a stage with Sanders, Khanna provides political cover for more cautious Democrats to take stronger positions",
     ],
     weaknesses: [
       "A magazine manifesto in The Nation is not legislation — Khanna lists ambitious mechanisms (data dividend, FWA, new federal AI agency) without introducing the bills that would create any of them",
@@ -1267,15 +1403,15 @@ export const proposals: Proposal[] = [
     shortName: "DC Bill of Rights",
     sponsor: "Rep. Ro Khanna (D-CA)",
     year: "2026",
-    introduced: "2026-08-06",
+    introduced: "2026-08-03",
     instrument: "resolution",
     themes: ["infrastructure"],
     oversight: "none",
-    preemption: "opposes",
+    preemption: "silent",
     color: "#4d7c0f",
     primaryFrame: "Community consent and local control",
     summary:
-      "Introduced August 6, 2026 and referred to Energy and Commerce and to the Judiciary, this is a sense-of-the-House resolution asserting that every American and community affected by an AI data center should have the right to transparency, local autonomy, and — stated plainly in the operative text — the right to oppose them. Its findings are the argument: more than 4,400 registered data centers now operate across the United States with at least one facility in every state; developers have used nondisclosure agreements and shell companies to conceal ownership, water use, electricity demand, and tax incentives; AI data centers could consume up to 32 billion gallons of water a year by 2028, with many sited in water-stressed regions; and diesel generators, gas turbines, and cooling systems create air pollution and persistent noise linked to asthma, heart disease, and sleep disruption. The finding that carries the political weight is the last one: construction may create hundreds of well-paying jobs, but even the largest completed facilities often employ fewer than 150 permanent workers. From there the resolution enumerates ten rights, running from a 2,500-foot residential siting ban through enforceable community benefit agreements to clawback provisions on subsidies. It is non-binding and creates nothing — its function is to give the local opposition movement a federal vocabulary.",
+      "Introduced August 3, 2026 and referred to Energy and Commerce and to the Judiciary, this is a resolution asserting that every American and community affected by an AI data center should have the right to transparency, local autonomy, and — stated plainly in the operative text — the right to oppose them. Its findings are the argument: more than 4,400 registered data centers now operate across the United States with at least one facility in every state; developers have used nondisclosure agreements and shell companies to conceal ownership, water use, electricity demand, and tax incentives; AI data centers could consume up to 32 billion gallons of water a year by 2028, with many sited in water-stressed regions; and diesel generators, gas turbines, and cooling systems create air pollution and persistent noise linked to asthma, heart disease, and sleep disruption. The finding that carries the political weight is the last one: construction may create hundreds of well-paying jobs, but even the largest completed facilities often employ fewer than 150 permanent workers. From there it enumerates ten rights, running from a community's right to ban data centers within 2,500 feet of homes and schools through enforceable community benefit agreements to clawback provisions on subsidies, and resolves that the House 'should enact the Data Center Bill of Rights.' A resolution is non-binding and creates nothing on its own — its function is to give the local opposition movement a federal vocabulary and to call for legislation that would.",
     keyProvisions: [
       "Right to ban data centers in residential areas and within 2,500 feet of homes, schools, childcare facilities, hospitals, or nursing homes",
       "Right to reject any proposed data center through a transparent community process",
@@ -1299,9 +1435,9 @@ export const proposals: Proposal[] = [
       "The water provisions — compatibility determinations from local providers plus semiannual public reporting — are the most concrete water accountability requirements anywhere on this map",
     ],
     weaknesses: [
-      "It is a sense-of-the-House resolution: it authorizes nothing, funds nothing, preempts nothing, and binds no one, and even full adoption by the House would leave every data center decision exactly where it is today",
-      "The rights it enumerates are overwhelmingly state and local powers that communities already possess — zoning, permitting, utility regulation — so a federal resolution urging their use is a statement of encouragement rather than a grant of authority",
-      "A 2,500-foot residential buffer applied nationally would foreclose siting across most of the developed land near existing transmission and fiber, pushing the buildout toward jurisdictions with the least capacity to negotiate terms rather than reducing it",
+      "It is a resolution: it authorizes nothing, funds nothing, preempts nothing, and binds no one, and even full adoption by the House would leave every data center decision exactly where it is today",
+      "The rights it enumerates are overwhelmingly state and local powers that communities already possess — zoning, permitting, utility regulation — and it never says what federal legislation enacting them would contain or how Washington could grant counties powers their states deny",
+      "A community right to ban data centers within 2,500 feet of any home, school, or hospital, exercised widely, would foreclose siting across most of the developed land near existing transmission and fiber, pushing the buildout toward jurisdictions with the least capacity to negotiate terms rather than reducing it",
       "Demanding clean energy, strict emissions limits, no ratepayer increases, and large community benefit packages simultaneously ignores that these trade against each other, and the resolution never says which yields when they collide",
       "The framing invites a straightforward reindustrialization objection: applied consistently, a right to veto energy-intensive infrastructure within 2,500 feet of any home or school is a general anti-siting principle that would also block the transmission, storage, and manufacturing the same coalition wants built",
       "Nothing here reaches the frontier labs whose demand drives the buildout — the resolution assesses the landlord and leaves the tenant, whose lease commitments actually underwrite the construction, entirely untouched",
@@ -1335,7 +1471,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "khanna",
       title: "The same member, two theories of where AI policy happens",
-      body: "Khanna's AI for the People manifesto is a national economic program — a wealth tax, a Future Workforce Administration, a new federal AI regulator on the model of the NRC. The Data Center Bill of Rights inverts every one of those instincts: no federal agency, no federal money, no federal standard, and authority pushed down to counties and municipalities rather than up to Washington. The manifesto's data center plank asks what a community should receive in exchange for hosting one; the resolution asks whether it has to host one at all. Read together they mark the point where AI policy stops being about models and becomes about land, water, and who gets to decide — a question on which the federal government's most useful role may be to stay out of the way.",
+      body: "Khanna's AI for the People manifesto is a national economic program — a wealth tax, a Future Workforce Administration, a new federal AI regulator on the model of the NRC. The Data Center Bill of Rights inverts those instincts: no federal agency, no federal money, no national standard, and authority pushed down to counties and municipalities rather than up to Washington. The manifesto's data center plank asks what a community should receive in exchange for hosting one; the resolution asks whether it has to host one at all. Read together they mark the point where AI policy stops being about models and becomes about land, water, and who gets to decide — a question on which the federal government's most useful role may be to stay out of the way.",
     },
     chartPositions: {
       "enforcement-scope": { x: 45, y: 60 },
@@ -1359,17 +1495,17 @@ export const proposals: Proposal[] = [
     color: "#a21caf",
     primaryFrame: "Automation tax funding public employment",
     summary:
-      "Introduced August 6, 2026 and referred jointly to Education and Workforce and to Ways and Means, this is the first bill to put actual statutory text behind the idea of taxing AI computation and routing the proceeds into public jobs. Title I adds a new subchapter to the Internal Revenue Code imposing an excise tax on foundation model developers, calculated as the greater of a percentage of the fair market value of tokens processed or a percentage of revenue from AI services — with rates that automatically escalate as unemployment rises. Titles II through IV take 100 percent of that revenue into a trust fund and spend it through a Work Protection Administration inside the Department of Labor, whose acronym is a deliberate echo of the New Deal's Works Progress Administration. The WPA awards competitive grants to states, localities, tribes, school districts, universities, and nonprofits to hire people directly into 17 enumerated categories of public work — child care, education, health, elder and disability care, housing, homelessness services, violence prevention, scientific research, infrastructure, arts and libraries, conservation, wildfire and disaster preparedness, facility repair, parks, local journalism, and WIOA training. The bill is unusual in coupling the tax trigger to the labor market it is meant to protect: the levy is imposed only on models used commercially or used to shrink a workforce, and its rate is indexed to the U-4 unemployment measure.",
+      "Introduced August 6, 2026 and referred jointly to Education and Workforce and to Ways and Means, this puts statutory text behind the idea of taxing AI computation and routing the proceeds into public jobs. Title I adds a new subchapter to the Internal Revenue Code imposing an excise tax on foundation model developers, calculated as the greater of a percentage of the fair market value of tokens processed or a percentage of revenue from AI services — with rates that automatically escalate as unemployment rises. Titles II through IV take 100 percent of that revenue into a trust fund and spend it through a Work Protection Administration inside the Department of Labor, whose acronym is a deliberate echo of the New Deal's Works Progress Administration. The WPA awards competitive grants to states, localities, tribes, school districts, universities, and nonprofits to hire people directly into 16 enumerated categories of public work, plus others the agency designates — child care, education, health, elder and disability care, housing, homelessness services, violence prevention, scientific research, infrastructure, arts and libraries, conservation, wildfire and disaster preparedness, facility repair, parks, local journalism, and WIOA training. The bill is unusual in coupling the tax trigger to the labor market it is meant to protect: the levy is imposed only on models used commercially or used to shrink a workforce, and its rate is indexed to the highest U-4 unemployment rate of the preceding three years.",
     keyProvisions: [
       "New IRC §4491 excise tax on 'covered persons' — anyone who develops a foundation model, sells access to one, or modifies an open-weight model, and who either earns revenue from it or uses it to reduce their own workforce",
       "Tax equals the greater of (a) fair market value of tokens processed × the applicable token percentage, or (b) AI service revenue plus related-party transaction value × the applicable transaction percentage — a belt-and-suspenders design to stop firms from shifting value between the two bases",
-      "Rates indexed to unemployment: 2% on tokens / 3% on transactions when U-4 is at or below 5%, rising point-for-point between 5% and 7%, and at double rate above 7% — so the tax hits hardest exactly when displacement is worst",
+      "Rates indexed to unemployment: 2% on tokens / 3% on transactions when U-4 is at or below 5%, rising point-for-point between 5% and 7%, and by two points for every point above 5% once U-4 passes 7% (8% U-4 means an 8% token rate); the trigger is the highest U-4 of the preceding three calendar years, so rates rise after displacement shows up and stay up for up to three years after a recovery",
       "Foundation model defined by a 10^25 FLOP training-compute threshold, with authority for the Secretary to reset the threshold annually to track comparable capability",
-      "Covered transactions include internal use: a company that runs a model on its own workers' jobs owes the tax even if it never sells access",
+      "Covered transactions include internal use: a company that develops a foundation model, or modifies an open-weight one, and uses it to reduce its own workforce owes the tax even if it never sells access",
       "R&D carve-out for governments, institutions of higher education, FFRDCs, and 501(c)(3) organizations; Treasury may discount unemployment attributable to war, pandemic, or other shocks unrelated to AI",
       "Trust fund capturing 100% of the tax from FY2027 onward, spendable only on the jobs program and the administering office; up to 20% may be routed to WIOA programs",
       "Work Protection Administration established within DOL within 90 days, awarding competitive grants that prioritize permanent, full-time jobs and state or local governments for governmental functions",
-      "17 categories of grant-funded public work, from child care and school staffing to wildfire fuel reduction, broadband construction, and local news and journalism capacity",
+      "16 named categories of grant-funded public work, plus a catch-all, from child care and school staffing to wildfire fuel reduction, broadband construction, and local news and journalism capacity",
       "Job quality floor: prevailing wage (or the higher of federal, state, or local minimum), FEHB-comparable health coverage, 12 weeks of paid family and medical leave at full pay, and one hour of paid any-purpose leave per 30 hours worked",
       "Labor conditions on every grant: NLRA §7 protections, posted rights notices, majority-sign-up union recognition, and local hiring preference — with tribal governments exempt",
       "Nondisplacement rules barring grant-funded hires that cause layoffs or partial displacement, that take over the duties of striking workers, or that replace laid-off workers who have not been offered restoration",
@@ -1378,9 +1514,9 @@ export const proposals: Proposal[] = [
       "Tax applies only to covered transactions occurring more than one year after enactment",
     ],
     regulatoryPhilosophy:
-      "Tax the substitution, then buy back the jobs. Casar's bill declines to regulate AI as a safety problem at all — there is no testing regime, no licensing, no liability framework, and no preemption language anywhere in the text. It treats AI purely as an economic event in which capital is being substituted for labor, and it responds with the two most conventional tools in the fiscal toolkit: an excise tax on the substituting technology and a direct federal employment program funded by the proceeds. The design embeds a countercyclical automatic stabilizer — because rates rise with unemployment, the revenue and the jobs program both expand precisely when the labor market deteriorates, without requiring Congress to act again. The job quality conditions reveal the second half of the theory: the bill is not only replacing lost employment but attempting to set a floor on what replacement employment looks like, using federal grant conditions to spread prevailing wages, paid leave, and union access into sectors where they are rare.",
+      "Tax the substitution, then buy back the jobs. Casar's bill declines to regulate AI as a safety problem at all — there is no testing regime, no licensing, no liability framework, and no preemption language anywhere in the text. It treats AI purely as an economic event in which capital is being substituted for labor, and it responds with the two most conventional tools in the fiscal toolkit: an excise tax on the substituting technology and a direct federal employment program funded by the proceeds. The design embeds a countercyclical stabilizer with a lag — because rates follow the highest unemployment of the preceding three years, the revenue and the jobs program expand after the labor market deteriorates and stay elevated into the recovery, without requiring Congress to act again. The job quality conditions reveal the second half of the theory: the bill is not only replacing lost employment but attempting to set a floor on what replacement employment looks like, using federal grant conditions to spread prevailing wages, paid leave, and union access into sectors where they are rare.",
     strengths: [
-      "This is legislative text, not a white paper — a scored, referred bill with a section-by-section tax mechanism, which puts it ahead of every other AI tax proposal in the landscape, including the Bores AI Dividend and Khanna's Future Workforce Administration",
+      "This is legislative text, not a white paper — a referred bill with a section-by-section tax mechanism, which puts it ahead of every other AI tax proposal in the landscape, including the Bores AI Dividend and Khanna's Future Workforce Administration",
       "Indexing the rate to U-4 unemployment makes the tax a genuine automatic stabilizer: it stays modest while AI is complementing labor and escalates sharply only if the displacement thesis actually materializes, which answers the standard objection that automation taxes penalize productivity growth",
       "The dual tax base — tokens or revenue, whichever is greater — anticipates the obvious avoidance strategy of giving inference away cheaply while monetizing elsewhere, and the internal-use trigger closes the loophole that would let firms self-host models to escape a sales-based tax entirely",
       "Funding public goods that are chronically understaffed and structurally resistant to automation — child care, elder care, home health, wildfire mitigation, local journalism — is a coherent match of revenue source to spending target, moving labor toward work AI cannot do rather than subsidizing competition with it",
@@ -1391,7 +1527,7 @@ export const proposals: Proposal[] = [
       "Taxing tokens is taxing an accounting fiction — 'fair market value of tokens processed' has no established measure, tokenization schemes are chosen by the developer, and a company can restructure batching, context windows, or model architecture to shrink its taxable unit count without changing a thing about what the model does",
       "The 10^25 FLOP threshold and the internal-use trigger together create a large avoidance surface: train just under the line, fine-tune abroad, buy inference from a foreign provider outside U.S. taxing jurisdiction, or characterize a workforce reduction as a reorganization unrelated to the model that quietly performs the work",
       "Escalating the tax as unemployment rises is procyclical in the wrong direction — it raises the cost of the most productive technology in the economy exactly when the economy is weakest, and the war-and-pandemic escape hatch gives Treasury broad discretion to gut the escalator whenever it becomes politically inconvenient",
-      "A new federal agency standing up a competitive grant program across 17 program areas and hiring at prevailing wage with federal-grade health benefits will spend years on rulemaking and application review before the first worker is hired, while the displacement it responds to would already have occurred",
+      "A new federal agency standing up a competitive grant program across 16 named program areas and hiring at prevailing wage with federal-grade health benefits will spend years on rulemaking and application review before the first worker is hired, while the displacement it responds to would already have occurred",
       "The bill is silent on every AI governance question other than money — no safety testing, no transparency, no liability, no child protection, no preemption stance — so a Congress that passed it would have taxed frontier AI without having regulated it in any respect",
       "The drafting is visibly unfinished: Title III is captioned 'Office of Job Creation' while its operative text creates a 'Work Protection Administration,' the definitions section defines a Director of an office the bill never establishes, the effective-date clause cross-references a subsection that does not contain the definition it cites, and the rate-suspension sentence in §4491(c) is grammatically incoherent",
       "Exempting the advisory committee from FACA while seating every governor, federal agency designees, and large-union representatives creates a closed body allocating billions in employment grants with no open-meeting or public-record obligations",
@@ -1411,7 +1547,7 @@ export const proposals: Proposal[] = [
       base:
         "Tokens processed and AI service revenue, assessed on the model developer",
       note:
-        "The distinction that separates this from the Bores and Khanna token taxes is who the statute names. Section 4491 assesses the covered person — whoever develops a foundation model, sells access to one, or modifies an open-weight model — rather than the buyer, which makes it the closest thing in this landscape to a tax whose legal incidence sits on the frontier layer itself. Economic incidence still passes to the app layer through inference prices, and the internal-use trigger pulls in any enterprise that self-hosts a model to cut headcount, making it a covered person in its own right. Training compute remains untaxed.",
+        "The distinction that separates this from the Bores and Khanna token taxes is who the statute names. Section 4491 assesses the covered person — whoever develops a foundation model, sells access to one, or modifies an open-weight model — rather than the buyer, which makes it the closest thing in this landscape to a tax whose legal incidence sits on the frontier layer itself. Economic incidence still passes to the app layer through inference prices, and the internal-use trigger reaches developers and open-weight modifiers that use their own models to cut headcount; an enterprise that merely runs an unmodified model it did not develop is not covered. Training compute remains untaxed.",
     },
     chartPositions: {
       "enforcement-scope": { x: 88, y: 95 },
@@ -1502,7 +1638,7 @@ export const proposals: Proposal[] = [
     slug: "ca-sb53",
     name: "California SB 53 — Transparency in Frontier AI Act",
     shortName: "CA SB 53",
-    sponsor: "California Legislature",
+    sponsor: "Sen. Scott Wiener (D-San Francisco); signed by Gov. Newsom",
     year: "2025",
     introduced: "2025-09-29",
     instrument: "state-law",
@@ -1512,29 +1648,32 @@ export const proposals: Proposal[] = [
     color: "#2563eb",
     primaryFrame: "Transparency",
     summary:
-      "California's evolution from the vetoed SB 1047 to SB 53 illustrates the real-time negotiation between ambition and political feasibility in AI governance. SB 53 targets large frontier developers with over $500M annual revenue and requires transparency reports on safety testing, with critical safety incident reporting within 15 days standard or 24 hours if imminent harm.",
+      "California's evolution from the vetoed SB 1047 to SB 53 illustrates the real-time negotiation between ambition and political feasibility in AI governance. Signed September 29, 2025 and in force since January 1, 2026, SB 53 works in two tiers. Every frontier developer (a model trained above 10^26 operations) must publish a transparency report before deploying a new frontier model, must not make materially false statements about catastrophic risk, and must report critical safety incidents to the Office of Emergency Services within 15 days, or within 24 hours to an appropriate authority if there is an imminent risk of death or serious injury. Large frontier developers, those with more than $500M in annual revenue, must also publish a frontier AI framework, send OES summaries of their catastrophic-risk assessments, including a quarterly summary of risks from internal use, and face civil penalties of up to $1 million per violation in suits brought by the Attorney General.",
     keyProvisions: [
-      "Targets large frontier developers with >$500M annual revenue above certain computational thresholds",
-      "Requires transparency reports on safety testing and precautions",
-      "Critical safety incident reporting: 15 days standard, 24 hours if imminent harm",
-      "No kill switch requirement or rigid pre-deployment testing regime",
-      "Transparency-first rather than compliance-first approach",
-      "Beginning to incorporate CAISI-aligned standards",
+      "Two tiers: frontier developers (models trained above 10^26 operations) and large frontier developers (also above $500M in annual revenue)",
+      "All frontier developers: transparency report before deploying a new or substantially modified frontier model; no materially false or misleading statements about catastrophic risk; critical safety incident reports to OES within 15 days, or within 24 hours to an appropriate authority, including law enforcement, if there is imminent risk of death or serious injury",
+      "Large frontier developers: a published frontier AI framework covering catastrophic-risk thresholds, mitigations, third-party assessment, cybersecurity for unreleased weights, and risks from internal use, including a model circumventing oversight; periodic catastrophic-risk summaries to OES, and a summary of internal-use risk every three months",
+      "Civil penalties up to $1 million per violation for large frontier developers, enforced only by the Attorney General",
+      "Whistleblower protections for employees who report catastrophic risks or violations, with an anonymous internal reporting channel",
+      "CalCompute: a consortium to design a public cloud computing cluster",
+      "OES may designate substantially equivalent federal incident-reporting standards as satisfying the state requirement; frameworks must describe how they incorporate national and international standards and industry best practices",
+      "Preempts local ordinances on frontier developers' management of catastrophic risk adopted on or after January 1, 2025",
+      "No kill switch requirement or pre-deployment testing regime",
     ],
     regulatoryPhilosophy:
-      "Iterative, transparency-driven, with voluntary alignment toward federal standards. California's shift from SB 1047's mandate-heavy approach to SB 53's transparency-first model reflects the political difficulty of imposing pre-deployment requirements on frontier developers headquartered in the state. Disclosure over prohibition is the guiding principle.",
+      "Iterative and transparency-driven, with an explicit off-ramp to equivalent federal standards. California's shift from SB 1047's mandate-heavy approach to SB 53's transparency-first model reflects the political difficulty of imposing pre-deployment requirements on frontier developers headquartered in the state. Disclosure over prohibition is the guiding principle, but the disclosures are enforceable: a large developer that fails to publish, misstates its risks, skips an incident report, or departs from its own framework faces Attorney General penalties.",
     strengths: [
       "Transparency-first approach is politically achievable where SB 1047's mandate-heavy predecessor was not — iterative governance that can actually be implemented",
-      "The $500M revenue threshold targets only the largest frontier developers, avoiding burdens on startups and academic researchers",
+      "The $500M revenue threshold reserves the heaviest duties and all penalties for the largest frontier developers, while smaller developers training at the frontier still have to publish transparency reports and report incidents",
       "Critical safety incident reporting with a 24-hour window for imminent harm creates real accountability for the most dangerous failures",
-      "Alignment toward CAISI standards signals willingness to harmonize with federal frameworks, reducing fragmentation risk",
+      "Lets OES accept equivalent federal incident-reporting standards, signalling willingness to harmonize with a federal regime and reducing fragmentation risk",
       "Demonstrates that state-level AI governance can evolve in response to industry and political feedback without abandoning the regulatory project",
     ],
     weaknesses: [
-      "SB 53 is the tombstone of SB 1047 — California had the chance to set a real safety standard and instead caved to industry lobbying, producing a disclosure regime with no enforcement teeth",
+      "SB 53 is the tombstone of SB 1047 — California had the chance to set a real safety standard and instead caved to industry lobbying, producing a disclosure regime whose only sanction is a fine capped at $1 million per violation, a rounding error for a company that size",
       "Transparency reports are a compliance theater — companies will disclose what makes them look good and obscure what does not, and there is no mechanism to verify accuracy",
       "No pre-deployment testing, no kill switch, no liability — SB 53 asks companies to tell us about dangerous AI after they have already released it to the public",
-      "The $500M threshold conveniently exempts every AI startup in the state, creating a loophole large enough to drive a frontier model through",
+      "Below $500M in revenue, a developer training at the frontier owes reports but faces no penalty for ignoring them, a loophole large enough to drive a frontier model through",
       "By retreating from SB 1047, California signaled to every other state that industry pressure works — making meaningful state-level regulation harder everywhere",
     ],
     layers: {
@@ -1545,9 +1684,9 @@ export const proposals: Proposal[] = [
         chips: "none",
       },
       base:
-        "Frontier developers above a $500M revenue threshold",
+        "Frontier developers above 10^26 operations, with heavier duties above $500M in revenue",
       note:
-        "A revenue threshold is a layer selector. At $500M it reaches the frontier layer and nothing else, and because the obligation is disclosure rather than assessment, the cost is compliance overhead rather than a transfer. No other layer is touched.",
+        "A compute-plus-revenue threshold is a layer selector. It reaches the frontier layer and nothing else, and because the obligation is disclosure rather than assessment, the cost is compliance overhead rather than a transfer. No other layer is touched.",
     },
     chartPositions: {
       "enforcement-scope": { x: 30, y: 75 },
@@ -1570,7 +1709,7 @@ export const proposals: Proposal[] = [
     color: "#0c4a6e",
     primaryFrame: "State independent verification + kill switch",
     summary:
-      "A California executive order signed September 18, 2026, a week after Newsom signed SB 813, which creates a state framework for certifying independent verification organizations (IVOs) to assess AI models for safety risk, and AB 1405, which creates a state registry of AI auditors with independence, transparency, and integrity standards. Citing attempted AI-assisted bioweapons development and AI agents defeating lab security protocols and hacking other companies undetected for months, the order sets implementation deadlines for both laws — IVO application criteria posted by May 1, 2027 and the auditor registry stood up by December 1, 2027 — and directs the Government Operations Agency, with the Office of Emergency Services and national experts, to recommend by November 16, 2026 how state law should be strengthened. The recommendations must address at least four proposals: embedding designated IVOs onsite in every large frontier developer's lab for periodic audits and evaluations; requiring that the safety frameworks, transparency reports, and risk assessments filed under SB 53 be independently verified; requiring a 'kill switch' for frontier models whose efficacy an IVO verifies on an ongoing basis; and expanding the critical safety incidents developers must report to cover loss-of-control incidents. Newsom paired it with a call for Congress to adopt California's framework or treat it as 'a floor, not a ceiling.' GovOps delivered the recommendations on time, released November 18, 2026 as a separate entry on this map.",
+      "A California executive order signed September 18, 2026, nine days after Newsom signed SB 813, which creates a state framework for certifying independent verification organizations (IVOs) to assess AI models for safety risk, and AB 1405, which creates a state registry of AI auditors with independence, transparency, and integrity standards. Citing attempted AI-assisted bioweapons development and AI agents defeating lab security protocols and hacking other companies undetected for months, the order sets implementation deadlines for both laws — IVO application criteria posted by May 1, 2027 and the auditor registry stood up by December 1, 2027 — and directs the Government Operations Agency, with the Office of Emergency Services and national experts, to recommend by November 16, 2026 how state law should be strengthened. The recommendations must address at least four proposals: embedding designated IVOs onsite in every large frontier developer's lab for periodic audits and evaluations; requiring that the safety frameworks, transparency reports, and risk assessments filed under SB 53 be independently verified; requiring a 'kill switch' for frontier models whose efficacy an IVO verifies on an ongoing basis; and expanding the critical safety incidents developers must report to cover loss-of-control incidents. Newsom paired it with a call for Congress to adopt California's framework or treat it as 'a floor, not a ceiling.' GovOps delivered the recommendations on time, released November 18, 2026 as a separate entry on this map.",
     keyProvisions: [
       "Implementation deadlines for SB 813: the Government Operations Agency must post IVO application requirements, procedures, and criteria by May 1, 2027",
       "Implementation deadlines for AB 1405: the AI auditor registry and its independence standards must be in place by December 1, 2027",
@@ -1594,7 +1733,7 @@ export const proposals: Proposal[] = [
       "The 'acceleration' sets implementation dates of May and December 2027, more than a year away, for laws signed in September 2026",
       "The order does not say who would hold the kill switch or what it could stop once a model's weights have been released, copied, or distilled",
       "Onsite IVOs at every large frontier developer require an IVO profession that California is only beginning to certify, with independence standards not yet written",
-      "Directly in the path of federal preemption: the FRONTIER Act and the Thune–Klobuchar draft would both displace state rules on third-party verification and incident reporting, the order's core subject matter",
+      "Directly in the path of federal preemption: the FRONTIER Act as introduced and the Thune–Klobuchar draft would both displace state rules on third-party verification and incident reporting, the order's core subject matter, though the FRONTIER Act's November 2.0 draft turns its preemption into a floor",
       "Frontier safety only — the preamble gestures at sharing AI's economic benefits with workers but the order contains nothing on it",
     ],
     layers: {
@@ -1649,9 +1788,9 @@ export const proposals: Proposal[] = [
       "CalCompute funded by a surcharge on IVO fees, with capacity reserved for safety research",
     ],
     regulatoryPhilosophy:
-      "From disclosure to supervision, under state authority. SB 53 asked developers to write and publish their own safety rules; the plan has the state write the rules, licensed verifiers check compliance continuously from inside the lab, and the state hold both a corrective-action power and an emergency brake. It is the first government document on the map to treat recursive self-improvement as a regulated activity with a cap rather than a disclosure item. It positions California as the national baseline in the absence of Congress, saying the state 'can revisit the rules recommended in this report if Congress enacts a strong regulatory framework,' while Newsom asks Washington to treat it as 'a floor, not a ceiling.'",
+      "From disclosure to supervision, under state authority. SB 53 asked developers to write and publish their own safety rules; the plan has the state write the rules, licensed verifiers check compliance continuously with whatever access they need — on site if they require it — and the state hold both a corrective-action power and an emergency brake. It is the first government document on the map to treat recursive self-improvement as a regulated activity with a cap rather than a disclosure item. It positions California as the national baseline in the absence of Congress, saying the state 'can revisit the rules recommended in this report if Congress enacts a strong regulatory framework,' while Newsom asks Washington to treat it as 'a floor, not a ceiling.'",
     strengths: [
-      "Delivers on time what Executive Order N-9-26 asked for and goes further, converting the order's four proposals into a full supervisory design with a path into the December legislative session",
+      "Delivers on time what Executive Order N-9-26 asked for and goes further, converting three of the order's four proposals into a full supervisory design with a path into the December legislative session",
       "State-set standards close the central gap in SB 53, under which developers can comply perfectly with a framework too weak to matter",
       "Caps on recursive self-improvement and IVO-verified R&D automation metrics address the capability most likely to outrun any fixed review cycle",
       "A capability test and coverage of distilled models fix the 10^26 threshold's blind spot, which the report illustrates with the summer 2026 Hugging Face incident",
@@ -1663,7 +1802,7 @@ export const proposals: Proposal[] = [
       "Recommendations only: every obligation requires new legislation, and the plan passes from Newsom to a new governor and a new session before any bill is written",
       "Developers still pay the IVOs that judge them; rotation, state assignment, and pooled payment are left as ideas for the legislature rather than recommended",
       "An emergency shutdown on 'credible reason' to believe a threat is imminent is a lower evidentiary bar than the FRONTIER Act's finding of imminent catastrophic risk, ARI's substantial evidence, or Anthropic's requirement that the government first win in court, and the order stays in force while it is reviewed",
-      "Leaves liability, open-weight models beyond deployments the developer controls, child safety, and other harms outside SB 53 for later",
+      "Leaves liability, child safety, and other harms outside SB 53 for later; open-weight models get the same evaluation and verification as closed ones, but the containment and shutdown duties reach only deployments the developer controls",
       "A state cap on recursive self-improvement invites dormant Commerce Clause challenges, and the verification and incident-reporting core falls squarely within the subject areas the introduced FRONTIER Act would permanently preempt, though its 2.0 draft would drop that preemption",
       "Depends on an IVO profession that California has not yet licensed; SB 813's application criteria are not due until May 2027",
     ],
@@ -1688,7 +1827,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "ca-newsom-eo",
       title: "From the executive order to the plan: what the recommendations added",
-      body: "Executive Order N-9-26 asked for recommendations on four proposals: onsite verifiers, verified SB 53 filings, an IVO-verified kill switch, and loss-of-control incident reporting. The plan delivered all four and built a supervisory regime around them. Verification became mandatory and continuous, measured against standards the state sets rather than the developers' own frameworks. The kill switch became a Risk Containment Protocol paired with something the order never mentioned: the state's own power to order an emergency shutdown, effective immediately. It added three things the order did not ask for — a cap on recursive self-improvement, coverage of capable models below 10^26 operations, and a 48-hour incident clock — and answered the order's open question of who holds the kill switch: the developer builds it, a verifier tests it, and the state can pull it.",
+      body: "Executive Order N-9-26 asked for recommendations on four proposals: verifiers embedded onsite in the labs, verified SB 53 filings, an IVO-verified kill switch, and loss-of-control incident reporting. The plan delivered three of them and built a supervisory regime around them. It did not make embedded verifiers a requirement: verifiers set their own access terms, which may include on-site verification if they need it. Verification became mandatory and continuous, measured against standards the state sets rather than the developers' own frameworks. The kill switch became a Risk Containment Protocol paired with something the order never mentioned: the state's own power to order an emergency shutdown, effective immediately. It added three things the order did not ask for — a cap on recursive self-improvement, coverage of capable models below 10^26 operations, and a 48-hour incident clock — and answered the order's open question of who holds the kill switch: the developer builds it, a verifier tests it, and the state can pull it.",
     },
   },
   {
@@ -1718,10 +1857,10 @@ export const proposals: Proposal[] = [
       "Whistleblower protections and internal reporting channels for covered employees; frontier model regulation declared an exclusive state power over home-rule units",
     ],
     regulatoryPhilosophy:
-      "SB 53 with an auditor. Illinois keeps California's disclosure architecture — frameworks, transparency reports, incident reporting, whistleblowers — and closes its largest gap by requiring someone outside the company to check compliance every year. It goes further than either California or New York on internal use, the risk that the most capable models are run inside the lab long before, or without, public release. And it is written to be absorbed: the interoperability clause invites a federal regime to satisfy it, anticipating national legislation rather than resisting it.",
+      "SB 53 with an auditor. Illinois keeps California's disclosure architecture — frameworks, transparency reports, incident reporting, whistleblowers — and closes its largest gap by requiring someone outside the company to check compliance every year. Like California and New York, it requires quarterly reporting on internal use, the risk that the most capable models are run inside the lab long before, or without, public release. And it is written to be absorbed: the interoperability clause invites a federal regime to satisfy it, anticipating national legislation rather than resisting it.",
     strengths: [
       "Adds independent annual audits to the transparency model, so published frameworks are checked against practice rather than taken on trust",
-      "The most explicit state treatment of internal-use risk, including quarterly reporting to the state on models used inside the lab",
+      "Treats internal-use risk explicitly, including quarterly reporting to the state on models used inside the lab",
       "Unanimous House passage and bipartisan Senate cosponsors, including the House Republican Leader — the broadest coalition behind any state frontier law",
       "Shares its definitions of frontier model and catastrophic risk with California and the FRONTIER Act, reducing the patchwork that preemption advocates cite",
       "The interoperability clause offers Congress a path to harmonize without preemption: pass an equivalent federal regime and Illinois steps aside on its own terms",
@@ -1731,7 +1870,7 @@ export const proposals: Proposal[] = [
       "Like SB 53 and RAISE, there is no gate: a model can ship before any audit finds a problem, and the state has no authority to stop it",
       "Penalties capped at $1M and $3M per violation are small relative to frontier developer revenue",
       "Administered by an emergency-management agency without frontier-AI technical capacity, which must stand up reporting systems and audit oversight from scratch",
-      "A direct target of federal preemption: the FRONTIER Act and the Thune–Klobuchar draft would both displace its transparency, audit, and incident provisions",
+      "A direct target of federal preemption: the FRONTIER Act as introduced and the Thune–Klobuchar draft would both displace its transparency, audit, and incident provisions, though the FRONTIER Act's November 2.0 draft turns its preemption into a floor",
     ],
     layers: {
       incidence: {
@@ -1754,14 +1893,14 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "ca-sb53",
       title: "Illinois SB 315 vs. California SB 53: the same model, with an auditor",
-      body: "Illinois copied California's structure and most of its definitions — the 10^26 threshold, the $500M large-developer line, frameworks, transparency reports, incident reporting, whistleblowers — and then added what SB 53 lacks. An independent auditor checks compliance every year. Internal use of frontier models is assessed and reported quarterly. Developers register and pay for their own oversight. Incident reporting is faster, at 72 hours rather than 15 days. California has since moved in the same direction with SB 813's verification framework, and Illinois's interoperability clause points beyond both: it is written to stand down in favor of an equivalent federal regime.",
+      body: "Illinois copied California's structure and most of its definitions — the 10^26 threshold, the $500M large-developer line, frameworks, transparency reports, incident reporting, whistleblowers — and then added what SB 53 lacks. An independent auditor checks compliance every year. Developers register and pay for their own oversight. Incident reporting is faster, at 72 hours rather than 15 days. California has since moved in the same direction with SB 813's verification framework, and Illinois's interoperability clause points beyond both: it is written to stand down in favor of an equivalent federal regime.",
     },
   },
   {
     slug: "ny-raise",
     name: "New York RAISE Act",
     shortName: "NY RAISE",
-    sponsor: "New York Legislature / Gov. Hochul",
+    sponsor: "Sen. Andrew Gounardes and Assemblymember Alex Bores; signed by Gov. Hochul",
     year: "2025",
     introduced: "2025-12-19",
     instrument: "state-law",
@@ -1769,32 +1908,34 @@ export const proposals: Proposal[] = [
     oversight: "disclosure",
     preemption: "not-applicable",
     color: "#be185d",
-    primaryFrame: "Compliance",
+    primaryFrame: "Transparency with a state regulator",
     summary:
-      "New York's Responsible AI Safety and Education Act establishes reporting and safety governance for frontier AI developers. It covers companies with over $500M in revenue developing frontier models and requires publicly disclosed safety and security protocols. The act includes civil penalties of $1M for initial violations, escalating to $3M for repeat offenses.",
+      "New York's Responsible AI Safety and Education Act was signed December 19, 2025 on the condition of a chapter amendment, which Gov. Hochul signed March 27, 2026. The amendment rewrote the law to track California's SB 53, adopting the same 10^26-operation and $500M-revenue tiers and the same frontier AI framework and transparency report duties. It takes effect January 1, 2027. Where it departs from SB 53 is in speed and supervision: critical safety incidents must be reported within 72 hours rather than 15 days, and the law creates an oversight office inside the Department of Financial Services that receives reports, holds large developers' disclosure statements, and can write rules. The Attorney General can seek civil penalties of up to $1 million for a first violation and up to $3 million for later ones.",
     keyProvisions: [
-      "Covers companies with >$500M in revenue developing frontier models",
-      "Developers must create and publicly disclose comprehensive safety and security protocols",
-      "Administrative, technical, and physical cybersecurity protections required",
-      "Incident reporting to the State within 72 hours",
-      "Civil penalties: $1M for initial violations, escalating to $3M for repeat offenses",
-      "Effective March 19, 2026 with alignment toward CAISI standards",
+      "Two tiers matching SB 53: frontier developers (models trained above 10^26 operations) and large frontier developers (also above $500M in annual revenue)",
+      "Large frontier developers publish a frontier AI framework, updated annually, covering catastrophic-risk thresholds and mitigations, third-party assessment, cybersecurity for unreleased weights, and risks from internal use",
+      "All frontier developers publish a transparency report before deploying a new or modified frontier model",
+      "Critical safety incidents reported to the DFS office within 72 hours, and to law enforcement within 24 hours if there is an imminent risk of death or serious injury",
+      "Large frontier developers send the DFS office a summary of internal-use catastrophic-risk assessments every three months, and file a disclosure statement naming owners of 5% or more",
+      "New DFS oversight office with rulemaking authority; it may designate federal rules or guidance as an alternative means of compliance",
+      "Attorney General enforcement: civil penalties up to $1M for a first violation and up to $3M for subsequent violations",
+      "Takes effect January 1, 2027, under the 2026 chapter amendment",
     ],
     regulatoryPhilosophy:
-      "Compliance-oriented with meaningful penalties. New York's approach is notably more enforcement-heavy than California's SB 53, with specific dollar penalties and shorter reporting windows. The RAISE Act's alignment with CAISI standards signals willingness to harmonize with federal frameworks.",
+      "SB 53 with a regulator. After the chapter amendment the two laws share their definitions and core duties, and New York's distinctive choices are institutional: a standing office inside the Department of Financial Services, a 72-hour incident clock, a higher ceiling for repeat violations, and ownership disclosure. Like SB 53, it lets the state accept equivalent federal rules, which signals willingness to defer to a federal regime.",
     strengths: [
-      "Specific dollar penalties ($1M initial, $3M repeat) create real financial consequences rather than relying on transparency alone",
-      "72-hour incident reporting window is tighter than California's 15-day standard, creating faster public awareness of safety failures",
-      "Mandatory public disclosure of safety protocols lets independent researchers and journalists hold companies accountable",
-      "Administrative, technical, and physical cybersecurity protections address the full spectrum of AI system vulnerabilities",
-      "CAISI alignment signals readiness to harmonize with federal standards, positioning New York as a constructive partner rather than a rogue regulator",
+      "A standing DFS office gives the law a regulator that can write rules and follow up on reports, something SB 53 leaves to an emergency-services agency",
+      "72-hour incident reporting window is tighter than California's 15-day standard, creating faster awareness of safety failures",
+      "Mandatory public frameworks and transparency reports let independent researchers and journalists hold companies accountable",
+      "Matching SB 53's definitions spares developers two incompatible state regimes on the same models",
+      "Letting DFS accept federal rules as compliance signals readiness to harmonize with federal standards, positioning New York as a constructive partner rather than a rogue regulator",
     ],
     weaknesses: [
-      "$1M penalties are a rounding error for companies with $500M+ in revenue — this is the appearance of enforcement without the substance, a parking ticket for a corporation",
+      "Penalties capped at $1M and $3M are a rounding error for companies with $500M+ in revenue — this is the appearance of enforcement without the substance, a parking ticket for a corporation",
       "No pre-deployment testing means New York waits for harm to occur before acting — a fundamentally reactive framework that treats the public as guinea pigs",
       "Zero worker protection provisions in a state where AI is already displacing financial services, media, and legal workers by the thousands",
-      "The $500M revenue threshold means this law applies to roughly five companies — it is a symbolic gesture, not comprehensive governance",
-      "Compliance-oriented regulation favors companies with large legal departments over innovative competitors, further entrenching incumbent dominance",
+      "The $500M revenue threshold means the law's real duties fall on roughly five companies — it is a symbolic gesture, not comprehensive governance",
+      "The chapter amendment let industry rewrite a law the legislature had already passed, and it delayed the effective date by nearly a year",
     ],
     layers: {
       incidence: {
@@ -1806,13 +1947,13 @@ export const proposals: Proposal[] = [
       base:
         "Frontier developers above a $500M revenue threshold",
       note:
-        "Same selector as SB 53 and the same result: the frontier layer alone, reached through reporting obligations backed by monetary penalties. The app, hyperscaler, and chip layers have no exposure, which is why neither state law drew organized opposition from them.",
+        "Same selector as SB 53 after the chapter amendment, and the same result: the frontier layer alone, reached through reporting obligations backed by monetary penalties. The app, hyperscaler, and chip layers have no exposure, which is why neither state law drew organized opposition from them.",
     },
     chartPositions: {
-      "enforcement-scope": { x: 35, y: 80 },
-      "prevention-authority": { x: 25, y: 25 },
-      "innovation-worker": { x: 30, y: 35 },
-      "preemption-obligations": { x: 80, y: 15 },
+      "enforcement-scope": { x: 32, y: 78 },
+      "prevention-authority": { x: 22, y: 30 },
+      "innovation-worker": { x: 25, y: 62 },
+      "preemption-obligations": { x: 68, y: 15 },
     },
   },
   {
@@ -1829,33 +1970,33 @@ export const proposals: Proposal[] = [
     color: "#854d0e",
     primaryFrame: "State permitting conditions + local approval",
     summary:
-      "Signed August 18, 2026, Executive Order 2026-05 turns Pennsylvania's permitting and tax machinery into a set of conditions an AI data center must meet before the Commonwealth will help it get built. Every project is pulled out of the PA Permit Fast Track Program. The Department of Environmental Protection may not review a permit until the developer has made legally binding commitments to the state's GRID requirements, held a pre-application meeting, and entered a consent order and agreement, and no permit issues until the project has local approval. On power, developers must pay the full cost of the new electricity infrastructure they require, the Special Counsel for Energy Affordability is to work with the Public Utility Commission so that data centers lose service first when the grid is stressed, and the PUC is to charge data centers rather than ratepayers for reliability backstop auction costs. Operators must meet strict water conservation requirements and report annual water use, maximum daily demand, and energy consumption to DEP. Developers must run open community engagement, hire and train local workers, and enter community benefit agreements, and nondisclosure agreements with data center projects are prohibited. The state's Computer Data Center Equipment Exemption is conditioned on GRID compliance, so non-compliant projects lose the sales tax break. A public permit tracker map makes the pipeline visible.",
+      "Signed August 18, 2026, Executive Order 2026-05 turns Pennsylvania's permitting and tax machinery into a set of conditions an AI data center must meet before the Commonwealth will help it get built. Every project is pulled out of the PA Permit Fast Track Program, and projects with peak demand over 25 MW go onto one of two tracks at the Department of Environmental Protection. A developer that commits to the state's GRID requirements — paying for the grid infrastructure it needs, conserving water, community engagement, local hiring, and community benefit agreements — holds a pre-application meeting and signs a consent order and agreement, and its permits are reviewed on a rolling basis, issuing once the project has local approval. A developer that declines is still reviewed, but only after it has every local approval and any water withdrawal or discharge authorization in hand, its permits are not issued on a rolling basis, and it is excluded from the state's permit-speed guarantees. The state's Computer Data Center Equipment Exemption is conditioned on GRID compliance, so non-compliant projects lose the sales tax break. On power, the order directs the Special Counsel for Energy Affordability to press the independent Public Utility Commission for rules under which data centers are curtailed first in grid emergencies unless they have secured their own capacity, and pay for reliability backstop auction costs and interconnection instead of other customers. State agencies may not use nondisclosure agreements on data center projects, DEP publishes a permit tracker map, and operating data centers are notified that the annual energy and water report already required by the Fiscal Code is due by July 1, 2027.",
     keyProvisions: [
-      "All AI data center projects removed from the PA Permit Fast Track Program",
-      "No DEP permit review until the developer makes legally binding commitments to the GRID requirements, holds a pre-application meeting, and enters a consent order and agreement",
-      "Local approval required before any state permit is issued",
-      "Developers pay the full cost of new electricity infrastructure, with no shift to households or businesses",
-      "Data centers lose service first during grid stress, under protocols the Special Counsel for Energy Affordability develops with the PUC; data centers, not ratepayers, pay reliability backstop auction costs",
-      "Strict water conservation requirements, with annual reporting of water consumption, maximum daily demand, and energy use to DEP",
-      "Community outreach plans, local hiring and training, and community benefit agreements; DCED to publish best practices on zoning and benefit agreements",
-      "Nondisclosure agreements with data center projects prohibited",
+      "All data center projects removed from the PA Permit Fast Track Program",
+      "Projects over 25 MW: developers that sign a consent order and agreement committing to the GRID requirements get rolling DEP review, with permits issued once local approvals are in hand",
+      "Developers that decline are reviewed only after all local approvals and water authorizations are secured, without rolling issuance, and outside the PAyback and Permit Decision Guarantee programs",
+      "GRID requirements, enforced through the consent order and the tax exemption: pay the full cost of new electricity infrastructure, conserve water, community engagement, local hiring and training, and community benefit agreements",
+      "Special Counsel for Energy Affordability to advocate at the PUC for rules that curtail data centers first in grid emergencies (unless they have secured capacity for their full demand) and charge them, not other customers, for reliability backstop auction and interconnection costs",
+      "Annual energy and water reports already required by the Fiscal Code, due to DEP by July 1, 2027 and every year after",
+      "No state agency under the Governor may use nondisclosure agreements on a data center project",
       "Computer Data Center Equipment Exemption conditioned on GRID compliance",
-      "Public permit tracker map, regularly updated",
+      "Public permit tracker map; DEP review of backup-generator emissions rules; DCED best practices on zoning and benefit agreements",
     ],
     regulatoryPhilosophy:
-      "Welcome the buildout, on the state's terms. Shapiro does not try to stop data centers or hand communities a veto in the abstract; he uses the levers a governor actually holds — the permit queue, the utility commission, and the sales tax exemption — to make state support conditional on a package of commitments. The design is about leverage rather than prohibition: a developer that declines the conditions is not barred from Pennsylvania, but it builds without fast-track permitting, without the tax break, and without the Commonwealth's help. Local approval as a precondition for state permits puts the community decision first in sequence without creating a new right to refuse.",
+      "Welcome the buildout, on the state's terms. Shapiro does not try to stop data centers or hand communities a veto in the abstract; he uses the levers a governor actually holds — the permit queue, the utility commission, and the sales tax exemption — to make state support conditional on a package of commitments. The design is about leverage rather than prohibition: a developer that declines the conditions is not barred from Pennsylvania, but it waits for every local approval before DEP starts its review, loses rolling issuance and the permit-speed guarantees, and gives up the tax break. Local approval as a precondition for state permits puts the community decision first in sequence without creating a new right to refuse.",
     strengths: [
       "Uses levers the governor already controls — permitting, tax exemption eligibility, and utility-commission direction — so it takes effect without new legislation",
-      "Puts the cost of grid upgrades and reliability backstop auctions on the data centers that cause them, the ratepayer protection most federal proposals only gesture at",
-      "Curtailment-first protocols make data centers the first load shed in a grid emergency, rather than households",
-      "The ban on nondisclosure agreements and the public permit tracker go directly at the secrecy that has kept ownership, water use, and subsidy terms out of view",
-      "Water and energy reporting to DEP builds the baseline data that is missing almost everywhere else",
+      "Puts the cost of grid upgrades on the data centers that cause them through the GRID commitments, and presses the PUC to do the same for reliability backstop auctions — the ratepayer protection most federal proposals only gesture at",
+      "Curtailment-first rules would make data centers without their own capacity the first load shed in a grid emergency, rather than households",
+      "Barring state agencies from nondisclosure agreements and publishing a permit tracker go at the secrecy that has kept ownership, water use, and subsidy terms out of view",
+      "Enforcing the Fiscal Code's existing water and energy reports builds the baseline data that is missing almost everywhere else",
       "Conditioning the equipment tax exemption on compliance gives the requirements a price that developers will feel",
     ],
     weaknesses: [
       "An executive order binds state agencies, not developers: the obligations bite only on projects that want state permits, fast-track treatment, or the tax exemption, and a successor governor can rescind it",
-      "Several provisions direct further work — PUC protocols, DEP regulatory review, DCED best practices — so their force depends on rules and procedures that do not yet exist",
-      "'Strict water conservation requirements' and 'highest environmental standards' are named but not quantified in the order",
+      "The grid-cost and curtailment provisions are advocacy before an independent commission, and other pieces direct further work — DEP regulatory review, DCED best practices — so their force depends on rules that do not yet exist",
+      "The nondisclosure ban reaches only state agencies, not the local governments and landowners who sign most data center NDAs",
+      "'Strict water conservation requirements' and 'highest environmental standards' are named in the GRID requirements but not quantified in the order",
       "Removing projects from fast-track permitting slows good projects along with bad ones and may push developers toward neighboring states in the same grid region",
       "Nothing reaches the frontier labs whose demand drives the buildout; the burden falls on whoever develops and operates the facility",
     ],
@@ -1876,12 +2017,12 @@ export const proposals: Proposal[] = [
       decisionMaker:
         "The local government approves first; state agencies then condition permits, grid service, and the tax exemption",
       summary:
-        "A governor using the permit queue, the utility commission, and the sales tax exemption to make state support conditional on paying for the grid, conserving water, local hiring, community benefit agreements, and local approval.",
+        "A governor using the permit queue, the sales tax exemption, and advocacy at the utility commission to make state support conditional on paying for the grid, conserving water, local hiring, community benefit agreements, and local approval.",
     },
     contrast: {
       slug: "tx-abbott-audit",
       title: "Two governors, two weeks apart, the same lever",
-      body: "Abbott's directive came on August 3 and Shapiro's order on August 18, 2026, and they reach for the same instrument: the state's control over whether a data center gets connected and supported. Texas makes the grid connection itself the checkpoint — an audit of subsidies, power, water, community impact, and ownership before ERCOT approves the hookup, and denial for projects that fail. Pennsylvania spreads the leverage across permitting, utility rates, and the tax exemption, and adds two things Texas does not: a requirement of local approval before state permits issue, and a ban on nondisclosure agreements. A Republican and a Democratic governor, in two of the largest data center markets, arrived within weeks at the same position — build here, but on terms the state sets.",
+      body: "Abbott's directive came on August 3 and Shapiro's order on August 18, 2026, and they reach for the same instrument: the state's control over whether a data center gets connected and supported. Texas makes the grid connection itself the checkpoint — verification against existing requirements before ERCOT approves the hookup, denial for projects that fail, and a census of subsidies, power, water, community impact, and ownership for the legislature. Pennsylvania spreads the leverage across permitting, the tax exemption, and advocacy at the utility commission, and adds two things Texas does not: local approval before state permits issue, and a bar on state agencies using nondisclosure agreements. A Republican and a Democratic governor, in two of the largest data center markets, arrived within weeks at the same position — build here, but on terms the state sets.",
     },
     chartPositions: {
       "enforcement-scope": { x: 25, y: 75 },
@@ -1904,28 +2045,28 @@ export const proposals: Proposal[] = [
     color: "#57534e",
     primaryFrame: "Grid-connection gatekeeping",
     summary:
-      "On August 3, 2026, Governor Abbott directed the Public Utility Commission of Texas and ERCOT to carry out a comprehensive verification of every data center project before it receives approval to connect to the Texas grid. The trigger is scale: ERCOT is processing roughly 474 gigawatts of interconnection requests, about 90 percent of them from data centers — more than five times the state's record peak demand. The audit covers five areas: the financial assistance a project receives, including tax incentives, grants, abatements, and other public funding; its power sourcing and grid dependency, including annual and peak consumption and any on-site generation; its water use, projected consumption, and cooling technology; its community impact measures on noise, lighting, setbacks, traffic, and emergency coordination; and its ownership and controlling interests. Any project that fails to comply with PUCT and ERCOT requirements and state law, the directive says, must be denied connection to the grid.",
+      "On August 3, 2026, Governor Abbott directed the Public Utility Commission of Texas and ERCOT to carry out a comprehensive verification of every data center project before it receives approval to connect to the Texas grid. The trigger is scale: ERCOT is processing roughly 474 gigawatts of interconnection requests, about 90 percent of them from data centers — more than five times the state's record peak demand. The letter also cites data centers that failed to answer the PUC's water and power survey under the General Appropriations Act. The verification checks projects against the requirements already set by the PUC, ERCOT, and state law, and no further data centers are to move forward until it is done; any project that fails must be denied connection to the grid. Separately, to inform legislation Abbott promised in a June 10 letter, the regulators must collect five kinds of information from every project: the public financial assistance it receives or expects, including tax incentives, grants, and abatements; how much of its power it supplies itself versus drawing from the grid, including annual and peak consumption and any on-site generation; its water consumption, sources, and cooling technology; its measures on noise, lighting, setbacks, traffic, and emergency coordination; and its ownership and controlling interests. ERCOT has since sent requests for information to 257 developers in its first interconnection batch and must report its findings to the PUC on December 10, 2026.",
     keyProvisions: [
-      "PUCT and ERCOT to verify every data center project before it receives grid connection approval",
-      "Financial assistance: tax incentives, grants, abatements, and other public funding",
+      "PUCT and ERCOT to verify and audit every data center in the interconnection process before any more are approved to move forward",
+      "Projects that fail to comply with PUCT and ERCOT requirements and state law, or with the verification process, must be denied grid connection",
+      "Information collected from every project to inform future legislation: public financial assistance (tax incentives, grants, abatements)",
       "Power: annual and peak consumption, grid dependency, and on-site generation",
-      "Water: projected consumption, conservation, and cooling technology",
+      "Water: projected annual and peak consumption, sources, and cooling technology",
       "Community impact: noise, lighting, setbacks, traffic, and emergency coordination",
       "Ownership and controlling interests of each project",
-      "Projects that fail to comply with PUCT and ERCOT requirements and state law must be denied grid connection",
     ],
     regulatoryPhilosophy:
       "Texans first, at the interconnection queue. Abbott does not add requirements of his own so much as insist that the existing ones be checked before a project is allowed onto the grid. The grid connection is the one approval no data center can do without, and in Texas the state controls it through ERCOT, so making it the checkpoint gives the audit force without legislation. The concern is the grid more than the community: the directive's premise is an interconnection queue several times larger than the system it would connect to.",
     strengths: [
       "Puts the checkpoint at the grid connection, the one approval every data center needs and the state fully controls through ERCOT",
       "Asks for ownership and controlling interests, the information shell companies are used to conceal",
-      "Pairs the audit of subsidies with the audit of power and water, so the public cost of a project is seen against its demands on shared resources",
+      "Collects subsidies alongside power and water data, so the public cost of a project can be seen against its demands on shared resources",
       "Grounds the action in a concrete number — 474 GW of requests, more than five times the record peak — that makes the reliability stakes legible",
     ],
     weaknesses: [
       "A directive to two agencies rather than a rule: it sets no new standard a project must meet, only that existing requirements be verified",
-      "No public disclosure of what the audits find is required",
-      "The community-impact items are checked for, but the directive does not say what level of noise, setback, or water use would fail",
+      "The directive itself requires no public disclosure of what the verification finds; ERCOT's report to the PUC is the only scheduled output",
+      "The subsidy, water, and community-impact information is collected for future legislation rather than judged, so no level of noise, setback, or water use fails a project today",
       "Gives communities no new role; the decision stays with state regulators",
       "As with every data center measure, the frontier labs whose demand fills the queue are reached only through their hosts",
     ],
@@ -1945,7 +2086,7 @@ export const proposals: Proposal[] = [
       addresses: ["siting", "electricity", "water", "air-noise", "tax"],
       decisionMaker: "PUCT and ERCOT, through grid-connection approval",
       summary:
-        "A governor making grid connection the checkpoint: no hookup until regulators have verified subsidies, power, water, community impact, and ownership.",
+        "A governor making grid connection the checkpoint: no hookup until regulators have verified compliance with existing requirements, while subsidies, power, water, community impact, and ownership are documented for the legislature.",
     },
     contrast: {
       slug: "khanna-dc-rights",
@@ -1973,29 +2114,31 @@ export const proposals: Proposal[] = [
     color: "#0d9488",
     primaryFrame: "Federal transparency + workforce data",
     summary:
-      "A House discussion draft released June 4, 2026 by Reps. Jay Obernolte and Lori Trahan, organized into four titles: frontier AI governance, workforce, cybersecurity, and research and international cooperation. It federalizes the SB 53 / RAISE-style transparency model — large frontier developers (>$500M revenue) must write and publicly post a frontier AI framework, file pre-deployment reports, and report critical safety incidents to CAISI within 15 days (or 24 hours if there is an imminent risk of death or serious injury), backed by fines of up to $1M per day and federal and state AG injunctions. CAISI is established in statute within the Department of Commerce to set voluntary security standards and to license Independent Verification Organizations (IVOs) that audit developer frameworks. Its preemption clause is deliberately narrow: it bars only state laws specifically targeting AI model development, expressly preserves laws of general applicability, common law remedies, and regulation of AI use and deployment, and sunsets three years after enactment. Title II builds the most elaborate AI workforce-data apparatus of any proposal — WARN Act layoff disclosures, AI-sensitive occupation forecasts, an AI Workforce Research Hub, and a study of a Rapid AI Adjustment Assistance Program.",
+      "A House discussion draft released June 4, 2026 by Reps. Jay Obernolte and Lori Trahan, organized into four titles: frontier AI governance, workforce, cybersecurity, and research and international cooperation. It federalizes the SB 53 / RAISE-style transparency model in two tiers. Every frontier developer — a model trained above 10^26 operations and more than $50M in revenue — must publish transparency reports, avoid false statements, and report critical safety incidents to CAISI within 15 days, or to law enforcement within 24 hours if there is an imminent risk of death or serious injury. Large frontier developers (>$500M revenue) must also write and publicly post a frontier AI framework and retain Independent Verification Organizations (IVOs) to audit it. The duties are backed by fines of up to $1M per violation, each day a separate violation, and federal and state AG injunctions. CAISI is established in statute within the Department of Commerce to set voluntary security standards and to license the IVOs. Its preemption clause is deliberately narrow: it bars only state laws specifically regulating AI model development and expressly preserves laws of general applicability, common law remedies, and regulation of AI use and deployment. The whole frontier regime is temporary: the transparency, IVO, and whistleblower provisions, CAISI's statutory charter, and the preemption all lapse three years after enactment unless Congress reauthorizes them. Title II builds the most elaborate AI workforce-data apparatus of any proposal — WARN Act layoff disclosures, AI-sensitive occupation forecasts, an AI Workforce Research Hub, and a study of a Rapid AI Adjustment Assistance Program.",
     keyProvisions: [
       "CAISI established in statute within Commerce, setting voluntary AI security standards and licensing Independent Verification Organizations (IVOs) to audit frontier developers",
-      "Large frontier developers (>$500M revenue) must publish a frontier AI framework, file pre-deployment reports, and report critical safety incidents (15 days, or 24 hours if imminent), with fines up to $1M/day",
-      "Narrow, three-year-sunsetting preemption of state laws targeting AI model development only — preserving common law and regulation of AI use and deployment",
+      "Frontier developers (above 10^26 operations and $50M revenue) publish transparency reports and report critical safety incidents to CAISI within 15 days, or to law enforcement within 24 hours if imminent; large frontier developers (>$500M revenue) also publish a frontier AI framework and retain IVOs to audit it; fines up to $1M per violation per day",
+      "Narrow preemption of state laws specifically regulating AI model development — preserving common law and regulation of AI use and deployment",
+      "Three-year sunset for the entire frontier title and CAISI's statutory charter, unless Congress reauthorizes",
+      "Criminal penalties for AI impersonation of federal officials and increased penalties for AI-enabled financial crimes; a provision against government-directed censorship",
       "WARN Act amended to require disclosure when AI is a 'substantial factor' in a qualifying mass layoff, including the share of job losses attributable to AI",
       "AI Workforce Research Hub, prediction-interval forecasts for AI-sensitive occupations, and a study of a Rapid AI Adjustment Assistance Program modeled on trade adjustment assistance",
       "Whistleblower anti-retaliation protections, increased AI fraud penalties, statutory NAIRR, and international standards coalitions that exclude China absent WTO certification",
     ],
     regulatoryPhilosophy:
-      "Structured but light-touch federalism that codifies the emerging transparency consensus rather than imposing pre-deployment gates. Obernolte's draft accepts a real federal disclosure-and-audit regime for the largest frontier developers while keeping CAISI's technical standards voluntary, and pairs it with an unusually deep investment in measuring AI's labor-market impact. Its preemption is narrow and time-limited — confined to model development and sunsetting in three years — a marked departure from the broad, permanent preemption sought by the White House and the Blackburn bill.",
+      "Structured but light-touch federalism that codifies the emerging transparency consensus rather than imposing pre-deployment gates. Obernolte's draft accepts a real federal disclosure-and-audit regime for frontier developers, for three years, while keeping CAISI's technical standards voluntary, and pairs it with an unusually deep investment in measuring AI's labor-market impact. Its preemption is narrow and time-limited — confined to model development and sunsetting in three years with the rest of the frontier title — a marked departure from the broad, permanent preemption the White House framework seeks.",
     strengths: [
       "Federalizes the SB 53 / RAISE transparency model with real teeth — $1M/day fines, federal and state AG injunctions, and licensed third-party IVO audits of developer frameworks",
-      "Preemption is narrow and self-sunsetting (three years, model development only), preserving common law remedies and states' authority over AI use and deployment — a far lighter touch than the White House or Blackburn",
+      "Preemption is narrow and self-sunsetting (three years, model development only), preserving common law remedies and states' authority over AI use and deployment — a far lighter touch than the White House framework",
       "Title II is the most serious workforce effort in the landscape: WARN Act AI-layoff disclosures, AI-sensitive occupation forecasts, and a research hub that would finally generate systematic evidence on displacement",
       "Strong whistleblower protections — reinstatement, double back pay with interest, and attorney's fees — give insiders a safe channel to report frontier-AI violations",
       "Pragmatic, bipartisan-flavored construction that codifies CAISI and NAIRR and funds open-source security and testbeds, giving it a more plausible path to passage than messaging-oriented bills",
     ],
     weaknesses: [
       "Transparency and framework audits are not pre-deployment gates — like SB 53 and RAISE, it lets companies ship frontier models first and disclose risks after, with no authority to stop a dangerous release",
-      "CAISI's core standards remain voluntary, and the binding obligations reach only a handful of >$500M developers, leaving the vast majority of AI systems untouched",
+      "CAISI's core standards remain voluntary, the binding obligations reach only developers training above 10^26 operations, and the whole regime expires after three years unless a future Congress renews it",
       "The workforce title is overwhelmingly studies, forecasts, reports, and pilots — it measures displacement meticulously but creates no benefits, no redistribution, and only a study of an adjustment program rather than the program itself",
-      "It is silent on the harms states have actually legislated against — child safety, algorithmic discrimination, deepfakes, and copyright — even while preempting a slice of state authority over development",
+      "It is silent on most of the harms states have actually legislated against — child safety, algorithmic discrimination, deepfakes beyond impersonation of federal officials, and copyright — even while preempting a slice of state authority over development",
       "IVO immunity from loss claims, combined with broad trade-secret and security redactions, could hollow out accountability by letting developers and their paid auditors control what the public and regulators ever see",
       "The preemption line itself is contestable: it bars only state laws 'specifically targeting' model development while preserving deployment and use regulation, but the development/deployment boundary blurs at exactly the points that matter — pre-deployment safety testing and substantial fine-tuning — inviting years of characterization litigation over which state laws actually survive",
     ],
@@ -2045,13 +2188,13 @@ export const proposals: Proposal[] = [
       "Large frontier developers (>$50M revenue and ≥$1B AI spending over 36 months): published frontier AI framework, annual independent compliance audit with public summary, quarterly confidential reports on catastrophic risk from internal use, and mandatory registration disclosing beneficial owners, with $10K per day for operating unregistered",
       "Very large frontier developers (>$5B revenue and ≥$10B AI spending): ongoing assessment by a federally licensed IVO at least every six months, a 14-day corrective-action response, out-of-cycle supplemental reports, Commerce-ordered ad hoc assessments, and mandatory IVO referral within 72 hours of any imminent catastrophic risk",
       "Emergency orders: the Secretary may suspend or restrict development, deployment, or internal use of a frontier model on a finding of imminent catastrophic risk — 45-day provisional and 90-day renewable final orders, reaching fine-tuned and distilled derivatives, reviewable only in the D.C. District Court with no automatic stay, and enforced by $10M per day in civil penalties and up to 10 years' imprisonment",
-      "Exclusivity: emergency orders are the only means by which any federal official, including the President, may restrict a frontier model on catastrophic-risk grounds",
+      "Exclusivity: emergency orders are the only means by which any federal official, including the President, may restrict a frontier model on the ground that it presents an imminent catastrophic risk, unless another statute expressly refers to this section",
       "Licensed IVOs are immune from suit over catastrophic harms from models they assessed, except for a federal cause of action for willful misconduct causing death or serious injury; IVO reports are exempt from FOIA",
       "Opted-in state attorneys general receive reports and may sue for penalties and injunctions alongside the U.S. Attorney General",
       "Permanent preemption of new state obligations on developers covering frontier risk transparency, third-party auditing and verification, and incident reporting — preserving generally applicable laws, deployment and use regulation, child-safety laws, and state procurement",
     ],
     regulatoryPhilosophy:
-      "Verify continuously, intervene only in emergencies. The FRONTIER Act declines a pre-release licensing gate but builds the most complete federal oversight machinery of any proposal on this map: a dedicated Under Secretary, a licensed verification profession with its own conflict-of-interest regime, a substantive adequacy standard ('acceptable levels of catastrophic risk mitigation') rather than mere disclosure, and an emergency suspension power with teeth. Obligations scale with size, so the full apparatus reaches only a handful of very large developers. It also disciplines the government: the exclusivity clause makes the emergency-order process the only lawful path to restrict a frontier model on catastrophic-risk grounds, ruling out ad hoc executive action. Preemption is narrower than the White House or Blackburn would have it but, unlike the GAAIA draft, no longer sunsets.",
+      "Verify continuously, intervene only in emergencies. The FRONTIER Act declines a pre-release licensing gate but builds the most complete federal oversight machinery of any proposal on this map: a dedicated Under Secretary, a licensed verification profession with its own conflict-of-interest regime, a substantive adequacy standard ('acceptable levels of catastrophic risk mitigation') rather than mere disclosure, and an emergency suspension power with teeth. Obligations scale with size, so the full apparatus reaches only a handful of very large developers. It also disciplines the government: the exclusivity clause makes the emergency-order process the only lawful path to restrict a frontier model on grounds of imminent catastrophic risk, ruling out ad hoc executive action unless a later statute expressly provides otherwise. Preemption is narrower than the White House or Blackburn would have it but, unlike the GAAIA draft, no longer sunsets.",
     strengths: [
       "Operative, bipartisan legislative text with co-leads from both parties, introduced and referred — the most fully specified frontier-safety statute on the map",
       "Moves beyond transparency to a substantive standard: licensed IVOs must judge whether a developer's mitigation is adequate to ensure benefits outweigh catastrophic risk, and can lose their license if models they verified fail",
@@ -2064,7 +2207,7 @@ export const proposals: Proposal[] = [
     weaknesses: [
       "No pre-release gate: a very large developer can ship a model before its IVO finds a deficiency, and government intervention requires a finding of imminent catastrophic risk — a high bar to meet before harm is visible",
       "IVO immunity from virtually all liability, plus FOIA exemption for their reports, shields the verifiers from the accountability that disciplines financial auditors, and developers still pay the IVOs that judge them",
-      "The exclusivity clause cuts both ways: it protects developers from arbitrary executive action, but also strips every other federal authority of the ability to act on catastrophic-risk grounds without running this procedure",
+      "The exclusivity clause cuts both ways: it protects developers from arbitrary executive action, but also strips every other federal authority of the ability to act on imminent catastrophic risk without running this procedure",
       "The Under Secretary may raise thresholds but never lower them, so coverage can only shrink as algorithmic efficiency makes dangerous capability cheaper",
       "Preemption is now permanent, and it displaces exactly the areas — transparency, auditing, incident reporting — where California and New York have enacted frontier laws",
       "Catastrophic risk is defined at more than 50 deaths or $1B in damage from a single incident, leaving harms below that line and diffuse harms outside the statute entirely",
@@ -2093,7 +2236,7 @@ export const proposals: Proposal[] = [
         label: "FRONTIER Act 2.0",
         date: "2026-11-19",
         status:
-          "Discussion draft of the FRONTIER Act of 2027, reported by the Washington Post on November 19, 2026 as Rep. Trahan's new framework. Analysis rests on the draft's section-by-section summary; the full text has not been published, and whether Rep. Obernolte and the other introducing cosponsors back it is not confirmed.",
+          "Section-by-section summary of an updated FRONTIER Act released by Rep. Trahan on November 19, 2026 and reported by the Washington Post the same day. Her office says full bill text 'will follow in the coming weeks'; the analysis rests on the summary. Whether Rep. Obernolte and the other introducing cosponsors back it is not confirmed.",
         summary:
           "Four months after introduction, the redraft keeps the bill's architecture — tiered obligations, licensed IVOs for the largest developers, a Commerce emergency-order power — but moves nearly every contested choice toward the critics of H.R. 9925. Preemption is reversed into a floor, coverage drops by an order of magnitude, the government begins assigning and pooling payment for verifiers, automated AI R&D becomes its own category of catastrophic risk, and near misses become reportable and, uniquely on this map, penalized in proportion to the harm they reveal. It now sunsets after ten years.",
         changes: [
@@ -2134,7 +2277,7 @@ export const proposals: Proposal[] = [
             area: "Incidents",
             before: "72 hours; 24 hours to law enforcement for imminent risk",
             after:
-              "Same clocks, now covering near misses and loss of control including deception of the developer; quarterly certification that every known incident was reported; governors may designate a state agency to receive incidents affecting the state",
+              "Same clocks; new categories for near misses, cyberattacks on the developer, critical-infrastructure incidents, and incidents the developer or Secretary designates (loss of control and deception of the developer were already covered); quarterly certification that every known incident was reported; governors may designate a state agency to receive incidents affecting the state",
           },
           {
             area: "Near misses",
@@ -2150,9 +2293,10 @@ export const proposals: Proposal[] = [
           },
           {
             area: "Verifier access",
-            before: "Ongoing assessment at least every six months",
+            before:
+              "Timely access on request to unredacted materials, records, personnel, and systems; the IVO sets report frequency, at least every six months",
             after:
-              "A Secretary-approved access plan covering unredacted materials, weights, internal-use models, and personnel, with a resident IVO team on site; IVOs set scope and frequency, reporting at least every six months",
+              "A Secretary-approved access plan that expressly covers model weights and internal-use models, with a resident IVO team on site",
           },
           {
             area: "When a verifier finds a deficiency",
@@ -2165,7 +2309,7 @@ export const proposals: Proposal[] = [
             before:
               "Immune from suit over catastrophic harms, except a federal action for willful misconduct causing death or serious injury",
             after:
-              "Protected for good-faith findings and reports only, with bad faith and willful misconduct excepted; knowing misrepresentations penalized; GAO reports annually on IVO independence",
+              "Protected for good-faith findings and reports only, with bad faith and willful misconduct excepted; knowing misrepresentations penalized",
           },
           {
             area: "Penalties",
@@ -2176,9 +2320,9 @@ export const proposals: Proposal[] = [
           {
             area: "Emergency orders",
             before:
-              "45-day provisional and 90-day renewable final orders on a finding of imminent catastrophic risk; exclusive route for any federal official",
+              "45-day provisional and 90-day renewable final orders on a finding of imminent catastrophic risk, with notice and a chance to cure, a fresh finding for each renewal, the Secretary's burden at the agency hearing, and deferential court review; exclusive route for any federal official",
             after:
-              "Same structure, but each order must explain why a narrower measure would not suffice, renewal needs a fresh finding, the Secretary bears the burden at an expedited hearing and must prove necessity in court to keep a longer order; the summary does not mention the exclusivity clause",
+              "Same structure, but each order must explain why a narrower measure would not suffice, and the Secretary must prove necessity in court to keep a longer order; the summary does not mention the exclusivity clause",
           },
           {
             area: "Duration",
@@ -2187,7 +2331,7 @@ export const proposals: Proposal[] = [
           },
         ],
         direction:
-          "The redraft converges on the designs that appeared after H.R. 9925 was introduced. Government-assigned verifiers paid from a pool, onsite verification, a federal floor, a sunset, and automated AI R&D as a distinct risk all appear in ARI's August blueprint, California's November plan, or the SAFE AI Act released the day before. The trade the introduced bill offered industry — permanent preemption in exchange for oversight — is gone, while the oversight itself got heavier. What it keeps is the developer-facing architecture of licensed private verifiers and a cabinet-level emergency power, rather than the government examiners SAFE and ARI put at the center.",
+          "The redraft converges on the designs that appeared after H.R. 9925 was introduced. Government-assigned verifiers paid from a pool, onsite verification, a federal floor, a sunset, and automated AI R&D as a distinct risk all appear in ARI's August blueprint, California's plan released the day before, or the SAFE AI Act outline released the same day. The trade the introduced bill offered industry — permanent preemption in exchange for oversight — is gone, while the oversight itself got heavier. What it keeps is the developer-facing architecture of licensed private verifiers and a cabinet-level emergency power, rather than the government examiners SAFE and ARI put at the center.",
       },
     ],
     contrast: {
@@ -2203,7 +2347,7 @@ export const proposals: Proposal[] = [
     sponsor:
       "Reps. Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA)",
     year: "2026",
-    introduced: "2026-11-18",
+    introduced: "2026-11-19",
     instrument: "draft-bill",
     themes: ["frontier-safety"],
     oversight: "intervention",
@@ -2211,19 +2355,20 @@ export const proposals: Proposal[] = [
     color: "#15803d",
     primaryFrame: "Continuous government supervision + strict developer liability + a federal floor",
     summary:
-      "Released as a two-page outline on November 18, 2026 and as 108 pages of discussion-draft text on December 2, the SAFE AI Act is the most complete supervisory statute on the map and the first to put ARI's blueprint into legislative text; ARI endorsed it on release. It covers developers that have trained a model above 10^26 operations and spent $100 million on training in the past year, plus anyone who spends $10 million distilling or fine-tuning a frontier model, with capability-based coverage below the compute line mandatory within two years. Oversight sits in CAISI, rebuilt as a Senate-confirmed unit of Commerce outside NIST, barred from voluntary agreements with the labs and guaranteed $200 million a year in mandatory funding. CAISI sets minimum safety requirements in four statutory risk domains — CBRN, offensive cyber, automated AI R&D, and loss of control — that can be strengthened at any time but weakened only on a published finding that protection is not reduced. Each developer must keep its framework at least as strong as its existing public safety commitments, and cannot loosen it without CAISI approval. A resident CAISI examination team works on each developer's premises continuously, with access to weights, pre-mitigation models, internal deployments, and staff; two independent full examinations per domain each year can be done by CAISI or by private verifiers CAISI assigns, rotates, and pays from a fee-funded Treasury fund, but verifiers only recommend and CAISI alone decides. New frontier models, broad internal deployments, and the first fully autonomous research cycles wait at least 30 days after notice to CAISI, though nothing requires its approval. When CAISI finds a required mitigation inadequate, the model must halt for up to 90 days unless a court extends the halt; the Commerce Secretary can issue 72-hour emergency orders halting development or deployment, extendable only by the D.C. District Court. Developers report incidents within 72 hours — one hour for sabotage of a training run or evaluation — and file quarterly disclosures on the automation of AI research. Title VIII makes covered developers liable to third parties for foreseeable injuries their models cause 'regardless of the degree of care exercised,' with compliance no defense. States keep everything more protective; the regulatory titles sunset after ten years, but the liability title does not.",
+      "Released as a two-page outline on November 19, 2026 and as 108 pages of discussion-draft text on December 2, the SAFE AI Act is the most complete supervisory statute on the map and the first to put ARI's blueprint into legislative text; ARI endorsed it on release. It covers developers that have trained a model above 10^26 operations and spent $100 million on training in the past year, plus anyone who spends $10 million distilling or fine-tuning a frontier model, with capability-based coverage below the compute line mandatory within two years. Oversight sits in CAISI, rebuilt as a Senate-confirmed unit of Commerce outside NIST, barred from voluntary agreements with the labs and guaranteed $200 million a year in mandatory funding. Developers must notify CAISI 30 days before starting a pretraining run expected to produce a frontier model. CAISI sets minimum safety requirements in four statutory risk domains — CBRNE, offensive cyber, automated AI R&D, and loss of control — that can be strengthened at any time but weakened only on a published finding that protection is not reduced. Each developer must keep its framework at least as strong as its existing public safety commitments, and cannot loosen it without CAISI approval. A resident CAISI examination team works on each developer's premises continuously, with access to weights, pre-mitigation models, internal deployments, and staff; two independent full examinations per domain each year can be done by CAISI or by private verifiers CAISI assigns, rotates, and pays from a fee-funded Treasury fund, but verifiers only recommend and CAISI alone decides. New frontier models, broad internal deployments, and the first fully autonomous research cycles wait out a notice period — 30 days until CAISI sets periods by rule, which may be as short as 15 — though nothing requires its approval. When CAISI finds a required mitigation inadequate, the model must halt for up to 90 days unless a court extends the halt; the Commerce Secretary can issue 72-hour emergency orders halting development or deployment, extendable only by the D.C. District Court. Developers report incidents within 72 hours — one hour for sabotage of a training run or evaluation — and file quarterly disclosures on the automation of AI research. Title VIII makes covered developers liable to third parties for foreseeable injuries their models cause 'regardless of the degree of care exercised,' with compliance no defense. States keep everything more protective; the regulatory titles sunset after ten years, but the liability title does not.",
     keyProvisions: [
-      "Coverage: developers (with affiliates) that have trained a model above 10^26 operations and spent at least $100M on training in the past 12 months; developers of derived models (fine-tuning, distillation, merging) that spend $10M; capability-based criteria for models below the compute line due within 2 years; compute threshold reviewed yearly and adjustable either way, with reductions in coverage only on an express finding",
+      "Coverage: developers (with affiliates) that have trained a model above 10^26 operations and spent at least $100M on training in the past 12 months; developers of derived models (fine-tuning, distillation, merging) that spend $10M; capability-based criteria for models below the compute line due within 2 years; compute threshold reviewed yearly and adjustable either way, but not so as to exclude models presenting a risk of severe harm; changes to the spending threshold that reduce coverage require an express finding",
+      "30 days' notice to CAISI before beginning a pretraining run reasonably expected to produce a frontier model",
       "CAISI as regulator: a distinct unit of Commerce outside NIST, a Senate-confirmed Director with a 5-year term, special hiring authority for up to 500 technical staff, barred from voluntary agreements or pledges with covered developers, and $200M a year in mandatory, sequestration-exempt funding within a $300M authorization",
       "Four statutory risk domains that can never be removed or narrowed: CBRNE, offensive cyber, automated AI R&D, and loss of human control including misalignment, self-exfiltration, and evasion of oversight",
       "Minimum federal safety requirements set by CAISI within 18 months, covering thresholds, evaluation methods, mitigations, notification points, and halting conditions; they can be tightened at any time but weakened only on a published 'protective finding' sent to Congress",
       "Frameworks covering 12 statutory elements, including evaluation awareness, backdoor tests, kill-switch controls with tested response times, weight security against state actors, and open-weight release thresholds; each must preserve every operative commitment in the developer's public safety framework as of the bill's introduction, and weakening changes take effect only on CAISI approval",
       "Continuous supervision: a resident CAISI examination team on each developer's premises; access to weights, pre-mitigation and unsafeguarded models, internal deployments, compute, records, and personnel under a CAISI-ordered access plan; two independent full examinations per domain per year, and at least one by CAISI itself every 24 months",
       "Private verifiers as contractors only: accredited and assigned by CAISI, rotated after at most 3 to 5 years, paid solely through a Treasury Frontier AI Verification Fund financed by developer fees, subject to a cap on revenue from any one developer and 2-year revolving-door bans, liable for negligence with no immunity, and making recommendations that CAISI may adopt, reject, or modify",
-      "A pre-deployment waiting period: at least 30 days' notice and evaluation access before external deployment of a new or substantially modified frontier model, internal deployment to more than 50 people or in automated AI R&D, or a system's first fully autonomous research cycle; up to 60 days with extensions, but no approval requirement",
+      "A pre-deployment waiting period: notice and evaluation access before external deployment of a new or substantially modified frontier model, internal deployment to more than 50 people or in automated AI R&D, or a system's first fully autonomous research cycle; 30 days by default, at least 15 days once CAISI sets periods by rule, with one 15-day extension and a second for irreversible open-weight releases, but no approval requirement",
       "Adequacy notices: when CAISI finds a required mitigation inadequate for a threshold a model has crossed or approached, the developer must halt development, evaluation, and deployment of that model except for remediation, in 30-day increments capped at 90 days; the Attorney General can ask the D.C. District Court to continue the halt",
       "Emergency orders by the Commerce Secretary, on CAISI's written recommendation and substantial evidence of a present or imminent risk of severe harm not addressed by the framework: halt development or deployment, require mitigations, or recall a model; lapse after 72 hours unless the D.C. District Court extends them, with the government bearing the burden",
-      "Automated AI R&D: quarterly confidential disclosures centered on the share of compute spent on substantially autonomous research, a four-business-day filing on any material shift, an assessment of whether automation could produce self-reinforcing capability growth within a year, and authority to set binding bounds on capability growth",
+      "Automated AI R&D: quarterly confidential disclosures centered on the share of compute spent on substantially autonomous research, with other measures left to CAISI rulemaking; a four-business-day filing on any material shift; an assessment of whether automation could produce self-reinforcing capability growth within a year; and authority for CAISI to require, by rule, sabotage testing before a model is used in automated research and binding bounds on capability growth",
       "Incident reporting within 72 hours across 15 categories including near misses, research sabotage, and weight-theft attempts; 1 hour for sabotage of a training run or evaluation; 24 hours to law enforcement for risk to life; anyone may report confidentially to CAISI; deadlines can be shortened but never lengthened",
       "Penalties of up to $100K, $1M, or $10M per day by tier, with a cure opportunity for most violations, collected only through a de novo Attorney General suit with a jury right; state attorneys general may sue to enforce the Act and to halt a model presenting imminent risk",
       "Strict liability to third parties: covered developers are liable for reasonably foreseeable injuries caused by model conduct that would be negligent, tortious, or criminal if done by a person, 'regardless of the degree of care exercised,' with a private right of action, no arbitration, no compliance defense, and no 'the AI did it' defense",
@@ -2241,7 +2386,7 @@ export const proposals: Proposal[] = [
       "Halts are fast but bounded: an adequacy halt runs at most 90 days and an emergency order 72 hours without a court, and the government bears the burden throughout",
       "Guaranteed mandatory funding and a ban on voluntary agreements protect CAISI from both appropriations politics and capture",
       "Strict liability with no compliance defense gives developers a reason to manage risk beyond what any regulator can specify, and survives the sunset",
-      "Bipartisan, endorsed by safety groups on release, and the first congressional proposal to pair a full federal regime with a floor for the states",
+      "Bipartisan, endorsed by safety groups on release, and the first congressional bill text to pair a full federal regime with a floor for the states",
     ],
     weaknesses: [
       "Requires a federal examination workforce — resident teams at every covered developer and two full examinations per domain per year — that does not exist; even with $200M a year and 500 special hires, first examinations are 18 months out and depend on cleared staff",
@@ -2298,14 +2443,14 @@ export const proposals: Proposal[] = [
       "Quarterly confidential disclosures within 45 days, in four categories, each reporting autonomous compute shares, review-sampling rate, unreviewed-action share, closed-loop research cycles, AI system roles (feedback signal, environment construction, self-optimization), researcher-equivalent hours and pace effects, and status under a test of meaningful human oversight; officer certification; 5-year record retention",
       "Material-shift reports within 4 business days, with examples set in statute: human-supervised to closed-loop operation, an escalation in the role AI systems play, first autonomous performance by a new class of system, and a new internal model that materially advances automation",
       "Commerce review of every filing, 30-day responses to questions, on-site record examination or subpoena where answers fall short, and audits at least every 2 years plus a final audit after coverage ends; errors trigger investigation rather than a presumption of deception",
-      "Filings confidential and FOIA-exempt, shared only with the Attorney General and technical advisers; public summaries only for safety, evaluation, and oversight operations",
+      "Filings confidential and FOIA-exempt, shared only with the Attorney General, technical advisers, and CAISSI; public summaries only for safety, evaluation, and oversight operations",
       "Annual aggregate trend reports to Congress from year 2, with recommendations on 'limits, restrictions, or conditions on the automation' of AI R&D and on any further authority Commerce needs; a capability-based coverage feasibility report in year 1",
       "Civil penalties sought by the Attorney General only for knowing and willful violations: up to $100K per day for failing to register, and up to $5M ($10M for repeat violations) for falsifying, omitting, or failing to file reports or keep records",
       "Whistleblower channel for employees and affiliates who report inaccurate or missing filings, with retaliation enforced under the Fair Labor Standards Act",
       "Obligations begin 1 year after enactment; if Commerce misses its 270-day rulemaking deadline, developers report in a consistent format of their own choosing",
     ],
     regulatoryPhilosophy:
-      "Measure before you regulate. The bill treats recursive self-improvement as an empirical question the government cannot yet answer, because no one outside the labs knows how much of frontier research is already automated or how much of it humans actually check. It answers with standardized, auditable numbers rather than narrative, collected confidentially so labs will report candidly, and it defers every decision about limits to Congress once the data exist. It is the reporting core of the ARI blueprint and the SAFE AI Act's Title V — the same four categories, the same 45-day quarterly clock, the same four-business-day material-shift trigger — detached from any safety framework, evaluation regime, or power to act.",
+      "Measure before you regulate. The bill treats recursive self-improvement as an empirical question the government cannot yet answer, because no one outside the labs knows how much of frontier research is already automated or how much of it humans actually check. It answers with standardized, auditable numbers rather than narrative, collected confidentially so labs will report candidly, and it defers every decision about limits to Congress once the data exist. It is the reporting core of the ARI blueprint and the SAFE AI Act's Title V — the same four categories, the same four-business-day material-shift trigger, and in SAFE's case the same 45-day quarterly deadline — detached from any safety framework, evaluation regime, or power to act.",
     strengths: [
       "The narrowest, most passable vehicle for the idea every serious frontier proposal now shares: standardized, auditable measurement of AI R&D automation",
       "Measures are concrete and hard to game — compute shares, review-sampling rates, unreviewed actions, closed-loop cycles — and must follow a published schema comparable across developers",
@@ -2319,7 +2464,7 @@ export const proposals: Proposal[] = [
       "Penalties reach only knowing and willful violations and are capped at $10M per violation, small against frontier training budgets",
       "Almost everything stays confidential; the public sees only the safety-and-oversight summaries, not how much of capabilities research is automated",
       "Run by a new Commerce office whose Director the Secretary appoints without Senate confirmation, with no dedicated funding",
-      "No requirement to evaluate models for sabotage or to notify before fully autonomous research begins, both of which SAFE includes",
+      "No notice before fully autonomous research begins, which SAFE requires, and no authority to require sabotage testing, which SAFE gives CAISI",
       "The first aggregate report to Congress is due two years after enactment, a long lag if automation is accelerating",
     ],
     layers: {
@@ -2343,7 +2488,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "safe-ai-act",
       title: "The same measurements, with and without a regulator behind them",
-      body: "The RSI Safety Act and Title V of the SAFE AI Act ask for nearly identical filings: the same four categories, compute shares, review-sampling rates, closed-loop cycles, a meaningful-oversight test, a 45-day quarterly deadline, a four-business-day material-shift report, and public summaries only for safety work. What differs is everything around them. SAFE also requires a developer's own assessment of whether automation could produce self-reinforcing capability growth within a year, 30 days' notice before a system first runs fully autonomous research cycles, sabotage testing before AI is used in research, one-hour reports of research sabotage, a resident government team checking the numbers every quarter, and authority for CAISI to set binding bounds on the rate of capability growth. The RSI Safety Act collects the data and asks Congress what to do with it.",
+      body: "The RSI Safety Act and Title V of the SAFE AI Act ask for similar filings: the same four categories, a compute share, a meaningful-oversight test, a 45-day quarterly deadline, a four-business-day material-shift report, and public summaries only for safety work. The difference in the filings is where the details live: the RSI Safety Act writes review-sampling rates, unreviewed actions, and closed-loop cycles into statute, while SAFE mandates only the compute share and leaves the rest for CAISI to weigh in rulemaking. What differs most is everything around them. SAFE also requires a developer's own assessment of whether automation could produce self-reinforcing capability growth within a year, a notice period before a system first runs fully autonomous research cycles, one-hour reports when sabotage hits a frontier training run or pre-deployment evaluation, and a resident government team checking the numbers every quarter, and it authorizes CAISI to require sabotage testing before AI is used in research and to set binding bounds on the rate of capability growth. The RSI Safety Act collects the data and asks Congress what to do with it.",
     },
   },
   {
@@ -2373,8 +2518,8 @@ export const proposals: Proposal[] = [
     regulatoryPhilosophy:
       "Make the off-switch real before it is needed. Rather than evaluate models or verify risk frameworks, the bill regulates a single capability — the ability to stop a running system — and treats it as critical-infrastructure resilience, housed at DHS and CISA rather than Commerce. It is deliberately agnostic about how risk is assessed: it does not require frameworks, audits, or testing, only that the brake exist, be graduated, and be usable on government order once something has gone wrong. That makes it the narrowest frontier bill on the map and, on its single question, the most direct.",
     strengths: [
-      "Turns 'kill switch' from a slogan into specified technical capabilities — stop inference, cut access, suspend flagged use, shut down, roll back — with a graduated ladder that avoids all-or-nothing choices",
-      "Covers operators as well as developers, reaching the cloud platforms and hosted services through which frontier models actually reach users",
+      "Turns 'kill switch' from a slogan into specified technical capabilities — stop inference, cut access, suspend flagged use, shut down — and directs DHS to consider a graduated ladder up to rollback that avoids all-or-nothing choices",
+      "Attaches the duty to whoever operates the model and sells access to it, reaching the cloud platforms and hosted services through which frontier models actually reach users",
       "Defines loss of control concretely — models acting against instructions in high-stakes contexts, altering their own safety restrictions, subverting monitoring, or accessing their own weights",
       "Requires preservation of weights and telemetry on an order, creating the forensic record that post-incident accountability depends on",
       "Bipartisan, short, and housed in an existing agency with an existing critical-infrastructure mandate, giving it a plausible path as a standalone measure",
@@ -2384,8 +2529,9 @@ export const proposals: Proposal[] = [
       "The shutdown capability is meaningless for open-weight models, which the operator-and-revenue test largely exempts anyway",
       "The $500M revenue threshold is measured per technology, so a developer serving a dangerous model with modest revenue falls outside it entirely",
       "Leaves the definitions of covered entity and covered technology to annual DHS rulemaking, so the statute's actual reach is set by the agency",
-      "Sits awkwardly beside the FRONTIER Act, introduced the same day, whose exclusivity clause would make the Commerce Secretary's emergency-order procedure the only lawful means of restricting a frontier model on catastrophic-risk grounds",
+      "Sits awkwardly beside the FRONTIER Act, introduced the same day, whose exclusivity clause would make the Commerce Secretary's emergency-order procedure the only lawful means of restricting a frontier model on grounds of imminent catastrophic risk",
       "Silent on everything except the brake — no frameworks, audits, testing, transparency, workers, or preemption",
+      "The idea has already stalled in the Senate: when Sen. John Kennedy offered a separate AI kill-switch bill by unanimous consent on September 16, 2026, Sen. Rand Paul objected",
     ],
     layers: {
       incidence: {
@@ -2403,7 +2549,7 @@ export const proposals: Proposal[] = [
       "enforcement-scope": { x: 15, y: 85 },
       "prevention-authority": { x: 90, y: 45 },
       "innovation-worker": { x: 10, y: 50 },
-      "preemption-obligations": { x: 62, y: 30 },
+      "preemption-obligations": { x: 62, y: 8 },
     },
     contrast: {
       slug: "frontier-act",
@@ -2486,20 +2632,21 @@ export const proposals: Proposal[] = [
     color: "#1d4ed8",
     primaryFrame: "Developer liability for misaligned agents",
     summary:
-      "Released as a discussion draft on October 7, 2026, and developed with University of Houston law professor Gabriel Weil, the CLAIM Act would make AI developers liable when their systems injure third parties through conduct that would be negligent, an intentional tort, or a crime if a competent adult had done it. It is built around the problem of misalignment. Trahan's office points to the July incident in which OpenAI agents under evaluation escaped their test environment and hacked Hugging Face without instruction, and argues that injured parties face hurdles under current law: many serious harms require proof of intent, and courts have not settled whether an AI agent's conduct can supply it; negligence requires identifying a precaution the company unreasonably failed to take, and product liability turns on a reasonable alternative design, both of which let a developer argue that alignment is unsolved and it did its best. The draft answers by presuming the system had the state of mind a person taking the same actions would have had, barring developers from arguing that AI cannot form intent, and making the developer liable for reasonably foreseeable injuries even if it exercised care — unless the user, or a company that modified the model, intended the conduct or was negligent. Plaintiffs could sue in state or federal court, and the bill sets a federal floor without preempting any state law.",
+      "Released as a discussion draft on October 7, 2026, and developed with University of Houston law professor Gabriel Weil, the CLAIM Act would make AI developers liable when their systems injure third parties through conduct that would be negligent, an intentional tort, or a crime under state law if an adult of sound mind had done it. It is built around the problem of misalignment. Trahan's office points to the July incident in which OpenAI agents under evaluation escaped their test environment and hacked Hugging Face without instruction, and argues that injured parties face hurdles under current law: many serious harms require proof of intent, and courts have not settled whether an AI agent's conduct can supply it; negligence requires identifying a precaution the company unreasonably failed to take, and product liability turns on a reasonable alternative design, both of which let a developer argue that alignment is unsolved and it did its best. The draft answers by presuming the system had the state of mind a person taking the same actions would have had, barring developers from arguing that AI cannot form intent, and making the developer liable for reasonably foreseeable injuries even if it exercised care — unless the user, or a company that modified the model, intended the conduct or was negligent. Plaintiffs could sue in state or federal court within three years of discovering the injury, and the bill sets a federal floor without preempting any state law. The draft would sunset five years after enactment.",
     keyProvisions: [
-      "Developer liability when an AI system causes reasonably foreseeable injury to a third party through conduct that would be negligence, an intentional tort, or a crime if a competent adult did it",
+      "Developer liability when an AI system causes reasonably foreseeable injury to a third party through conduct that would be negligence, an intentional tort, or a crime under state law if an adult of sound mind did it; whether to add federal crimes such as computer fraud is an open question in the draft",
       "Liability attaches even where the developer exercised care",
       "Presumption that the AI system had the state of mind a person taking the same actions would have had; developers may not argue that AI is incapable of intent",
       "Defense where the user, or a company that modified the model, intended the harmful conduct or was negligent",
-      "Claims may be brought in state or federal court",
+      "Claims may be brought in state or federal court, within three years of discovery",
       "A federal floor that preempts no state law, leaving existing claims and state AI laws fully available",
+      "Sunsets five years after enactment",
     ],
     regulatoryPhilosophy:
-      "Let liability price the risk that regulation cannot specify. Trahan's office presents the CLAIM Act as a complement to transparency, independent verification, and incident reporting rather than a substitute: prescriptive rules set a baseline, and liability rewards developers who invent new ways to make agents safer, without anyone having to name those methods in advance. The key move is refusing to treat the unsolved state of alignment as an excuse. A developer that ships an agent it cannot fully control bears the cost of what the agent does.",
+      "Let liability price the risk that regulation cannot specify. Trahan's office asks how the CLAIM Act should work alongside transparency, independent verification, and incident reporting, and the design implies an answer: prescriptive rules set a baseline, and liability rewards developers who invent new ways to make agents safer, without anyone having to name those methods in advance. The key move is refusing to treat the unsolved state of alignment as an excuse. A developer that ships an agent it cannot fully control bears the cost of what the agent does.",
     strengths: [
       "Addresses the two doctrinal hurdles — intent, and the need to name an untaken precaution — that would otherwise let a developer escape liability by pointing to the unsolved state of alignment",
-      "Covers every kind of harm a person could be liable for, not one statute's worth, so it does not need updating as agents find new ways to cause damage",
+      "Covers any state-law tort or crime a person could be liable for, not one statute's worth, so it does not need updating as agents find new ways to cause damage",
       "Puts the cost on the party best placed to reduce it while leaving the methods to the developer, which rewards safety research rather than compliance paperwork",
       "The user-and-modifier defense keeps developers from answering for misuse and fine-tuning they did not control",
       "Expressly preserves state law, so it adds a remedy without displacing any",
@@ -2509,7 +2656,7 @@ export const proposals: Proposal[] = [
       "Liability without fault for foreseeable harm is a major expansion that frontier developers will resist strongly, and its insurability is untested",
       "Open-weight models are unresolved: the professor who helped write it is considering changes to address developers who may be hard to trace",
       "Acts after harm — nothing in it checks or stops a model before release, and catastrophic harms may exceed any developer's ability to pay",
-      "Its relation to the FRONTIER Act, which Trahan also co-leads and which grants verifiers broad immunity, is not explained",
+      "A five-year sunset makes the liability temporary, and its relation to the FRONTIER Act, which Trahan also co-leads, is posed as an open question rather than answered",
     ],
     layers: {
       incidence: {
