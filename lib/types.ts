@@ -31,6 +31,7 @@ export type ProposalSlug =
   | "gaaia"
   | "frontier-act"
   | "safe-ai-act"
+  | "rsi-safety-act"
   | "lieu-kill-switch"
   | "hawley-murphy"
   | "trahan-claim"

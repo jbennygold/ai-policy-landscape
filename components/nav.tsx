@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const links = [
   { href: "/", label: "Overview" },
+  { href: "/#rsi", label: "Self-Improvement" },
   { href: "/proposals", label: "Proposals" },
   { href: "/explorer", label: "Explorer" },
   { href: "/trends", label: "Trends" },

@@ -1,0 +1,222 @@
+import type { ProposalSlug } from "@/lib/types";
+
+/**
+ * How far a proposal goes on one question about recursive self-improvement.
+ * "partial" means the proposal reaches the question only indirectly, only as
+ * an option, or without a mechanism.
+ */
+export type RsiLevel = "yes" | "partial" | "no";
+
+export interface RsiCell {
+  level: RsiLevel;
+  text: string;
+}
+
+export interface RsiRow {
+  slug: ProposalSlug;
+  /** Overrides the proposal's short name, e.g. for a later revision. */
+  label?: string;
+  status: string;
+  measure: RsiCell;
+  check: RsiCell;
+  stop: RsiCell;
+  cap: RsiCell;
+}
+
+export const rsiColumns: { key: "measure" | "check" | "stop" | "cap"; label: string; hint: string }[] = [
+  {
+    key: "measure",
+    label: "Measure it",
+    hint: "Does the developer have to measure and report how much of its research AI is doing?",
+  },
+  {
+    key: "check",
+    label: "Check the numbers",
+    hint: "Does anyone outside the developer verify what it reports?",
+  },
+  {
+    key: "stop",
+    label: "Stop it in an emergency",
+    hint: "Can anyone outside the developer halt development or internal use when risk is imminent?",
+  },
+  {
+    key: "cap",
+    label: "Limit it in advance",
+    hint: "Can anyone set a cap or bound on automated AI research before an emergency?",
+  },
+];
+
+/** Ordered from the most to the least that a proposal would do about RSI. */
+export const rsiRows: RsiRow[] = [
+  {
+    slug: "ca-govops-plan",
+    status: "State recommendations to the legislature, Nov 18, 2026",
+    measure: {
+      level: "yes",
+      text: "Developers report key metrics on automating AI R&D, including the share of compute devoted to it",
+    },
+    check: {
+      level: "yes",
+      text: "Verifying those metrics is the first job of the state-licensed verifiers",
+    },
+    stop: {
+      level: "yes",
+      text: "Immediate state shutdown on credible reason to believe a catastrophic or major loss-of-control threat is imminent, if the developer refuses to contain it",
+    },
+    cap: {
+      level: "yes",
+      text: "State authority to cap the development and use of RSI if it judges automation above a certain level may cause catastrophic risk",
+    },
+  },
+  {
+    slug: "safe-ai-act",
+    status: "House discussion draft, Dec 2, 2026",
+    measure: {
+      level: "yes",
+      text: "Quarterly filings on the share of compute in autonomous research, a developer assessment of whether automation could produce self-reinforcing capability growth within 12 months, 4-business-day material-shift filings, and 30 days' notice before a system's first fully autonomous research cycle",
+    },
+    check: {
+      level: "yes",
+      text: "A resident CAISI team writes its own quarterly assessment to compare with each filing; sabotage of research is a 1-hour reportable incident",
+    },
+    stop: {
+      level: "yes",
+      text: "CAISI adequacy halts of up to 90 days, and Commerce emergency orders that lapse after 72 hours unless a court extends them",
+    },
+    cap: {
+      level: "partial",
+      text: "CAISI may set binding bounds on the rate of capability growth or on development inputs, enforceable as halting conditions, by rule and on measured trends rather than forecasts alone",
+    },
+  },
+  {
+    slug: "frontier-act",
+    label: "FRONTIER Act 2.0",
+    status: "House discussion draft, Nov 19, 2026 (summary only)",
+    measure: {
+      level: "yes",
+      text: "Large developers report quarterly on AI R&D capabilities and internal use, with a 72-hour rapid report on a substantial increase in that risk",
+    },
+    check: {
+      level: "yes",
+      text: "Very large developers retain a licensed verifier dedicated to automated R&D risk",
+    },
+    stop: {
+      level: "yes",
+      text: "Commerce emergency orders on imminent catastrophic risk, a definition that now names automated AI R&D, including RSI",
+    },
+    cap: { level: "no", text: "None" },
+  },
+  {
+    slug: "ari-blueprint",
+    status: "Advocacy blueprint, Aug 6, 2026",
+    measure: {
+      level: "yes",
+      text: "Quarterly confidential filings on auditable measures such as compute share and review-sampling rates, a meaningful-oversight test, and 4-day material-change filings",
+    },
+    check: {
+      level: "yes",
+      text: "Government examiners, with accredited verifiers phased in only once capacity exists",
+    },
+    stop: {
+      level: "yes",
+      text: "Residual emergency halt of development or internal deployment, lapsing after 72 hours unless a court extends it",
+    },
+    cap: {
+      level: "no",
+      text: "No cap; automated AI R&D is a statutory risk domain under regulator-set adequacy standards",
+    },
+  },
+  {
+    slug: "rsi-safety-act",
+    status: "Introduced House bill, Nov 24, 2026",
+    measure: {
+      level: "yes",
+      text: "Quarterly filings in four categories on autonomous compute shares, review-sampling rates, unreviewed actions, closed-loop research cycles, and oversight status; 4-business-day material-shift reports",
+    },
+    check: {
+      level: "yes",
+      text: "Commerce reviews every filing and audits the underlying records at least every two years, on site or by subpoena",
+    },
+    stop: { level: "no", text: "None" },
+    cap: {
+      level: "no",
+      text: "None; Commerce recommends to Congress whether to impose 'limits, restrictions, or conditions'",
+    },
+  },
+  {
+    slug: "anthropic-aaif",
+    status: "Industry framework, Jun 10, 2026",
+    measure: {
+      level: "partial",
+      text: "Automated AI R&D that could amplify other risks is one of four enumerated risks; risk reports every six months, more often if progress accelerates, covering riskier internal deployments",
+    },
+    check: {
+      level: "yes",
+      text: "An independent evaluator with unredacted reports and access to the most capable models",
+    },
+    stop: {
+      level: "partial",
+      text: "A menu of options, including a bar on further deployments, rather than a design",
+    },
+    cap: { level: "no", text: "None" },
+  },
+  {
+    slug: "openai-blueprint",
+    status: "Industry blueprint, Jun 2, 2026",
+    measure: {
+      level: "partial",
+      text: "Mandatory severe-risk evaluations that include RSI, which it calls the defining governance challenge of the decade",
+    },
+    check: {
+      level: "partial",
+      text: "Annual third-party audits; CAISI's pre-release evaluation is advisory",
+    },
+    stop: {
+      level: "no",
+      text: "None; CAISI cannot block a release",
+    },
+    cap: { level: "no", text: "None" },
+  },
+  {
+    slug: "cantwell",
+    status: "Senate framework, Oct 7, 2026",
+    measure: {
+      level: "partial",
+      text: "Unsafe recursive self-improvement is a reportable incident",
+    },
+    check: {
+      level: "yes",
+      text: "Continuous government and independent stress-testing, including whether systems halt self-modification that bypasses safety controls or human oversight",
+    },
+    stop: {
+      level: "partial",
+      text: "A pre-release audit gate, which does not reach automation inside the lab",
+    },
+    cap: { level: "no", text: "None" },
+  },
+  {
+    slug: "cht-roadmap",
+    status: "Advocacy roadmap, Apr 2, 2026",
+    measure: { level: "no", text: "None" },
+    check: {
+      level: "partial",
+      text: "Technical verification of international red lines",
+    },
+    stop: { level: "no", text: "None" },
+    cap: {
+      level: "partial",
+      text: "International red lines on RSI, with no enforcement mechanism",
+    },
+  },
+];
+
+export const rsiFootnote =
+  "Illinois SB 315 and the FRONTIER Act as introduced require reports on catastrophic risk from internal use, which reaches automated research only indirectly. SB 53, the RAISE Act, the Senate draft, Anthropic's draft bill, and the White House's actions say nothing specific about it.";
+
+export const rsiObservations: string[] = [
+  "Measurement is the common core. Five proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, and the RSI Safety Act — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
+  "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research.",
+  "Limits are rare and conditional. Only California's plan recommends a direct power to cap RSI. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. No federal text caps automation itself.",
+  "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California, SAFE, FRONTIER 2.0, ARI — can halt development or internal use, not only public release, which is where automated research happens.",
+  "The industry documents name the risk but stop short of the machinery. OpenAI calls RSI the defining governance challenge and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it.",
+];

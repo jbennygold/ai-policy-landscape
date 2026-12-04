@@ -4,6 +4,7 @@ import { dimensions } from "@/data/dimensions";
 import { charts } from "@/data/charts";
 import { ProposalCard } from "@/components/proposal-card";
 import { SectionHeading } from "@/components/section-heading";
+import { RsiComparison } from "@/components/rsi-comparison";
 
 export default function Home() {
   return (
@@ -52,6 +53,15 @@ export default function Home() {
             today.
           </p>
         </div>
+      </section>
+
+      {/* Recursive self-improvement */}
+      <section id="rsi" className="mx-auto max-w-5xl px-6 mt-24 scroll-mt-32 md:scroll-mt-20">
+        <SectionHeading
+          title="Regulating Recursive Self-Improvement"
+          subtitle="How each proposal would measure, check, stop, or limit AI that builds AI"
+        />
+        <RsiComparison />
       </section>
 
       {/* Proposals grid */}
