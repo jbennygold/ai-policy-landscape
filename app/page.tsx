@@ -6,6 +6,20 @@ import { ProposalCard } from "@/components/proposal-card";
 import { SectionHeading } from "@/components/section-heading";
 import { RsiComparison } from "@/components/rsi-comparison";
 
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+const introducedDates = proposals.map((p) => p.introduced).sort();
+const monthYear = (d: string) =>
+  `${MONTHS[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+const firstDate = introducedDates[0];
+const lastDate = introducedDates[introducedDates.length - 1];
+const yearSpan =
+  firstDate.slice(0, 4) === lastDate.slice(0, 4)
+    ? firstDate.slice(0, 4)
+    : `${firstDate.slice(0, 4)}–${lastDate.slice(0, 4)}`;
+
 export default function Home() {
   return (
     <main className="pb-16">
@@ -19,17 +33,21 @@ export default function Home() {
             Mapping the AI Regulation Landscape
           </h1>
           <p className="mt-4 text-xl text-[#78716c]">
-            A Comparative Analysis of Major U.S. Proposals (2024–2026)
+            A Comparative Analysis of Major U.S. Proposals ({yearSpan})
           </p>
         </div>
         <div className="mx-auto max-w-3xl mt-10 space-y-5 text-stone-700 leading-relaxed">
           <p>
             The United States is in the middle of a defining policy moment for
-            artificial intelligence. Between early 2024 and early 2026, a
-            remarkable number of AI governance proposals have emerged from the
-            White House, the U.S. Senate, the U.S. House, and state
-            legislatures. Each reflects a different theory about what the core
+            artificial intelligence. Between {monthYear(firstDate)} and{" "}
+            {monthYear(lastDate)}, a remarkable number of AI governance
+            proposals emerged from the White House, the U.S. Senate, the U.S.
+            House, governors, state legislatures, AI companies, and advocacy
+            groups. Each reflects a different theory about what the core
             problem is, who should solve it, and how urgently it needs solving.
+            Democrats won control of both chambers of Congress in November
+            2026, which resets which of these bills can move when the new
+            Congress meets in January.
           </p>
           <p>
             This analysis maps the current landscape of major AI regulation
@@ -44,11 +62,11 @@ export default function Home() {
           </p>
           <p>
             The proposals range from the White House&apos;s light-touch,
-            innovation-first framework to Senator Sanders&apos; calls for a
-            national data center moratorium and a robot tax. In between sit
-            comprehensive federal legislation, industry-funded redistribution
-            mechanisms, worker-centered governance principles, and state-level
-            transparency and compliance regimes. Together they define the
+            innovation-first framework to Senator Sanders&apos; national data
+            center moratorium and public stake in AI companies. In between sit
+            frontier-safety bills with verifiers and emergency powers, state
+            transparency laws, industry blueprints, AI tax and jobs programs,
+            liability bills, and state and local fights over data centers. Together they define the
             boundaries of what is politically imaginable in U.S. AI policy
             today.
           </p>
@@ -163,10 +181,12 @@ export default function Home() {
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  Every proposal treats the most powerful AI systems as
-                  requiring some form of distinct governance. The $500M revenue
-                  threshold used by California and New York is emerging as a de
-                  facto standard.
+                  Every frontier-safety proposal builds on the same skeleton: a
+                  published safety framework, a report when a new model ships,
+                  and incident reporting on a short clock. The state laws use
+                  California&apos;s $500M revenue line for their heaviest
+                  duties, while the newer federal texts have moved to compute
+                  and training-spend tests.
                 </span>
               </li>
               <li className="flex gap-2">
@@ -174,7 +194,9 @@ export default function Home() {
                 <span>
                   Child safety is the area of greatest bipartisan alignment and
                   the most likely candidate for near-term legislation. The White
-                  House, Blackburn, California, and OpenAI all prioritize it.
+                  House framework, the Blackburn draft, and CHT&apos;s roadmap
+                  all prioritize it, and California regulates companion
+                  chatbots in a separate law, SB 243.
                 </span>
               </li>
               <li className="flex gap-2">
@@ -189,18 +211,21 @@ export default function Home() {
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  All proposals acknowledge AI-driven workforce disruption. The
-                  disagreement is over mechanism: reporting versus
-                  redistribution versus structural intervention.
+                  The proposals that address the economy agree that AI-driven
+                  workforce disruption needs a response. The disagreement is
+                  over mechanism: reporting, redistribution, public jobs, or
+                  structural intervention. Most frontier-safety bills say
+                  nothing about workers.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  Copyright and digital replicas need addressing. The White
-                  House and Blackburn bill converge on the need for a federal
-                  framework on AI-generated replicas and content provenance.
-                  Copyright training data remains unresolved.
+                  Digital replicas need a federal rule. The White House and the
+                  Blackburn draft both back federal protection for voice and
+                  likeness. On training data they split: the White House leaves
+                  fair use to the courts, while Blackburn&apos;s draft declares
+                  unlicensed training is not fair use.
                 </span>
               </li>
             </ul>
@@ -217,39 +242,50 @@ export default function Home() {
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
                   Federal preemption of state AI laws is the deepest divide.
-                  The White House and Blackburn want broad preemption. OpenAI
-                  wants preemption contingent on a meaningful federal framework.
-                  States are asserting authority while signaling willingness to
-                  defer.
+                  The White House wants states barred from regulating AI
+                  development. OpenAI and Anthropic accept preemption only in
+                  exchange for a strong federal regime. The newest frontier
+                  texts — the SAFE AI Act, FRONTIER 2.0, and California&apos;s
+                  plan — set a federal floor instead, and Blackburn&apos;s draft
+                  preempts only conflicting state law.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  Pre-deployment versus post-deployment intervention.
-                  OpenAI&apos;s prevention-first model (federal testing before
-                  deployment) is endorsed by no other major proposal in its
-                  strong form. Most rely on post-deployment accountability.
+                  Who can stop a model, and when. Cantwell would bar release
+                  until an independent audit passes, Jayapal would require
+                  federal approval after government testing, and
+                  Blackburn&apos;s draft bars deployment by developers that skip
+                  its evaluation program. FRONTIER, SAFE, and the Kill Switch
+                  Act give the executive emergency powers instead, and the
+                  state laws and OpenAI&apos;s blueprint rely on disclosure and
+                  evaluation with no power to block.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  The economic structure of AI. Sanders&apos; moratorium and
-                  breakup proposals have no analogs elsewhere. Kelly&apos;s
-                  industry-funded Horizon Fund is a moderate redistribution
-                  mechanism. The White House and Blackburn contain no
-                  redistribution provisions.
+                  The economic structure of AI. Sanders&apos; moratorium has no
+                  analog elsewhere, and only Sanders and Jayapal propose
+                  breaking up AI companies. The proposals that would pay
+                  displaced workers disagree on who pays: Kelly taxes ads, AI
+                  output, and excess profits, Casar taxes tokens, Bores
+                  proposes equity warrants, and Sanders a public equity stake.
+                  The White House and Blackburn contain no redistribution
+                  provisions.
                 </span>
               </li>
               <li className="flex gap-2">
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
-                  The role of liability. The Blackburn bill creates extensive
-                  liability frameworks including developer, deployer, and
-                  federal cause of action pathways. The White House prefers
-                  existing law. The appropriate role of litigation in AI
-                  governance remains unresolved.
+                  The role of liability. The Blackburn draft creates developer
+                  and deployer liability with a federal cause of action, and
+                  the CLAIM Act and the SAFE AI Act would make developers liable
+                  for their models&apos; conduct regardless of the care they
+                  took. The White House prefers existing law and would bar
+                  states from penalizing developers for third parties&apos;
+                  unlawful conduct.
                 </span>
               </li>
             </ul>

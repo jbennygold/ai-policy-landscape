@@ -8,7 +8,7 @@ import { Footer } from "@/components/footer";
 export const metadata: Metadata = {
   title: "AI Policy Landscape",
   description:
-    "A comparative analysis of major U.S. AI regulation proposals (2024–2026)",
+    "A comparative analysis of major U.S. AI regulation proposals (2025–2026)",
   openGraph: {
     title: "AI Policy Landscape",
     description:

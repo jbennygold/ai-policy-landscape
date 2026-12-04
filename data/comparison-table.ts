@@ -267,7 +267,7 @@ export const comparisonRows: ComparisonRow[] = [
       "anthropic-draft": "Not addressed (state child-safety laws expressly preserved)",
       "cht-roadmap": "Yes (central to Principle 3)",
       "ari-blueprint": "Not addressed",
-      warner: "Yes (SAFE AI Act: CSAM/NCII procurement ban + survivor remedies)",
+      warner: "Yes (Warner's SAFE AI Act, on fabricated exploitation and unrelated to the Beyer bill: CSAM/NCII procurement ban + survivor remedies)",
       "warner-s5576": "Not addressed",
       cantwell: "Yes (safety over addictive design and data exploitation)",
       "thune-klobuchar": "Not reported",

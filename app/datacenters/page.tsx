@@ -36,8 +36,8 @@ export default function DataCentersPage() {
             Most of the AI debate is conducted at a level of abstraction that
             never touches ground — capability thresholds, evaluation regimes,
             preemption doctrine. Data centers are where it lands. More than
-            4,400 registered facilities now operate across the United States,
-            with at least one in every state, and the fights they generate are
+            3,000 operate across the United States, with at least 1,500 more in
+            development as of early 2026, and the fights they generate are
             about the oldest questions in American governance: who decides what
             gets built, who pays for the infrastructure it requires, and who
             absorbs what it emits.

@@ -7,7 +7,7 @@ export default function ProposalsPage() {
     <div className="mx-auto max-w-5xl px-6 py-12">
       <SectionHeading
         title="All Proposals"
-        subtitle="Eight major approaches to governing AI in the United States"
+        subtitle={`${proposals.length} approaches to governing AI in the United States`}
       />
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {proposals.map((p) => (

@@ -25,7 +25,7 @@ export const dataCenterIssues: {
     label: "Water consumption",
     short: "Water",
     description:
-      "Cooling withdrawals and consumption, disclosure to local providers, and siting in water-stressed regions. Projections reach up to 32 billion gallons a year by 2028, against a baseline that is largely unmeasured because operators are not required to report.",
+      "Cooling withdrawals and consumption, disclosure to local providers, and siting in water-stressed regions. Lawrence Berkeley National Laboratory projects that hyperscale facilities alone could consume 16 to 33 billion gallons a year by 2028, but facility-level data is thin because most operators are not required to report.",
   },
   {
     slug: "air-noise",

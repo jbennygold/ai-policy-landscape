@@ -4,31 +4,31 @@ export const gaps: GapTopic[] = [
   {
     title: "Open-source AI governance",
     description:
-      "Most proposals focus on large commercial developers. The treatment of open-source frontier models, which create different risk profiles and different enforcement challenges, is largely unaddressed.",
+      "Most proposals focus on large commercial developers. Open-weight models get only scattered treatment — Cantwell calls for open-source standards, the SAFE AI Act sets release thresholds and a longer notice period for irreversible weight releases, Casar's tax reaches companies that modify open-weight models, and California's plan applies verification but not shutdown duties to them — and no proposal works through the different risk profile and enforcement problem they present.",
   },
   {
     title: "International coordination",
     description:
-      "OpenAI and the Blackburn bill reference international cooperation, but no proposal establishes concrete mechanisms for aligning U.S. AI governance with EU, UK, or multilateral approaches.",
+      "Most proposals reference international cooperation without building it. Cantwell's framework is the exception, with allied standards alignment, leadership in ISO/IEC standards bodies, allied incident sharing, and a crisis channel with China; GAAIA would build international standards coalitions. No proposal establishes a mechanism for aligning U.S. AI governance with the EU, UK, or multilateral regimes.",
   },
   {
     title: "Algorithmic accountability in government",
     description:
-      "While the Blackburn bill's Title XVI addresses agency use of AI and New York's AI Bill of Rights proposes opt-out rights, the specific governance of AI in law enforcement, benefits administration, and other high-stakes government contexts remains underdeveloped.",
+      "The Blackburn draft's Title XVI addresses agency use of AI, Cantwell's framework calls for human oversight and recourse in consequential decisions, and the White House framework preserves states' authority over their own use of AI. The specific governance of AI in law enforcement, benefits administration, and other high-stakes government contexts remains underdeveloped.",
   },
   {
     title: "Environmental impact",
     description:
-      "Sanders' moratorium is the only proposal that directly addresses the environmental footprint of AI infrastructure. The White House framework addresses energy through the lens of ratepayer protection but not environmental sustainability.",
+      "Environmental costs are addressed almost entirely at the data center, and mostly through disclosure. Warner's agenda, Kelly's roadmap, Sanders' moratorium bill, and the Pennsylvania order require or call for reporting on energy and water use; Khanna's resolution and Sanders' bill would condition new facilities on clean energy and environmental protection. Only Sanders would halt the buildout outright. The White House framework addresses energy through the lens of ratepayer protection but not environmental sustainability, and no proposal addresses the emissions or water use of training and inference as such.",
   },
   {
     title: "Training compute and the chip layer",
     description:
-      "No proposal taxes training compute specifically, which is the one instrument that would fall on the frontier layer alone. And nothing reaches the chip layer except export controls, which are framed as national security rather than as revenue. The largest single concentration of AI wealth is the least exposed to every economic proposal in circulation.",
+      "No proposal taxes training compute specifically, which is the one instrument that would fall on the frontier layer alone. Little reaches the chip layer: export controls, framed as national security rather than revenue, and indirect effects from capital taxation, structural separation, or a halt to the buildout. The largest single concentration of AI wealth is taxed by no economic proposal in circulation.",
   },
   {
     title: "Concentration and competition",
     description:
-      "Beyond Sanders' breakup calls, no proposal addresses the competitive dynamics of AI development -- the concentration of compute, data, and talent among a small number of firms and its implications for innovation and governance.",
+      "Sanders and Jayapal would break up AI companies, CHT calls for upgraded antitrust enforcement, and Warner's AI AGENT Act addresses platform gatekeeping of AI agents. The frontier-safety bills, which would govern the handful of firms that control compute, data, and talent, say nothing about the competitive dynamics their own thresholds help entrench.",
   },
 ];

@@ -8,7 +8,7 @@ import type { ProposalSlug } from "@/lib/types";
 export const metadata = {
   title: "Frontier Framework Family | AI Policy Landscape",
   description:
-    "Eight frontier AI proposals built on the SB 53 design, compared on coverage, who checks, incident reporting, who can stop a model, and preemption.",
+    "Ten frontier AI proposals built on the SB 53 design, compared on coverage, who checks, incident reporting, who can stop a model, and preemption.",
 };
 
 function proposal(slug: ProposalSlug) {

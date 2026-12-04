@@ -121,7 +121,7 @@ export const proposals: Proposal[] = [
       base:
         "None — the order forecloses mandatory obligations",
       note:
-        "The order is unique on this map for assessing nothing on anyone. Its central legal move is to prohibit mandatory licensing, preclearance, or permitting, and its only contact with the frontier layer is a voluntary invitation to share pre-release access. No layer bears a cost it did not agree to, which is precisely the design.",
+        "Like the White House accord that followed it, the order assesses nothing on anyone. Its central legal move is to prohibit mandatory licensing, preclearance, or permitting, and its only contact with the frontier layer is a voluntary invitation to share pre-release access. No layer bears a cost it did not agree to, which is precisely the design.",
     },
     chartPositions: {
       "enforcement-scope": { x: 25, y: 15 },
@@ -464,7 +464,7 @@ export const proposals: Proposal[] = [
       base:
         "Frontier developers above a capability threshold; export controls",
       note:
-        "Evaluations, third-party audits, incident reporting, and weight security all assess the frontier layer, and the blueprint accepts them in exchange for preemption. The overlooked line item is export controls to protect the compute advantage: it is the only instrument anywhere on this map that reaches the chip layer, and it arrives framed as national security rather than as revenue, which is why the chip layer opposes it using the same patriotic vocabulary as its proponents.",
+        "Evaluations, third-party audits, incident reporting, and weight security all assess the frontier layer, and the blueprint accepts them in exchange for preemption. The overlooked line item is export controls to protect the compute advantage: it is the most direct instrument on this map that reaches the chip layer, and it arrives framed as national security rather than as revenue, which is why the chip layer opposes it using the same patriotic vocabulary as its proponents.",
     },
     chartPositions: {
       "enforcement-scope": { x: 22, y: 62 },
@@ -810,7 +810,7 @@ export const proposals: Proposal[] = [
       base:
         "Data center bonus depreciation, disallowed for five years and otherwise conditioned on LEED certification",
       note:
-        "The clearest hyperscaler-incidence proposal in the landscape, and the only one that names its base precisely. Disallowing bonus depreciation on AI data center property and dedicating the money to worker transition assesses the layer that owns the buildings and the machines. The AI AGENT Act reaches the app and platform layer through gatekeeper access rules, and mandatory NSA pre-release access reaches the frontier, but the money comes from capacity.",
+        "The clearest hyperscaler-incidence proposal in the landscape, and one of the few that names its base precisely. Disallowing bonus depreciation on AI data center property and dedicating the money to worker transition assesses the layer that owns the buildings and the machines. The AI AGENT Act reaches the app and platform layer through gatekeeper access rules, and mandatory NSA pre-release access reaches the frontier, but the money comes from capacity.",
     },
     dataCenter: {
       posture: "conditional",
@@ -1080,7 +1080,7 @@ export const proposals: Proposal[] = [
       base:
         "Tokens consumed; AI capital depreciation; frontier enterprise value",
       note:
-        "Three instruments, three different layers, which is why this proposal is hard to place and easy to misread as a single tax on AI. The token tax sounds like a tax on AI companies but is a tax on AI buyers, so its incidence is on the app layer and its enterprise customers. Eliminating accelerated depreciation for AI capital assesses whoever owns the machines, which is the hyperscalers. The equity warrants are the only instrument in this landscape aimed squarely and exclusively at the frontier layer.",
+        "Three instruments, three different layers, which is why this proposal is hard to place and easy to misread as a single tax on AI. The token tax sounds like a tax on AI companies but is a tax on AI buyers, so its incidence is on the app layer and its enterprise customers. Eliminating accelerated depreciation for AI capital assesses whoever owns the machines, which is the hyperscalers. The equity warrants are the instrument in this landscape aimed most squarely and exclusively at the frontier layer.",
     },
     chartPositions: {
       "enforcement-scope": { x: 55, y: 40 },
@@ -1155,7 +1155,7 @@ export const proposals: Proposal[] = [
         "Accepts the buildout and sets terms: data centers fund the grid assets they require rather than leaving stranded costs to families and small businesses, act as grid assets with their own storage and backup generation, adopt water-efficient cooling in drought-prone regions, and disclose energy, water, and emissions under common standards. Permitting should be faster but consistent across levels of government, and the Horizon Fund trains the workforce that builds the energy infrastructure.",
     },
     chartPositions: {
-      "enforcement-scope": { x: 65, y: 40 },
+      "enforcement-scope": { x: 70, y: 62 },
       "prevention-authority": { x: 65, y: 45 },
       "innovation-worker": { x: 80, y: 75 },
       "preemption-obligations": { x: 55, y: 30 },
