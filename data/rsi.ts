@@ -148,7 +148,7 @@ export const rsiRows: RsiRow[] = [
     status: "Industry framework, Jun 10, 2026",
     measure: {
       level: "partial",
-      text: "Automated AI R&D that could amplify other risks is one of four enumerated risks; risk reports every six months, more often if progress accelerates, covering riskier internal deployments",
+      text: "Automated AI R&D that could amplify other risks is one of four enumerated risks; risk reports every six months, possibly more often if progress accelerates, covering riskier internal deployments",
     },
     check: {
       level: "yes",
@@ -200,12 +200,12 @@ export const rsiRows: RsiRow[] = [
     measure: { level: "no", text: "None" },
     check: {
       level: "partial",
-      text: "Technical verification of international red lines",
+      text: "Technical verification of international limits",
     },
     stop: { level: "no", text: "None" },
     cap: {
       level: "partial",
-      text: "International red lines on RSI, with no enforcement mechanism",
+      text: "RSI should be significantly limited and closely monitored internationally, with no enforcement mechanism",
     },
   },
 ];
