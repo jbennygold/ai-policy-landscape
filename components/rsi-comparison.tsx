@@ -26,7 +26,7 @@ export function RsiComparison() {
           much of their research AI performs, and California&apos;s November
           report warns it
           &ldquo;may create risks at a pace that exceeds the capacity of
-          government officials to respond.&rdquo; Nine proposals on this map
+          government officials to respond.&rdquo; Ten proposals on this map
           address it directly. They split on four questions, which build on
           one another: whether developers must measure it, whether anyone
           checks the numbers, whether anyone can stop it in an emergency, and

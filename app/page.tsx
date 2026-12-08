@@ -257,8 +257,10 @@ export default function Home() {
                   until an independent audit passes, Jayapal would require
                   federal approval after government testing, and
                   Blackburn&apos;s draft bars deployment by developers that skip
-                  its evaluation program. FRONTIER, SAFE, and the Kill Switch
-                  Act give the executive emergency powers instead, and the
+                  its evaluation program. Microsoft&apos;s December plan asks
+                  for authority to halt and delay a dangerous release. FRONTIER,
+                  SAFE, and the Kill Switch Act give the executive emergency
+                  powers instead, and the
                   state laws and OpenAI&apos;s blueprint rely on disclosure and
                   evaluation with no power to block.
                 </span>

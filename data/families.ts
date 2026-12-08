@@ -193,6 +193,10 @@ export const frontierFamily: Family = {
   ],
   related: [
     {
+      slug: "msft-safety-plan",
+      note: "Not built on the SB 53 skeleton — no required frameworks or release reports — but it asks for what the family's later members provide: mandatory government evaluation before release at the true frontier, authority to halt and delay a dangerous model, and mandatory reporting of critical incidents. It adds know-your-customer duties on cloud providers, which no member has.",
+    },
+    {
       slug: "anthropic-aaif",
       note: "The June framework Anthropic's draft bill translates. Same information layer, but it covers only developers that pass both the compute and money tests, offers an agency power to bar further deployments for procedural failures, and makes preemption conditional on a federal regime that meets or exceeds its strongest measures, a bar the bill does not clear.",
     },

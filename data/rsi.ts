@@ -178,6 +178,23 @@ export const rsiRows: RsiRow[] = [
     cap: { level: "no", text: "None" },
   },
   {
+    slug: "msft-safety-plan",
+    status: "Industry plan, Dec 8, 2026",
+    measure: { level: "no", text: "None" },
+    check: {
+      level: "partial",
+      text: "Mandatory government evaluations before release at the true frontier, not specific to automated research",
+    },
+    stop: {
+      level: "partial",
+      text: "Legal authority to halt and delay a dangerous model's release, which does not reach automation inside the lab",
+    },
+    cap: {
+      level: "yes",
+      text: "Autonomous RSI with unlimited compute and without meaningful human oversight 'needs to be put off limits'; raises limits on compute at the absolute frontier",
+    },
+  },
+  {
     slug: "cantwell",
     status: "Senate framework, Oct 7, 2026",
     measure: {
@@ -216,7 +233,7 @@ export const rsiFootnote =
 export const rsiObservations: string[] = [
   "Measurement is the common core. Five proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, and the RSI Safety Act — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
   "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research.",
-  "Limits are rare and conditional. Only California's plan recommends a direct power to cap RSI. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. No federal text caps automation itself.",
+  "Limits are rare and conditional. Only California's plan recommends a direct power to cap RSI, and only Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits altogether. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. No federal text caps automation itself.",
   "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California, SAFE, FRONTIER 2.0, ARI — can halt development or internal use, not only public release, which is where automated research happens.",
-  "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it.",
+  "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it. Microsoft goes furthest, calling for autonomous RSI to be put off limits, but proposes no way to measure how close a lab is to it.",
 ];

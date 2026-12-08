@@ -8,6 +8,7 @@ export type ProposalSlug =
   | "openai-blueprint"
   | "anthropic-aaif"
   | "anthropic-draft"
+  | "msft-safety-plan"
   | "cht-roadmap"
   | "ari-blueprint"
   | "warner"
