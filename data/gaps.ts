@@ -4,7 +4,7 @@ export const gaps: GapTopic[] = [
   {
     title: "Open-source AI governance",
     description:
-      "Most proposals focus on large commercial developers. Open-weight models get only scattered treatment — Cantwell calls for open-source standards, the SAFE AI Act sets release thresholds and a longer notice period for irreversible weight releases, Casar's tax reaches companies that modify open-weight models, and California's plan applies verification but not shutdown duties to them — and no proposal works through the different risk profile and enforcement problem they present.",
+      "Most proposals focus on large commercial developers. Open-weight models get only scattered treatment — Cantwell calls for open-source standards, the SAFE AI Act sets release thresholds and a longer notice period for irreversible weight releases, Casar's tax reaches companies that modify open-weight models, and California's plan applies verification but not shutdown duties to them. The TRACE Act is the first bill aimed at the distribution of open weights itself, requiring identity registration to download them, but only for models from foreign adversaries. No proposal works through the different risk profile and enforcement problem they present.",
   },
   {
     title: "International coordination",
