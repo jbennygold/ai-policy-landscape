@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Proposal } from "@/lib/types";
+import { formatIntroduced } from "@/data/trends";
 
 export function ProposalCard({ proposal }: { proposal: Proposal }) {
   return (
@@ -10,7 +11,7 @@ export function ProposalCard({ proposal }: { proposal: Proposal }) {
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="font-mono text-xs text-[#78716c]">
-            {proposal.sponsor} · {proposal.year}
+            {proposal.sponsor} · {formatIntroduced(proposal.introduced)}
           </p>
           <h3
             className="mt-1 text-lg font-semibold text-stone-900"
