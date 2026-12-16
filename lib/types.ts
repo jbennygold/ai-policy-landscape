@@ -34,6 +34,7 @@ export type ProposalSlug =
   | "safe-ai-act"
   | "rsi-safety-act"
   | "banks-kim-visibility"
+  | "kelly-safety-package"
   | "lieu-kill-switch"
   | "trace-act"
   | "hawley-murphy"

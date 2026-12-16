@@ -217,6 +217,10 @@ export const frontierFamily: Family = {
       note: "Only the automated AI R&D reporting layer, lifted from the same template as SAFE's Title V and ARI's blueprint, at a lower 10^25 compute line, with Commerce auditing the records but no framework, evaluation, or power to act.",
     },
     {
+      slug: "kelly-safety-package",
+      note: "Not built on the skeleton — no frameworks or release reports — but it takes the SAFE AI Act's supervisory core into a Senate bill: a dedicated federal examination team on site at every developer above 10^26 operations, outside evaluators the lab cannot choose, paid from a fee-funded pool, and a halt on training or internal use that lapses in 72 hours unless confirmed. It sits in the Bureau of Industry and Security rather than CAISI, and a companion bill has NIST and DOE build the capability-based hazard standard examiners would test against.",
+    },
+    {
       slug: "banks-kim-visibility",
       note: "Not built on the skeleton — no frameworks, release reports, or public transparency — but it takes the oversight the later members put on top of it: confidential information to Commerce, a 72-hour acute-risk notice, government examiners with continuing access, and a temporary order that can stop training or internal use. Everything is scoped to a closed list of national-security risks, and nothing touches the states.",
     },
