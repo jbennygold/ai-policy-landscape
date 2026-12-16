@@ -49,6 +49,26 @@ export const rsiColumns: { key: "measure" | "check" | "stop" | "cap"; label: str
 /** Ordered from the most to the least that a proposal would do about RSI. */
 export const rsiRows: RsiRow[] = [
   {
+    slug: "sanders-casar-asi-ban",
+    status: "Introduced Senate and House bills, Sept 23–24, 2026",
+    measure: {
+      level: "partial",
+      text: "The department monitors every advanced system from pre-training on for precursor characteristics, including the capacity to automate or greatly accelerate AI R&D; no quantitative measures",
+    },
+    check: {
+      level: "yes",
+      text: "Department evaluations at every stage of training and after deployment, with full access as a condition of the charter",
+    },
+    stop: {
+      level: "yes",
+      text: "A mandatory pause on all training above 10^25 operations from enactment; systems with precursor characteristics are paused, cut off from the internet, and destroyed within 30 days unless verified clean",
+    },
+    cap: {
+      level: "yes",
+      text: "An outright ban: automating or greatly accelerating AI research and self-modification are prohibited precursor characteristics, and the pause expressly covers recursive self-improvement",
+    },
+  },
+  {
     slug: "ca-govops-plan",
     status: "State recommendations to the legislature, Nov 18, 2026",
     measure: {
@@ -268,7 +288,7 @@ export const rsiFootnote =
 export const rsiObservations: string[] = [
   "Measurement is the common core. Five proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, and the RSI Safety Act — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
   "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research.",
-  "Limits are rare and conditional. Only California's plan recommends a direct power to cap RSI, and only Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits altogether. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. No federal text caps automation itself.",
+  "Limits are rare, and the one outright limit is a ban. Sanders and Casar's bill is the only federal text that prohibits the automation itself: a system able to automate or greatly accelerate AI research, or to modify its own functions, may not be built or held, and the pause it imposes expressly covers recursive self-improvement. California's plan recommends a state power to cap RSI, and Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed.",
   "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California, SAFE, FRONTIER 2.0, ARI, Kelly's Examiner Act, and the Banks–Kim bill — can halt development or internal use, not only public release, which is where automated research happens.",
   "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it. Microsoft goes furthest, calling for autonomous RSI to be put off limits, but proposes no way to measure how close a lab is to it.",
 ];

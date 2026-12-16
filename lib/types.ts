@@ -18,6 +18,7 @@ export type ProposalSlug =
   | "bores-dividend"
   | "kelly"
   | "sanders"
+  | "sanders-casar-asi-ban"
   | "khanna"
   | "khanna-dc-rights"
   | "casar-ai-tax"

@@ -255,7 +255,9 @@ export default function Home() {
                 <span>
                   Who can stop a model, and when. Cantwell would bar release
                   until an independent audit passes, Jayapal would require
-                  federal approval after government testing, and
+                  federal approval after government testing, Sanders and Casar
+                  would pause all training above 10^25 operations until a new
+                  Department of AI can approve models, and
                   Blackburn&apos;s draft bars deployment by developers that skip
                   its evaluation program. Microsoft&apos;s December plan asks
                   for authority to halt and delay a dangerous release. FRONTIER,

@@ -193,6 +193,10 @@ export const frontierFamily: Family = {
   ],
   related: [
     {
+      slug: "sanders-casar-asi-ban",
+      note: "Not built on the skeleton and opposed to its premise: instead of governing development through frameworks and reports, it stops all training above 10^25 operations until a new Department of AI exists, bans a list of precursor capabilities outright, and requires a charter and pre-deployment approval for every advanced model. The rules it requires before the pause can end — pre-development plans, lifecycle monitoring, audits, and pre-deployment approval — overlap with what the family's later members build.",
+    },
+    {
       slug: "msft-safety-plan",
       note: "Not built on the SB 53 skeleton — no required frameworks or release reports — but it asks for what the family's later members provide: mandatory government evaluation before release at the true frontier, authority to halt and delay a dangerous model, and mandatory reporting of critical incidents. It adds know-your-customer duties on cloud providers, which no member has.",
     },
