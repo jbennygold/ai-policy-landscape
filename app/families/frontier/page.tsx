@@ -30,6 +30,14 @@ export default function FrontierFamilyPage() {
         {family.intro.map((para) => (
           <p key={para.slice(0, 40)}>{para}</p>
         ))}
+        <p>
+          For how each of these proposals checks the labs, and who pays the
+          checkers, see{" "}
+          <Link href="/verification" className="font-medium text-[#1a56db] hover:underline">
+            Who Checks the Labs
+          </Link>
+          .
+        </p>
       </div>
 
       <div className="mt-12">

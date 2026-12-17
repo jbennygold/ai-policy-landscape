@@ -7,6 +7,7 @@ const links = [
   { href: "/explorer", label: "Explorer" },
   { href: "/trends", label: "Trends" },
   { href: "/families/frontier", label: "Frontier Bills" },
+  { href: "/verification", label: "Verification" },
   { href: "/datacenters", label: "Data Centers" },
   { href: "/gaps", label: "What's Missing" },
 ];

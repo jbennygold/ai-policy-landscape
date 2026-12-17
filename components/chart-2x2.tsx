@@ -19,9 +19,25 @@ function toSvgY(val: number) {
   return PAD + ((100 - val) / 100) * INNER_H;
 }
 
+/** A dot placed directly, for charts whose positions do not live on the proposal. */
+export interface ChartPoint {
+  key: string;
+  proposal: Proposal;
+  x: number;
+  y: number;
+  label?: string;
+  fill?: string;
+}
+
+type ChartAxes = Pick<
+  Chart2x2Type,
+  "xAxisLabel" | "yAxisLabel" | "xLow" | "xHigh" | "yLow" | "yHigh"
+> & { slug?: ChartSlug };
+
 interface Chart2x2Props {
-  chart: Chart2x2Type;
+  chart: ChartAxes;
   proposals: Proposal[];
+  points?: ChartPoint[];
   highlightedSlug?: ProposalSlug;
   compact?: boolean;
 }
@@ -29,9 +45,16 @@ interface Chart2x2Props {
 export function Chart2x2({
   chart,
   proposals,
+  points,
   highlightedSlug,
   compact = false,
 }: Chart2x2Props) {
+  const dots: ChartPoint[] =
+    points ??
+    proposals.flatMap((p) => {
+      const pos = chart.slug ? p.chartPositions[chart.slug] : undefined;
+      return pos ? [{ key: p.slug, proposal: p, x: pos.x, y: pos.y }] : [];
+    });
   const router = useRouter();
   const [hovered, setHovered] = useState<{
     proposal: Proposal;
@@ -124,17 +147,15 @@ export function Chart2x2({
         )}
 
         {/* Proposal dots */}
-        {proposals.map((p) => {
-          const pos = p.chartPositions[chart.slug as ChartSlug];
-          if (!pos) return null;
-          const cx = toSvgX(pos.x);
-          const cy = toSvgY(pos.y);
+        {dots.map(({ key, proposal: p, x, y, label, fill }) => {
+          const cx = toSvgX(x);
+          const cy = toSvgY(y);
           const isDimmed = highlightedSlug && p.slug !== highlightedSlug;
           const isHighlighted = highlightedSlug && p.slug === highlightedSlug;
 
           return (
             <g
-              key={p.slug}
+              key={key}
               className="cursor-pointer"
               onMouseEnter={(e) =>
                 handleDotHover(p, e.clientX, e.clientY, e.currentTarget.closest("svg"))
@@ -146,7 +167,7 @@ export function Chart2x2({
                 cx={cx}
                 cy={cy}
                 r={isHighlighted ? dotR + 3 : dotR}
-                fill={p.color}
+                fill={fill ?? p.color}
                 opacity={isDimmed ? 0.25 : 0.85}
                 className="transition-all duration-150"
               />
@@ -159,7 +180,7 @@ export function Chart2x2({
                   style={{ fontFamily: "var(--font-mono)", fontSize }}
                   opacity={isDimmed ? 0.3 : 1}
                 >
-                  {p.shortName}
+                  {label ?? p.shortName}
                 </text>
               )}
             </g>

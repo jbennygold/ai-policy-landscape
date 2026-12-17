@@ -9,6 +9,7 @@ import { frontierFamily } from "@/data/families";
 import { podcastQuotes } from "@/data/podcast-quotes";
 import { PodcastQuotes } from "@/components/podcast-quotes";
 import { Revisions } from "@/components/revisions";
+import { checkModels, verificationRows } from "@/data/verification";
 
 export function generateStaticParams() {
   return proposals.map((p) => ({ slug: p.slug }));
@@ -22,6 +23,8 @@ export default async function ProposalPage({
   const { slug } = await params;
   const proposal = proposals.find((p) => p.slug === slug);
   if (!proposal) return notFound();
+
+  const verificationFor = verificationRows.filter((v) => v.slug === proposal.slug);
 
   const contrastTarget = proposal.contrast
     ? proposals.find((p) => p.slug === proposal.contrast!.slug)
@@ -124,6 +127,29 @@ export default async function ProposalPage({
               Compare with {contrastTarget.shortName} &rarr;
             </Link>
           )}
+        </div>
+      )}
+
+      {verificationFor.length > 0 && (
+        <div className="mt-10 rounded-lg border border-stone-200 bg-white p-5">
+          <p className="text-xs font-medium uppercase tracking-wide text-stone-500">
+            Who checks the labs
+          </p>
+          {verificationFor.map((v) => (
+            <p key={v.label ?? v.slug} className="mt-2 text-sm leading-relaxed text-stone-700">
+              <span className="font-medium text-stone-900">
+                {v.label ? `${v.label}: ` : ""}
+                {checkModels.find((m) => m.key === v.model)?.label}.
+              </span>{" "}
+              {v.who}. Paid by: {v.pays.charAt(0).toLowerCase() + v.pays.slice(1)}.
+            </p>
+          ))}
+          <Link
+            href="/verification"
+            className="mt-3 inline-block text-sm font-medium text-[#1a56db] hover:underline"
+          >
+            Compare how every proposal checks the labs &rarr;
+          </Link>
         </div>
       )}
 
