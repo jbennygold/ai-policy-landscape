@@ -224,7 +224,7 @@ export const comparisonRows: ComparisonRow[] = [
       "pa-shapiro-eo": "N/A (state)",
       "tx-abbott-audit": "N/A (state)",
       gaaia: "Narrow + sunsetting (model dev only; whole frontier title lapses in 3 yrs)",
-      "frontier-act": "Yes — permanent, limited to frontier risk transparency, auditing, and incident reporting (2.0 draft, Nov 2026: a floor instead)",
+      "frontier-act": "Yes — permanent, limited to frontier risk transparency, auditing, and incident reporting (2.0 draft, Dec 2026: a floor instead)",
       "safe-ai-act": "Opposes (compliance equivalence only; field and obstacle preemption disclaimed)",
       "rsi-safety-act": "Silent",
       "kelly-safety-package": "Silent",

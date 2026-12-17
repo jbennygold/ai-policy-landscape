@@ -111,18 +111,18 @@ export const rsiRows: RsiRow[] = [
   {
     slug: "frontier-act",
     label: "FRONTIER Act 2.0",
-    status: "House discussion draft, Nov 19, 2026 (summary only)",
+    status: "House discussion draft text, Dec 16, 2026",
     measure: {
       level: "yes",
       text: "Large developers report quarterly on AI R&D capabilities and internal use, with a 72-hour rapid report on a substantial increase in that risk",
     },
     check: {
       level: "yes",
-      text: "Very large developers retain an independent verifier dedicated to automated R&D risk, government-assigned once licensed capacity exists",
+      text: "Very large developers retain a licensed verifier for automated R&D risk, with a second assigned by Commerce once capacity exists, all paid from a fee-funded pool; building that capacity gets priority",
     },
     stop: {
       level: "yes",
-      text: "Commerce emergency orders on imminent catastrophic risk, a definition that now names automated AI R&D, including RSI",
+      text: "Commerce emergency orders on an imminent substantial risk to national security or public safety, reaching development and internal use; orders past 45 days need a court's approval, and corrective orders can require specific fixes",
     },
     cap: { level: "no", text: "None" },
   },

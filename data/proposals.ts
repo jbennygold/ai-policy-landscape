@@ -2325,7 +2325,7 @@ export const proposals: Proposal[] = [
     color: "#4338ca",
     primaryFrame: "Tiered federal frontier oversight + emergency powers",
     summary:
-      "The Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act, introduced July 23, 2026 and referred to Energy and Commerce and to Science, Space, and Technology, is the introduced successor to the frontier title of the GAAIA discussion draft Obernolte and Trahan released in June — and a substantially harder instrument. It creates an Under Secretary of Commerce for AI Security and three cumulative tiers. Every frontier developer (a foundation model trained above 10^26 operations, counting fine-tuning and RL) must publish a transparency report before or with each deployment and report critical safety incidents within 72 hours, or to law enforcement within 24 hours if there is an imminent risk of death or serious injury. Large frontier developers (over $50M in revenue and $1B in AI development spending over 36 months) must publish a frontier AI framework, obtain an annual independent compliance audit, file quarterly confidential summaries of catastrophic risk from internal use, and may not develop or deploy a frontier model without a registration statement disclosing their beneficial owners. Very large frontier developers (over $5B in revenue and $10B in AI spending) must retain a federally licensed Independent Verification Organization for ongoing assessment, at least every six months, of whether their risk mitigation is adequate to ensure benefits outweigh catastrophic risk, with corrective-action cycles, public redacted reports, and mandatory IVO referral of imminent risks. The Secretary of Commerce may issue emergency orders suspending a model's development, deployment, or internal use on a finding of imminent catastrophic risk, backed by $10M-per-day civil penalties and criminal penalties of up to 10 years. Preemption is permanent but confined to three subject areas — frontier risk transparency, third-party auditing and verification, and incident reporting — expressly preserving state laws of general applicability, regulation of deployment and use, child-safety laws, and state procurement. A November 2026 discussion draft, FRONTIER Act 2.0, would reverse that preemption into a floor and lower coverage to 10^25 operations; its changes are recorded below.",
+      "The Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act, introduced July 23, 2026 and referred to Energy and Commerce and to Science, Space, and Technology, is the introduced successor to the frontier title of the GAAIA discussion draft Obernolte and Trahan released in June — and a substantially harder instrument. It creates an Under Secretary of Commerce for AI Security and three cumulative tiers. Every frontier developer (a foundation model trained above 10^26 operations, counting fine-tuning and RL) must publish a transparency report before or with each deployment and report critical safety incidents within 72 hours, or to law enforcement within 24 hours if there is an imminent risk of death or serious injury. Large frontier developers (over $50M in revenue and $1B in AI development spending over 36 months) must publish a frontier AI framework, obtain an annual independent compliance audit, file quarterly confidential summaries of catastrophic risk from internal use, and may not develop or deploy a frontier model without a registration statement disclosing their beneficial owners. Very large frontier developers (over $5B in revenue and $10B in AI spending) must retain a federally licensed Independent Verification Organization for ongoing assessment, at least every six months, of whether their risk mitigation is adequate to ensure benefits outweigh catastrophic risk, with corrective-action cycles, public redacted reports, and mandatory IVO referral of imminent risks. The Secretary of Commerce may issue emergency orders suspending a model's development, deployment, or internal use on a finding of imminent catastrophic risk, backed by $10M-per-day civil penalties and criminal penalties of up to 10 years. Preemption is permanent but confined to three subject areas — frontier risk transparency, third-party auditing and verification, and incident reporting — expressly preserving state laws of general applicability, regulation of deployment and use, child-safety laws, and state procurement. A FRONTIER Act 2.0 discussion draft, summarized in November 2026 and released as text on December 16, would reverse that preemption into a floor, lower coverage to 10^25 operations, and require a court's approval for any emergency order longer than 45 days; its changes are recorded below.",
     keyProvisions: [
       "Under Secretary of Commerce for AI Security, with rulemaking deadlines of 180 days for framework requirements, IVO licensing, and modification criteria, and authority to raise (but not lower) the coverage thresholds",
       "All frontier developers (>10^26 operations): pre-deployment transparency reports with risk assessments and third-party involvement in machine-readable form; critical incident reports within 72 hours, or 24 hours to law enforcement for imminent risk; up to $1M per day in civil penalties",
@@ -2378,11 +2378,11 @@ export const proposals: Proposal[] = [
     revisions: [
       {
         label: "FRONTIER Act 2.0",
-        date: "2026-11-19",
+        date: "2026-12-16",
         status:
-          "Section-by-section summary of an updated FRONTIER Act released by Rep. Trahan on November 19, 2026 and reported by the Washington Post the same day. Her office says full bill text 'will follow in the coming weeks'; the analysis rests on the summary. Whether Rep. Obernolte and the other introducing cosponsors back it is not confirmed.",
+          "Discussion draft text released by Rep. Trahan on December 16, 2026 — 140 pages, titled the FRONTIER Act of 2027 and drafted for the incoming 120th Congress — following a section-by-section summary on November 19. Trahan is the only member named on the draft; whether Rep. Obernolte and the other cosponsors of H.R. 9925 back it is not confirmed. Not introduced.",
         summary:
-          "Four months after introduction, the redraft keeps the bill's architecture — tiered obligations, licensed IVOs for the largest developers, a Commerce emergency-order power — but moves nearly every contested choice toward the critics of H.R. 9925. Preemption is reversed into a floor, coverage drops by an order of magnitude, the government begins assigning and pooling payment for verifiers, automated AI R&D becomes its own category of catastrophic risk, and near misses become reportable and, uniquely on this map, penalized in proportion to the harm they reveal. It now sunsets after ten years.",
+          "Five months after introduction, the redraft keeps the bill's architecture — tiered obligations, licensed IVOs for the largest developers, a Commerce emergency-order power — but moves nearly every contested choice toward the critics of H.R. 9925. Preemption is reversed into a floor, coverage drops by an order of magnitude, the government pays every licensed verifier from a pool and assigns a second one to each very large developer, automated AI R&D becomes its own category of catastrophic risk, and near misses become reportable and, uniquely on this map, penalized in proportion to the harm they reveal. The text adds what the summary left vague: penalties of up to 3% of global revenue, a broader trigger for emergency orders that now need a court's approval to last beyond 45 days, a new corrective-order power over any frontier developer, and no exclusivity clause. It sunsets after ten years.",
         changes: [
           {
             area: "State law",
@@ -2396,7 +2396,7 @@ export const proposals: Proposal[] = [
             before:
               "Foundation models above 10^26 operations; thresholds may be raised but never lowered",
             after:
-              "Above 10^25 operations, reaching all of a covered developer's foundation models; the Secretary may adjust compute and spending thresholds in either direction and add capability-based criteria",
+              "Above 10^25 operations, counting fine-tuning and other modification, with obligations reaching all of a covered developer's foundation models (model cards excepted); the Secretary may adjust compute and spending thresholds in either direction and add capability-based criteria",
           },
           {
             area: "Tiers",
@@ -2409,64 +2409,71 @@ export const proposals: Proposal[] = [
             area: "Regulator",
             before: "Under Secretary of Commerce for AI Security",
             after:
-              "Office of AI Security headed by a Senate-confirmed Assistant Secretary, with hiring authority and $100M a year authorized",
+              "Office of AI Security headed by a Senate-confirmed Assistant Secretary, with hiring authority and $100M a year authorized for the life of the Act",
+          },
+          {
+            area: "Safety standard",
+            before:
+              "Mitigation adequate to ensure benefits outweigh catastrophic risk",
+            after:
+              "Mitigation adequate to ensure a developer's models do not present a catastrophic risk, with a margin of safety for uncertainty; frameworks must be reasonably designed to achieve it, and Commerce issues nonbinding guidance on approaches",
           },
           {
             area: "Automated AI R&D",
             before: "Covered through internal-use risk reporting",
             after:
-              "Its own category of catastrophic risk, including recursive self-improvement: frameworks must address it, large developers report quarterly on AI R&D capabilities with a 72-hour rapid report on substantial increases, and very large developers retain an IVO dedicated to it",
+              "Its own catastrophic-risk pathway — automating AI R&D in a way that substantially accelerates the other risks, including recursive self-improvement — so frameworks, IVO assessment, and reporting all apply; large developers report quarterly on AI R&D capabilities with a 72-hour rapid report on substantial increases; verifier capacity and grants prioritize it",
           },
           {
             area: "Incidents",
             before: "72 hours; 24 hours to law enforcement for imminent risk",
             after:
-              "Same clocks; new categories for near misses, cyberattacks on the developer, critical-infrastructure incidents, and incidents the developer or Secretary designates (loss of control and deception of the developer were already covered); quarterly certification that every known incident was reported; governors may designate a state agency to receive incidents affecting the state",
+              "72 hours from when the developer knew or reasonably should have known; 24 hours to Commerce for imminent threats, and to law enforcement where life is at risk; new categories for near misses, cyberattacks carried out by a model (including in evaluations), critical-infrastructure incidents, and incidents the developer or Secretary designates; senior-officer quarterly certification that every known incident was reported; governors may designate a state agency to receive incidents affecting the state",
           },
           {
             area: "Near misses",
             before: "Not addressed",
             after:
-              "Civil penalty for every near miss, set by rule so expected penalties equal the expected catastrophic harm a developer could not pay for; ten times the amount if unreported; none for designed evaluations",
+              "Every near miss is a violation regardless of fault, with a penalty equal to the expected catastrophic harm beyond what the developer could pay, times the ratio of expected catastrophes to near misses for that risk; ten times as much if unreported, unless reported within 7 days of the deadline; none for evaluations designed to elicit them",
           },
           {
             area: "Who picks and pays the verifier",
             before: "The developer retains and pays a licensed IVO",
             after:
-              "Phased by risk category: developer-chosen assessors first; once licensed capacity exists the Secretary assigns the IVO, paid from a fee-funded pool; later, assignment combined with developer choice",
+              "Phased by risk category: the developer's own interim assessor first; once Commerce finds licensed capacity for a category, the developer must retain a licensed IVO and Commerce assigns a second and designates the lead; every licensed IVO is paid from a fund financed by fees on very large developers, and Commerce can block a retaliatory or unjustified termination",
           },
           {
             area: "Verifier access",
             before:
               "Timely access on request to unredacted materials, records, personnel, and systems; the IVO sets report frequency, at least every six months",
             after:
-              "A Secretary-approved access plan that expressly covers model weights and internal-use models, with a resident IVO team on site",
+              "A single access plan, proposed by the lead IVO and approved by Commerce, covering unredacted materials, model weights, internal-use models, and personnel, with a resident IVO team on site; developers may object only on limited grounds before an administrative law judge",
           },
           {
-            area: "When a verifier finds a deficiency",
+            area: "Corrective orders",
             before: "14-day corrective-action response from the developer",
             after:
-              "If the developer does not cure, the Secretary may order corrective action after notice and a hearing, subject to judicial review and enforceable by the Attorney General",
+              "Commerce may order any frontier developer to take the least burdensome corrective action reasonably necessary to reduce a catastrophic risk or a substantial risk to national security, public health, public safety, or critical infrastructure, after 14 days' notice or immediately with prompt review; compliance satisfies the framework standard for that deficiency",
           },
           {
             area: "Verifier liability",
             before:
               "Immune from suit over catastrophic harms, except a federal action for willful misconduct causing death or serious injury",
             after:
-              "Protected for good-faith findings and reports only, with bad faith and willful misconduct excepted; knowing misrepresentations penalized",
+              "Protected for good-faith findings and reports only, with bad faith and willful misconduct excepted; up to $1M per knowing misrepresentation",
           },
           {
             area: "Penalties",
-            before: "Up to $1M per day",
+            before: "Up to $1M per day; up to $10M per day and 10 years' imprisonment for violating an emergency order",
             after:
-              "Greater of $1M per violation or a percentage of global annual revenue, higher for repeat violations, with notice and an opportunity to cure for framework-reasonableness claims",
+              "Greater of $1M or 3% of global annual revenue per violation, and $3M or 7% for repeat violations; emergency-order penalties unchanged at $10M per day, with willful violations up to 10 years",
           },
           {
             area: "Emergency orders",
             before:
-              "45-day provisional and 90-day renewable final orders on a finding of imminent catastrophic risk, with notice and a chance to cure, a fresh finding for each renewal, the Secretary's burden at the agency hearing, and deferential court review; exclusive route for any federal official",
+              "On a finding of imminent catastrophic risk: 45-day provisional and 90-day renewable final orders issued by the Secretary, with deferential court review; the exclusive route for any federal official",
             after:
-              "Same structure, but each order must explain why a narrower measure would not suffice, and the Secretary must prove necessity in court to keep a longer order; the summary does not mention the exclusivity clause",
+              "On an 'imminent risk' — a present or impending substantial risk to national security, public health, public safety, or critical infrastructure; provisional orders still last up to 45 days, but a final order and each 90-day renewal now need D.C. District Court authorization on a preponderance of the evidence; every order must explain why a narrower restriction would not suffice; the exclusivity clause is gone",
           },
           {
             area: "Duration",
@@ -2475,7 +2482,7 @@ export const proposals: Proposal[] = [
           },
         ],
         direction:
-          "The redraft converges on the designs that appeared after H.R. 9925 was introduced. Government-assigned verifiers paid from a pool, onsite verification, a federal floor, a sunset, and automated AI R&D as a distinct risk all appear in ARI's August blueprint, California's plan released the day before, or the SAFE AI Act outline released the same day. The trade the introduced bill offered industry — permanent preemption in exchange for oversight — is gone, while the oversight itself got heavier. What it keeps is the developer-facing architecture of licensed private verifiers and a cabinet-level emergency power, rather than the government examiners SAFE and ARI put at the center.",
+          "The redraft converges on the designs that appeared after H.R. 9925 was introduced. A government-assigned verifier paid from a pool, onsite verification, a federal floor, a sunset, and automated AI R&D as a distinct risk all appear in ARI's August blueprint, California's plan, or the SAFE AI Act. The trade the introduced bill offered industry — permanent preemption in exchange for oversight — is gone, and the oversight itself got heavier. The emergency power moved in two directions at once: its trigger widened from catastrophic to substantial risks, while any order longer than 45 days now has to win in court first. What the bill keeps is the developer-facing architecture of licensed private verifiers and a cabinet-level emergency power, rather than the government examiners SAFE and Kelly's Examiner Act put at the center.",
       },
     ],
     contrast: {
@@ -2756,7 +2763,7 @@ export const proposals: Proposal[] = [
       "No public transparency at all: submissions are FOIA-exempt, and Congress receives notice that an acute-risk report arrived but not the report itself",
       "No safety framework, evaluation standard, or third-party verification; Commerce may require or review a developer's evaluations but sets no bar they must meet",
       "Read literally, the bar on regulating the 'release' of open-weight models may leave Commerce unable to stop a covered developer from publishing a dangerous model's weights, the one release that cannot be recalled",
-      "A risk that is 'substantial' need not be imminent, so the trigger for orders is broader than the FRONTIER Act's imminent catastrophic risk, while the exclusions for economic and social effects leave entire categories of harm outside it",
+      "A risk that is 'substantial' need not be imminent, so the trigger for orders is broader than the introduced FRONTIER Act's imminent catastrophic risk, while the exclusions for economic and social effects leave entire categories of harm outside it",
       "No dedicated office, funding, or staffing, and the President may move its functions to another agency",
     ],
     layers: {
@@ -2780,7 +2787,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "frontier-act",
       title: "Two Commerce brakes, with different triggers",
-      body: "Both bills let the Commerce Secretary stop a frontier developer's training, deployment, or internal use and send the fight to the D.C. District Court. The FRONTIER Act requires a finding of imminent catastrophic risk, uses 45-day provisional and 90-day renewable final orders, and makes that procedure the only way any federal official may restrict a model on those grounds. The Banks–Kim bill acts on an imminent or substantial national-security risk likely to cause substantial harm, uses 30-day orders that cannot run past 120 days unless Commerce goes to court, and leaves every other federal authority intact. Around the brake, FRONTIER builds a licensed verification profession, published frameworks and reports, and in its original version preemption of state law; Banks–Kim builds none of it — just a confidential information channel, government examiners, and a closed list of national-security risks.",
+      body: "Both bills let the Commerce Secretary stop a frontier developer's training, deployment, or internal use and send the fight to the D.C. District Court. The FRONTIER Act requires a finding of imminent catastrophic risk, uses 45-day provisional and 90-day renewable final orders, and makes that procedure the only way any federal official may restrict a model on those grounds; its December 2.0 draft widens the trigger to an imminent substantial risk to national security or public safety, requires a court's approval for any order past 45 days, and drops the exclusivity clause. The Banks–Kim bill acts on an imminent or substantial national-security risk likely to cause substantial harm, uses 30-day orders that cannot run past 120 days unless Commerce goes to court, and leaves every other federal authority intact. Around the brake, FRONTIER builds a licensed verification profession, published frameworks and reports, and in its original version preemption of state law; Banks–Kim builds none of it — just a confidential information channel, government examiners, and a closed list of national-security risks.",
     },
   },
   {
@@ -2821,7 +2828,7 @@ export const proposals: Proposal[] = [
       "The shutdown capability is meaningless for open-weight models, which the operator-and-revenue test largely exempts anyway",
       "The $500M revenue threshold is measured per technology, so a developer serving a dangerous model with modest revenue falls outside it entirely",
       "Leaves the definitions of covered entity and covered technology to annual DHS rulemaking, so the statute's actual reach is set by the agency",
-      "Sits awkwardly beside the FRONTIER Act, introduced the same day, whose exclusivity clause would make the Commerce Secretary's emergency-order procedure the only lawful means of restricting a frontier model on grounds of imminent catastrophic risk",
+      "Sits awkwardly beside the FRONTIER Act, introduced the same day, whose exclusivity clause would make the Commerce Secretary's emergency-order procedure the only lawful means of restricting a frontier model on grounds of imminent catastrophic risk, though the FRONTIER 2.0 draft drops the clause",
       "Silent on everything except the brake — no frameworks, audits, testing, transparency, workers, or preemption",
       "The idea has already stalled in the Senate: when Sen. John Kennedy offered a separate AI kill-switch bill by unanimous consent on September 16, 2026, Sen. Rand Paul objected",
     ],
@@ -2846,7 +2853,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "frontier-act",
       title: "Two emergency brakes introduced on the same day",
-      body: "Lieu's bill and the FRONTIER Act were introduced on July 23, 2026, and both give a cabinet secretary power to stop a frontier model in an emergency. They put the brake in different hands and pull it at different moments. The FRONTIER Act gives it to Commerce, to be used on a finding of imminent catastrophic risk — before harm — through a provisional-and-final order process with D.C. District Court review. The Kill Switch Act gives it to Homeland Security and CISA, to be used once a covered incident has already occurred, and pairs it with a standing requirement that operators keep the switch working. The FRONTIER Act regulates developers by compute and spending; the Kill Switch Act regulates whoever serves the model and profits from it. And the FRONTIER Act's exclusivity clause, read literally, would leave DHS unable to use this bill's emergency power on catastrophic-risk grounds at all.",
+      body: "Lieu's bill and the FRONTIER Act were introduced on July 23, 2026, and both give a cabinet secretary power to stop a frontier model in an emergency. They put the brake in different hands and pull it at different moments. The FRONTIER Act gives it to Commerce, to be used on a finding of imminent catastrophic risk — before harm — through a provisional-and-final order process with D.C. District Court review. The Kill Switch Act gives it to Homeland Security and CISA, to be used once a covered incident has already occurred, and pairs it with a standing requirement that operators keep the switch working. The FRONTIER Act regulates developers by compute and spending; the Kill Switch Act regulates whoever serves the model and profits from it. And the FRONTIER Act's exclusivity clause, read literally, would leave DHS unable to use this bill's emergency power on catastrophic-risk grounds at all — a conflict the December 2.0 draft removes by dropping the clause.",
     },
   },
   {
