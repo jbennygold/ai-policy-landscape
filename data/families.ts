@@ -230,6 +230,10 @@ export const frontierFamily: Family = {
       note: "The order that commissioned California's plan: it asked for recommendations on four proposals — certified verifiers embedded in labs, independent verification of SB 53 filings, a verified kill switch, and loss-of-control incident reporting. The plan delivered the last three and left on-site presence to the verifiers' discretion.",
     },
     {
+      slug: "ca-sb27",
+      note: "Adds to SB 53 rather than restating it, and introduced the same day as AB 1. Instead of frameworks and evaluators, it gives the largest developers (above $1B in frontier R&D spending) monthly public reports on how their compute is split and how much of it their models run on their own, and a statutory cap on the share spent on capabilities research, which Cal OES can adjust every quarter. Verification by a licensed IVO starts in 2028.",
+    },
+    {
       slug: "rsi-safety-act",
       note: "Only the automated AI R&D reporting layer, lifted from the same template as SAFE's Title V and ARI's blueprint, at a lower 10^25 compute line, with Commerce auditing the records but no framework, evaluation, or power to act.",
     },

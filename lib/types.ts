@@ -27,6 +27,7 @@ export type ProposalSlug =
   | "ca-newsom-eo"
   | "ca-govops-plan"
   | "ca-ab1"
+  | "ca-sb27"
   | "il-sb315"
   | "ny-raise"
   | "pa-shapiro-eo"

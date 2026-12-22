@@ -267,6 +267,21 @@ export const verificationRows: VerificationRow[] = [
     chart: { x: 16, y: 32 },
   },
   {
+    slug: "ca-sb27",
+    chartLabel: "CA SB 27",
+    status: "California bill, Dec 7, 2026; verification from Oct 2028",
+    model: "developer-hired",
+    funding: "developer",
+    who: "An independent verification organization licensed under SB 813 verifies each monthly frontier visibility report from October 2028; embedded evaluators promised only as an intent",
+    chooses: "Not specified; under SB 813 the developer engages a licensed IVO",
+    pays: "Not specified; IVOs under SB 813 are paid by the developers they verify",
+    access: "Not specified beyond what verification requires; unredacted reports go to Cal OES",
+    standard: "Whether each report accurately describes compute use, autonomous activity, capabilities, and the staff survey",
+    findings: "An unverified report is not compliant; Attorney General injunctions and penalties; Cal OES can tighten the R&D compute cap by regulation",
+    publicSees: "Monthly reports naming the verifier and what it checked, redacted where justified",
+    chart: { x: 36, y: 40 },
+  },
+  {
     slug: "ca-govops-plan",
     chartLabel: "California plan",
     status: "California recommendations, Nov 18, 2026",
@@ -476,7 +491,7 @@ export const verificationChart = {
   yLow: "The developer itself",
   yHigh: "Government staff",
   readingNote:
-    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. California's AB 1 goes further right, with the state assigning every evaluator, though the developer still pays it. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). Color shows who pays.",
+    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, California's SB 27, whose compute reports a licensed verifier must check from 2028, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. California's AB 1 goes further right, with the state assigning every evaluator, though the developer still pays it. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). Color shows who pays.",
 };
 
 export const verificationTradeoffs: { title: string; body: string }[] = [
