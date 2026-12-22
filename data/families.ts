@@ -29,9 +29,9 @@ export const frontierFamily: Family = {
   slug: "frontier",
   title: "The Frontier Framework Family",
   subtitle:
-    "Ten proposals built on one design, and how they differ on who checks, who can stop a model, and what states keep",
+    "Eleven proposals built on one design, and how they differ on who checks, who can stop a model, and what states keep",
   intro: [
-    "The most common design for frontier-model regulation began as a California transparency law and now runs through two state laws that adopted it, a House discussion draft, an introduced House bill, an unpublished Senate draft, two industry proposals, California's plan to rebuild SB 53 around state supervision, and a bipartisan House discussion draft. Every member shares the same skeleton: covered developers write and follow a safety framework, publish a report when they release a new model, and report critical safety incidents on a short clock. Catastrophic risk is typically defined by a casualty-or-damage threshold: more than 50 deaths or $1 billion from a single incident in SB 53, the FRONTIER Act, and Anthropic's text.",
+    "The most common design for frontier-model regulation began as a California transparency law and now runs through two state laws that adopted it, a House discussion draft, an introduced House bill, an unpublished Senate draft, two industry proposals, California's plan to rebuild SB 53 around state supervision, a bipartisan House discussion draft, and the California bill that would enact much of that plan. Every member shares the same skeleton: covered developers write and follow a safety framework, publish a report when they release a new model, and report critical safety incidents on a short clock. Catastrophic risk is typically defined by a casualty-or-damage threshold: more than 50 deaths or $1 billion from a single incident in SB 53, the FRONTIER Act, and Anthropic's text, a threshold California's AB 1 would lower to a single death.",
     "What changes from one version to the next is what is built on top of that skeleton. Read in order, the table shows three additions: someone outside the developer checking its claims, someone able to stop a model in an emergency, and, in the federal versions, preemption of exactly the state laws the design began as.",
   ],
   columns: [
@@ -190,6 +190,19 @@ export const frontierFamily: Family = {
         preemption: "None: federal compliance satisfies state law only where at least as protective; field and obstacle preemption disclaimed",
       },
     },
+    {
+      slug: "ca-ab1",
+      cells: {
+        form: "State bill introduced Dec 7, 2026; an urgency statute needing a two-thirds vote",
+        coverage:
+          "Models above 10^25 operations or with a dangerous capability at any compute; developers spending $10M+ a year on frontier R&D; large developers above $100M in spending, replacing the $500M revenue test",
+        checks:
+          "Embedded evaluators assigned by the state, rotated after three years, and paid by the developer, evaluating every model before use or release and every 90 days, with published reports",
+        incidents: "24 hours; 1 hour if imminent; affected third parties notified within 48 hours",
+        stop: "Cal OES, by emergency order to cease development, use, or release; developers must suspend a model themselves when catastrophic risk is not negligible, and no model ships before an evaluator reports",
+        preemption: "State law; amends SB 53 in place",
+      },
+    },
   ],
   related: [
     {
@@ -240,9 +253,9 @@ export const frontierFamily: Family = {
   observations: [
     "The skeleton has held. Every member requires a framework, release reports, and incident reporting, and the disagreements are about what sits on top of it.",
     "Verification moved from absent to standard. The 2025 state laws relied on developers' own descriptions; every member from mid-2026 has someone outside the developer reviewing its claims, though the reviewers range from the developer's own testers reporting to Commerce to licensed verifiers with a substantive adequacy standard.",
-    "The emergency brake arrived in mid-2026 and is placed differently in each version: with a cabinet secretary in the FRONTIER Act, with a federal judge in the Senate draft and Anthropic's text, with the Commerce Secretary in the SAFE AI Act, on CAISI's recommendation and lapsing after 72 hours unless a court extends it, alongside CAISI's own power to halt a model whose mitigations it finds inadequate, and, in California's plan, with the state itself, effective immediately and in force during review. Anthropic's version puts the burden of proof on the government, requires the least restrictive measure, and directs the court to weigh the harm an order would cause but not the harm of declining to act.",
+    "The emergency brake arrived in mid-2026 and is placed differently in each version: with a cabinet secretary in the FRONTIER Act, with a federal judge in the Senate draft and Anthropic's text, with the Commerce Secretary in the SAFE AI Act, on CAISI's recommendation and lapsing after 72 hours unless a court extends it, alongside CAISI's own power to halt a model whose mitigations it finds inadequate, and, in California's plan, with the state itself, effective immediately and in force during review, a power AB 1 would give Cal OES. Anthropic's version puts the burden of proof on the government, requires the least restrictive measure, and directs the court to weigh the harm an order would cause but not the harm of declining to act.",
     "Broader coverage does not mean a stricter bill. The industry-drafted Anthropic bill reaches further down (10^25 operations, a single revenue-or-spending test) than the FRONTIER Act (10^26, revenue-and-spending tiers), but the developers it adds owe only disclosure and incident reports, and its evaluators have less authority over anyone.",
     "Federal preemption is aimed at the states where the design began. Every federal member through October displaces state transparency, auditing, and incident-reporting rules — the subjects of SB 53, RAISE, and SB 315 — while preserving child safety, deployment rules, and general state law. They differ on duration: a three-year sunset in GAAIA, permanent in FRONTIER as introduced.",
-    "The newest members turn the checker into the government. California's plan and the SAFE AI Act, both released in November 2026, move past developer-retained verifiers: the state sets the standard and licenses verifiers with full access in California, and in SAFE a resident CAISI team examines every developer, with any private verifiers assigned, rotated, and paid from a pool rather than by the lab, and CAISI alone making the call. Both also return to a floor rather than preemption, reversing the trade the earlier federal members made — and the same week the FRONTIER Act's own 2.0 draft did the same, adding a second, government-assigned verifier and a fee-funded pool that pays every licensed one, onsite verifier teams, a 10^25 threshold, and a ten-year sunset; its December text adds penalties of up to 3% of global revenue and court authorization for any emergency order past 45 days.",
+    "The newest members turn the checker into the government. California's plan and the SAFE AI Act, both released in November 2026, move past developer-retained verifiers: the state sets the standard and licenses verifiers with full access in California, and in SAFE a resident CAISI team examines every developer, with any private verifiers assigned, rotated, and paid from a pool rather than by the lab, and CAISI alone making the call. Both also return to a floor rather than preemption, reversing the trade the earlier federal members made — and the same week the FRONTIER Act's own 2.0 draft did the same, adding a second, government-assigned verifier and a fee-funded pool that pays every licensed one, onsite verifier teams, a 10^25 threshold, and a ten-year sunset; its December text adds penalties of up to 3% of global revenue and court authorization for any emergency order past 45 days. California's AB 1, introduced in December, wrote the plan into bill text and went past it on verification: the state assigns each large developer's evaluator and rotates it every three years, and no model ships until the evaluator reports, though the developer still pays it.",
   ],
 };

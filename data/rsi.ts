@@ -89,6 +89,26 @@ export const rsiRows: RsiRow[] = [
     },
   },
   {
+    slug: "ca-ab1",
+    status: "California bill, Dec 7, 2026",
+    measure: {
+      level: "partial",
+      text: "No automation metrics; recursive self-improvement outside an evaluation is a 24-hour reportable incident, every model action is logged, and a new state Preparedness Center must track the automation of AI R&D",
+    },
+    check: {
+      level: "yes",
+      text: "State-assigned embedded evaluators test for dangerous capabilities, which include recursive self-improvement, before each use or release and every 90 days, and can direct the developer's own evaluations",
+    },
+    stop: {
+      level: "yes",
+      text: "Cal OES emergency orders to cease research, development, use, or release to prevent or halt a critical safety incident; developers must suspend a model themselves once catastrophic risk is not negligible",
+    },
+    cap: {
+      level: "yes",
+      text: "Recursive self-improvement outside an evaluation is itself a catastrophic risk that must be negligible before a model is used or released, and every model must stay under active and continuous human oversight, including when developing other models; no numerical bound",
+    },
+  },
+  {
     slug: "safe-ai-act",
     status: "House discussion draft, Dec 2, 2026",
     measure: {
@@ -288,7 +308,7 @@ export const rsiFootnote =
 export const rsiObservations: string[] = [
   "Measurement is the common core. Five proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, and the RSI Safety Act — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
   "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research.",
-  "Limits are rare, and the one outright limit is a ban. Sanders and Casar's bill is the only federal text that prohibits the automation itself: a system able to automate or greatly accelerate AI research, or to modify its own functions, may not be built or held, and the pause it imposes expressly covers recursive self-improvement. California's plan recommends a state power to cap RSI, and Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed.",
-  "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California, SAFE, FRONTIER 2.0, ARI, Kelly's Examiner Act, and the Banks–Kim bill — can halt development or internal use, not only public release, which is where automated research happens.",
+  "Limits are rare, and the one outright limit is a ban. Sanders and Casar's bill is the only federal text that prohibits the automation itself: a system able to automate or greatly accelerate AI research, or to modify its own functions, may not be built or held, and the pause it imposes expressly covers recursive self-improvement. California's plan recommends a state power to cap RSI, and AB 1, the bill that followed it, makes recursive self-improvement outside an evaluation a catastrophic risk that developers must keep negligible before using or releasing a model; and Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed.",
+  "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California's plan and AB 1, SAFE, FRONTIER 2.0, ARI, Kelly's Examiner Act, and the Banks–Kim bill — can halt development or internal use, not only public release, which is where automated research happens.",
   "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it. Microsoft goes furthest, calling for autonomous RSI to be put off limits, but proposes no way to measure how close a lab is to it.",
 ];

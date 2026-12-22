@@ -54,7 +54,7 @@ export const checkModels: { key: CheckModel; label: string; description: string 
     key: "assigned-private",
     label: "Government-assigned private verifiers",
     description:
-      "Private verifiers still do the work, but the government assigns at least one and pays all of them from a pool of industry fees.",
+      "Private verifiers still do the work, but the government assigns at least one. Federal designs pay them from a pool of industry fees; California's AB 1 has the developer pay its assigned evaluator directly.",
   },
   {
     key: "gov-examiners",
@@ -82,7 +82,7 @@ export const fundingModels: {
     label: "The developer pays its checker",
     color: "#c2410c",
     description:
-      "The developer contracts with and pays the auditor or verifier that judges it. The usual safeguard is a ban on payment that depends on the findings, which California's SB 813 already imposes and Anthropic's draft repeats.",
+      "The developer contracts with and pays the auditor or verifier that judges it. The usual safeguard is a ban on payment that depends on the findings, which California's SB 813 already imposes and Anthropic's draft repeats. California's AB 1 keeps the developer paying but takes away the choice: the state assigns the evaluator, rotates it after three years, and alone can remove it.",
     precedent:
       "Public companies hire and pay their own financial auditors; after Arthur Andersen collapsed with Enron, Congress created a board funded by fees on public companies to inspect the auditors, but left the companies paying them. Credit-rating agencies paid by the issuers they rate were widely blamed for inflated mortgage-securities ratings before 2008. Under the FAA's designation program, manufacturers' own employees perform certification work for the agency, a practice criticized after the Boeing 737 MAX crashes.",
   },
@@ -298,6 +298,21 @@ export const verificationRows: VerificationRow[] = [
     publicSees: "Redacted framework audits and every corrective order",
     chart: { x: 64, y: 50 },
   },
+  {
+    slug: "ca-ab1",
+    chartLabel: "CA AB 1",
+    status: "California bill, Dec 7, 2026",
+    model: "assigned-private",
+    funding: "developer",
+    who: "One or more embedded evaluators at each large developer, evaluating every model before use or release and assessing catastrophic risk every 90 days; from Dec 2027, firms on the state's AI auditor registry",
+    chooses: "Cal OES, with GovOps; the developer may object only that an evaluator is unqualified, only the state can remove one, and no evaluator stays more than three years",
+    pays: "The developer, directly, at a reasonable market rate",
+    access: "Information, staff, compute, facilities, and models, with evaluations run at the evaluator's direction; anything the developer's own risk staff can see is presumed necessary; a published on-site access agreement",
+    standard: "Statutory: catastrophic risk, redefined to include a single death, must be negligible before use or release; compliance with the Act",
+    findings: "No use or release until the evaluator reports, but no approval needed; Cal OES can order corrective action by regulation and issue emergency orders, including halting development",
+    publicSees: "Signed evaluator reports with methods and conflicts disclosed, published after a comment window; developers publish redacted copies of what they send the state",
+    chart: { x: 82, y: 54 },
+  },
   // Government examiners
   {
     slug: "ari-blueprint",
@@ -461,17 +476,17 @@ export const verificationChart = {
   yLow: "The developer itself",
   yHigh: "Government staff",
   readingNote:
-    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). Color shows who pays.",
+    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. California's AB 1 goes further right, with the state assigning every evaluator, though the developer still pays it. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). Color shows who pays.",
 };
 
 export const verificationTradeoffs: { title: string; body: string }[] = [
   {
     title: "Capacity versus independence",
-    body: "The government cannot hire enough cleared technical staff quickly, and the private verifier market barely exists. Every serious design phases in around that problem. FRONTIER 2.0 starts with interim assessors the developer picks and moves to licensed, partly assigned verifiers only once Commerce finds enough capacity; ARI starts with government examiners and adds private verifiers domain by domain; Kelly fills the gap with interim teams detailed from CAISI, the National Laboratories, and NSA, and bars missing regulations from delaying them. The designs that do neither, such as Banks–Kim and the RSI Safety Act, create a checker with no money to hire one.",
+    body: "The government cannot hire enough cleared technical staff quickly, and the private verifier market barely exists. Every serious design phases in around that problem, or runs into it. California's AB 1 lets the state assign any qualified firm until its auditor registry opens in December 2027, but its first evaluator assessments are due in April 2027. FRONTIER 2.0 starts with interim assessors the developer picks and moves to licensed, partly assigned verifiers only once Commerce finds enough capacity; ARI starts with government examiners and adds private verifiers domain by domain; Kelly fills the gap with interim teams detailed from CAISI, the National Laboratories, and NSA, and bars missing regulations from delaying them. The designs that do neither, such as Banks–Kim and the RSI Safety Act, create a checker with no money to hire one.",
   },
   {
     title: "Capture runs both ways",
-    body: "Letting the developer pay its verifier invites the problem financial auditing and credit rating never solved: a checker that depends on keeping its client. Pools and assignment address that. But a government examiner can be captured too, by the revolving door, so the examiner designs add their own guards: Kelly's post-employment limits on examiners, SAFE's revolving-door bans and rotation for verifiers, ARI's revenue caps and rotation of both verifiers and government teams, and Sanders–Casar's ban on former staff representing anyone before the department.",
+    body: "Letting the developer pay its verifier invites the problem financial auditing and credit rating never solved: a checker that depends on keeping its client. Pools and assignment address that. But a government examiner can be captured too, by the revolving door, so the examiner designs add their own guards: Kelly's post-employment limits on examiners, SAFE's revolving-door bans and rotation for verifiers, ARI's revenue caps and rotation of both verifiers and government teams, and Sanders–Casar's ban on former staff representing anyone before the department. California's AB 1 relies on rotation instead of a pool: the state assigns the evaluator, replaces it after three years, bars the developer from interfering with its findings, and requires the lead evaluator to sign each report under penalty of perjury — but the developer still pays it.",
   },
   {
     title: "Testing models versus auditing practices",
@@ -483,18 +498,18 @@ export const verificationTradeoffs: { title: string; body: string }[] = [
   },
   {
     title: "Who acts on what the checker finds",
-    body: "In most designs the checker and the decision-maker are different people. SAFE's verifiers only recommend and CAISI decides; FRONTIER 2.0's IVOs recommend and Commerce orders; California's IVOs attest and the state orders corrective action; Anthropic's evaluators advise and only a court can block a model. Kelly is the exception: the examiner on site can halt a training run directly, for 72 hours, before anyone more senior confirms it. Cantwell makes the audit itself the gate, Blackburn makes participation in government testing a condition of deployment, and Sanders–Casar and Jayapal require government approval before release.",
+    body: "In most designs the checker and the decision-maker are different people. SAFE's verifiers only recommend and CAISI decides; FRONTIER 2.0's IVOs recommend and Commerce orders; California's IVOs attest and the state orders corrective action; Anthropic's evaluators advise and only a court can block a model. Kelly is the exception: the examiner on site can halt a training run directly, for 72 hours, before anyone more senior confirms it. California's AB 1 makes the evaluation a gate without making it an approval: no model ships until the evaluator reports, but what it finds binds the developer only if Cal OES orders something. Cantwell makes the audit itself the gate, Blackburn makes participation in government testing a condition of deployment, and Sanders–Casar and Jayapal require government approval before release.",
   },
   {
     title: "What the public learns",
-    body: "The designs that rely on private auditors tend to publish more — Illinois's audit summaries, FRONTIER's redacted reports, Anthropic's evaluators who may publish over the developer's objection — while the national-security examiner bills publish almost nothing. Kelly's examinations and Banks–Kim's submissions are confidential, with Congress receiving aggregate reports. Stronger government access has so far come with less public visibility.",
+    body: "The designs that rely on private auditors tend to publish more — Illinois's audit summaries, FRONTIER's redacted reports, Anthropic's evaluators who may publish over the developer's objection — while the national-security examiner bills publish almost nothing. Kelly's examinations and Banks–Kim's submissions are confidential, with Congress receiving aggregate reports. Stronger government access has mostly come with less public visibility. California's AB 1 is the exception: its state-assigned evaluators publish signed reports, and developers must publish redacted copies of everything they send the state.",
   },
 ];
 
 export const verificationObservations: string[] = [
-  "The checker is moving from inside the lab to inside the government. In 2025 the model was self-assessment, in SB 53. By mid-2026 it was lab-hired auditors, in Illinois, the FRONTIER Act, and Anthropic's draft. Since August the newest designs — ARI, SAFE, Kelly, and Banks–Kim — put government staff at the center, and the FRONTIER Act's own 2.0 draft moved from developer-paid to pooled, partly assigned verifiers.",
-  "Payment is converging on the pool. Every design released since November that uses private verifiers — SAFE, FRONTIER 2.0, and Kelly's outside evaluators — bars the developer from paying its verifier directly. California's report, released the same week, is the exception: it keeps the developer paying and leaves rotation, assignment, and pooled payment for the legislature to consider.",
-  "Access has grown from documents to the models themselves. The newer designs reach weights, pre-safeguard and internal-use models, and staff, with a resident team on site in SAFE, Kelly, and FRONTIER 2.0, and at the IVO's discretion in California. Warner's board gets every frontier model 45 days before release.",
+  "The checker is moving from inside the lab to inside the government. In 2025 the model was self-assessment, in SB 53. By mid-2026 it was lab-hired auditors, in Illinois, the FRONTIER Act, and Anthropic's draft. Since August the newest designs — ARI, SAFE, Kelly, and Banks–Kim — put government staff at the center, the FRONTIER Act's own 2.0 draft moved from developer-paid to pooled, partly assigned verifiers, and California's AB 1 has the state assign every evaluator.",
+  "Choice is moving to the government faster than payment. The federal designs since November that use private verifiers — SAFE, FRONTIER 2.0, and Kelly's outside evaluators — both assign verifiers and bar the developer from paying them directly, routing the fees through a pool. California has split the two. Its November report kept developers choosing and paying their verifiers and left rotation, assignment, and pooled payment to the legislature; AB 1, introduced three weeks later, adopted assignment and rotation but not the pool, so the state picks the evaluator and the developer pays it.",
+  "Access has grown from documents to the models themselves. The newer designs reach weights, pre-safeguard and internal-use models, and staff, with a resident team on site in SAFE, Kelly, and FRONTIER 2.0, at the IVO's discretion in California's plan, and under a published standing agreement in AB 1, which presumes an evaluator needs anything the developer's own risk staff can see. Warner's board gets every frontier model 45 days before release.",
   "Fee funding is replacing appropriations. Kelly bills the labs for their own examiners and FRONTIER 2.0 and SAFE bill them for their verifiers, insulating supervision from annual appropriations. The government-testing proposals mostly leave funding unaddressed.",
 ];
 
@@ -505,7 +520,7 @@ export const verificationGaps: { title: string; body: string }[] = [
   },
   {
     title: "No workforce",
-    body: "Resident teams at every frontier developer, plus pre-release testing of every model, require cleared technical staff the government does not have. SAFE authorizes 500 special hires and Kelly borrows from CAISI, the labs, and NSA; no proposal shows where the full workforce would come from.",
+    body: "Resident teams at every frontier developer, plus pre-release testing of every model, require cleared technical staff the government does not have. SAFE authorizes 500 special hires and Kelly borrows from CAISI, the labs, and NSA. California's AB 1 needs enough qualified private firms to embed at every large developer and replace each after three years. No proposal shows where the full workforce would come from.",
   },
   {
     title: "Open weights and smaller developers",

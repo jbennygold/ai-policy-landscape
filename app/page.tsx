@@ -185,8 +185,8 @@ export default function Home() {
                   published safety framework, a report when a new model ships,
                   and incident reporting on a short clock. The state laws use
                   California&apos;s $500M revenue line for their heaviest
-                  duties, while the newer federal texts have moved to compute
-                  and training-spend tests.
+                  duties, while the newer federal texts, and California&apos;s
+                  AB 1, have moved to compute and spending tests.
                 </span>
               </li>
               <li className="flex gap-2">
@@ -254,7 +254,9 @@ export default function Home() {
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
                   Who can stop a model, and when. Cantwell would bar release
-                  until an independent audit passes, Jayapal would require
+                  until an independent audit passes, California&apos;s AB 1
+                  until a state-assigned evaluator has tested the model,
+                  Jayapal would require
                   federal approval after government testing, Sanders and Casar
                   would pause all training above 10^25 operations until a new
                   Department of AI can approve models, and
