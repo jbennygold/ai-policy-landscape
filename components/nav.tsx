@@ -8,6 +8,7 @@ const links = [
   { href: "/trends", label: "Trends" },
   { href: "/families/frontier", label: "Frontier Bills" },
   { href: "/verification", label: "Verification" },
+  { href: "/open-weights", label: "Open Weights" },
   { href: "/datacenters", label: "Data Centers" },
   { href: "/gaps", label: "What's Missing" },
 ];
