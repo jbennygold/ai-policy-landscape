@@ -249,6 +249,89 @@ export const proposals: Proposal[] = [
     },
   },
   {
+    slug: "si-force-memo",
+    name: "Super Intelligence Force — Coordinating the Enforcement of Federal Law to Protect America and the American People",
+    shortName: "SI Force Memo",
+    sponsor: "Super Intelligence Force (chaired by DNI Jay Clayton)",
+    year: "2026",
+    introduced: "2026-12-22",
+    instrument: "executive-order",
+    sources: [
+      {
+        label: "Memorandum to heads of federal agencies (PDF)",
+        url: "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+        kind: "text",
+      },
+      {
+        label: "Nextgov/FCW: White House tells agencies to enforce existing laws on AI",
+        url: "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+        kind: "reporting",
+      },
+      {
+        label: "PBS NewsHour: Trump names Jay Clayton to lead a new federal AI task force",
+        url: "https://www.pbs.org/newshour/politics/trump-names-national-intelligence-director-jay-clayton-to-lead-a-new-federal-ai-task-force",
+        kind: "reporting",
+      },
+    ],
+    themes: ["child-safety", "frontier-safety"],
+    oversight: "liability",
+    preemption: "silent",
+    color: "#94a3b8",
+    primaryFrame: "Existing law, vigorously enforced",
+    summary:
+      "The first public product of the Super Intelligence Force, the interagency task force Trump created on October 4, 2026, chaired by Director of National Intelligence Jay Clayton with FTC Chair Andrew Ferguson, Under Secretary of War Emil Michael, and OPM Director Scott Kupor as vice chairs. Released December 22, 2026, the 18-page memorandum to heads of federal agencies creates no new rules. It catalogs the criminal, civil, and regulatory authorities that already reach harms 'committed or facilitated through SI,' sorted into four risk categories: harms to children and families (FTC, DOJ, FCC); fraud and financial crime (DOJ, Treasury and the IRS, SEC); cyberattacks and threats to critical infrastructure (DOJ, CISA, FCC, Treasury, SEC, the Department of War); and threats to national security and American SI leadership (DOJ, Commerce, Treasury, War). Its legal claim is that developers as well as users remain responsible for unlawful conduct, including by agentic systems, and that facts about how an autonomous system was built, monitored, and safeguarded can show knowledge or willful blindness. It singles out children as SI Force's particular focus, invoking the Take It Down Act and recent COPPA cases, and says the task force 'will not hesitate to recommend further legislation' to protect them. Agencies are told to enforce, coordinate, staff up to monitor SI in their jurisdictions, and 'consider the modernization of existing regulations or the adoption of additional regulations as may be necessary.' It repeats EO 14409's line that government should not impede SI development with 'unduly burdensome regulation,' and as internal executive-branch management it creates no right enforceable by anyone.",
+    keyProvisions: [
+      "Agencies use existing criminal, civil, and regulatory authorities against unlawful conduct committed or facilitated through SI, coordinate enforcement, and share information",
+      "Developers and users alike remain responsible: 'where an SI firm designs a product in an unlawful manner, it must be held responsible'; existing statutes reach agentic systems where the elements are met",
+      "Facts about the development, deployment, monitoring, safeguarding, and continued use of autonomous systems may establish knowledge or willful blindness for criminal liability, and some civil statutes impose liability without regard to intent",
+      "Children are SI Force's special focus: full use of existing federal law, including the Take It Down Act and COPPA, and a pledge to recommend further legislation",
+      "Four risk categories mapped to lead agencies: children and families; fraud and financial crime; cyberattacks and critical infrastructure; national security and American SI leadership",
+      "Sector regulators keep their authority when SI is built into products they already regulate or pay for, such as FDA medical devices, CMS claims, and NHTSA and FMCSA vehicle rules",
+      "Commerce export controls on SI hardware, on services for restricted end uses, and on foreign access to frontier models; Treasury sanctions, CFIUS, and outbound investment rules",
+      "Agencies monitor SI developments, commit personnel, and consider modernizing existing regulations or adopting new ones as necessary",
+      "Internal executive-branch management only; creates no right or benefit enforceable at law",
+    ],
+    regulatoryPhilosophy:
+      "Enforcement, not regulation. The memo's premise is that SI changes nothing about legal responsibility: the laws that govern fraud, hacking, child exploitation, and consumer deception already apply, and the government's job is to use them 'just as it does every single day for every industry.' Its one real move is to aim that responsibility at developers as well as users, putting the design and safeguarding of autonomous systems in evidence. It is the administration's answer to calls for an AI regulator: no new body, no new obligations, and coordination through a task force, with new rules held in reserve for children and for gaps the agencies find.",
+    strengths: [
+      "Puts the whole executive branch on notice that existing law already reaches SI-enabled fraud, hacking, impersonation, and child exploitation, and maps each harm to the statutes and agencies responsible",
+      "Says plainly that developers, not only users, can be held liable for unlawfully designed products, and that how an autonomous system was monitored and safeguarded can prove knowledge",
+      "Treats children as the priority, backed by real enforcement: COPPA penalties and Take It Down Act prosecutions",
+      "Leaves sector regulators such as FDA, NHTSA, and CMS in charge of SI inside the products they already oversee, rather than carving SI out",
+      "Opens the door to new regulation where existing authority falls short, a step past EO 14409's deregulatory framing",
+    ],
+    weaknesses: [
+      "Creates nothing: no new obligations, no new authority, no new resources, and no right anyone can enforce",
+      "Reaches only harms that already fit existing crimes and torts, after they happen; nothing addresses catastrophic risk, loss of control, or testing a model before release",
+      "The frontier labs appear mostly as victims of theft and espionage to be protected, not as parties whose models might need oversight",
+      "Liability for developers turns on mental-state elements that are hard to prove against companies, which the memo itself acknowledges",
+      "Silent on workers, data centers, copyright, and preemption; as internal guidance it can be withdrawn at will",
+    ],
+    layers: {
+      incidence: {
+        frontier: "indirect",
+        apps: "secondary",
+        hyperscalers: "none",
+        chips: "indirect",
+      },
+      base:
+        "None new; existing criminal, consumer-protection, and export-control law",
+      note:
+        "Nothing new is assessed on anyone. The exposure it sharpens falls first on consumer-facing apps, where COPPA, FTC Act, robocall, and child-exploitation enforcement already bite. Frontier developers face only the reminder that an unlawfully designed product can make them liable, and the memo mostly casts them as victims of theft to be protected. Chips and frontier models meet existing export controls.",
+    },
+    chartPositions: {
+      "enforcement-scope": { x: 45, y: 35 },
+      "prevention-authority": { x: 80, y: 15 },
+      "innovation-worker": { x: 10, y: 85 },
+      "preemption-obligations": { x: 5, y: 20 },
+    },
+    contrast: {
+      slug: "wh-ai-eo",
+      title: "The memo vs. EO 14409: from foreclosing rules to holding them in reserve",
+      body: "Six months apart and citing one another, both instruments rest on enforcing existing law rather than writing new rules. EO 14409 goes out of its way to rule out licensing, preclearance, or permitting, and directs prosecutors at AI-enabled computer crime. The SI Force memo widens that enforcement to children, consumers, fraud, and national security, aims it at developers as well as users, and tells agencies to consider new regulations where existing ones fall short. Neither imposes anything on a frontier developer before harm occurs.",
+    },
+  },
+  {
     slug: "blackburn",
     name: "Blackburn TRUMP AMERICA AI Act",
     shortName: "Blackburn",

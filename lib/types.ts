@@ -2,6 +2,7 @@ export type ProposalSlug =
   | "wh-framework"
   | "wh-ai-eo"
   | "wh-si-accord"
+  | "si-force-memo"
   | "blackburn"
   | "openai-lehane"
   | "openai-industrial"

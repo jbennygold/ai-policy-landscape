@@ -142,6 +142,16 @@ export const compareCells: Record<ProposalSlug, Record<CompareKey, CompareCell>>
     preemption: n(),
     workers: n(),
   },
+  "si-force-memo": {
+    limitsRsi: n(),
+    tracksRsi: n(),
+    predeploy: n(),
+    killSwitch: n(),
+    verification: n("Agencies monitor SI developments in their own jurisdictions; no check on developers"),
+    childSafety: p("Enforcement priority under COPPA, the Take It Down Act, and CSAM law; no new obligations, may recommend legislation"),
+    preemption: n(),
+    workers: n(),
+  },
   blackburn: {
     limitsRsi: n(),
     tracksRsi: n(),
