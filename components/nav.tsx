@@ -4,6 +4,7 @@ const links = [
   { href: "/", label: "Overview" },
   { href: "/#rsi", label: "Self-Improvement" },
   { href: "/proposals", label: "Proposals" },
+  { href: "/compare", label: "Compare" },
   { href: "/explorer", label: "Explorer" },
   { href: "/trends", label: "Trends" },
   { href: "/families/frontier", label: "Frontier Bills" },
