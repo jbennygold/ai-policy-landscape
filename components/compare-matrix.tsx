@@ -136,31 +136,31 @@ export function CompareMatrix() {
         <span>Click a column to sort by it, or a row to see the reasoning.</span>
       </div>
 
-      <div className="mt-4 overflow-x-auto rounded-lg border border-[#e7e5e4] bg-white">
-        <table className="w-full min-w-[52rem] border-collapse text-sm">
+      <div className="-mx-6 mt-4 overflow-x-auto border-y border-[#e7e5e4] bg-white sm:mx-0 sm:rounded-lg sm:border">
+        <table className="w-full border-collapse text-sm sm:min-w-[52rem]">
           <thead>
             <tr className="border-b border-stone-300 align-bottom">
-              <th className="sticky left-0 z-10 bg-white px-3 py-3 text-left text-xs font-medium uppercase tracking-wide text-stone-500">
+              <th className="sticky left-0 z-10 bg-white px-2 py-3 text-left text-[11px] font-medium uppercase tracking-wide text-stone-500 sm:px-3 sm:text-xs">
                 Proposal
               </th>
               {compareColumns.map((c) => {
                 const { yes, partial } = counts(c.key);
                 const active = sortKey === c.key;
                 return (
-                  <th key={c.key} className="px-1.5 py-2 text-center" title={c.question}>
+                  <th key={c.key} className="px-0 py-2 text-center sm:px-1.5" title={c.question}>
                     <button
                       onClick={() => setSortKey(active ? null : c.key)}
                       aria-pressed={active}
-                      className={`w-full rounded px-1.5 py-1 transition-colors ${
+                      className={`mx-auto flex flex-col items-center rounded px-1 py-1 transition-colors sm:w-full sm:px-1.5 ${
                         active ? "bg-stone-900 text-white" : "hover:bg-stone-100"
                       }`}
                     >
-                      <span className="block text-xs font-semibold leading-tight">
+                      <span className="block whitespace-nowrap text-[11px] font-semibold leading-tight [writing-mode:vertical-rl] rotate-180 sm:whitespace-normal sm:text-xs sm:[writing-mode:horizontal-tb] sm:rotate-0">
                         {c.label}
                         {active ? " ↓" : ""}
                       </span>
                       <span
-                        className={`mt-1 block text-[11px] font-normal ${
+                        className={`mt-1 hidden text-[11px] font-normal sm:block ${
                           active ? "text-stone-300" : "text-stone-400"
                         }`}
                       >
@@ -195,7 +195,7 @@ export function CompareMatrix() {
                   >
                     <th
                       scope="row"
-                      className={`sticky left-0 z-10 px-3 py-2.5 text-left font-normal ${
+                      className={`sticky left-0 z-10 max-w-[8.5rem] px-2 py-2 text-left text-[13px] font-normal leading-snug sm:max-w-none sm:px-3 sm:py-2.5 sm:text-sm ${
                         isOpen ? "bg-stone-50" : "bg-white group-hover:bg-stone-50"
                       }`}
                     >
@@ -207,7 +207,7 @@ export function CompareMatrix() {
                           }}
                           aria-expanded={isOpen}
                           aria-label={`${isOpen ? "Hide" : "Show"} details for ${r.p.shortName}`}
-                          className="w-3 shrink-0 text-xs text-stone-400"
+                          className="hidden w-3 shrink-0 text-xs text-stone-400 sm:inline"
                         >
                           {isOpen ? "▾" : "▸"}
                         </button>
@@ -227,7 +227,7 @@ export function CompareMatrix() {
                     {compareColumns.map((c) => (
                       <td
                         key={c.key}
-                        className="px-2 py-2.5 text-center align-middle"
+                        className="px-0 py-2 text-center align-middle sm:px-2 sm:py-2.5"
                         title={cellTitle(r.cells[c.key])}
                       >
                         <Mark level={r.cells[c.key].level} color={r.p.color} />
