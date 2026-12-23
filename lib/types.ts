@@ -57,6 +57,12 @@ export interface Proposal {
    */
   introduced: string;
   instrument: Instrument;
+  /**
+   * Where a reader can check the proposal against its source, legislative or
+   * full official text first. Required so that every entry can be re-verified
+   * without hunting for the document again.
+   */
+  sources: Source[];
   themes: Theme[];
   /** The strongest oversight mechanism the proposal contemplates for frontier models. */
   oversight: OversightLevel;
@@ -94,6 +100,19 @@ export interface Proposal {
     title: string;
     body: string;
   };
+}
+
+/**
+ * What a source link points to: the legislative or full official text, an
+ * official summary or announcement, or news reporting where nothing official
+ * has been published.
+ */
+export type SourceKind = "text" | "official" | "reporting";
+
+export interface Source {
+  label: string;
+  url: string;
+  kind: SourceKind;
 }
 
 /** The form a proposal takes, which determines whether it carries legal text. */

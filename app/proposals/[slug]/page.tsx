@@ -9,6 +9,7 @@ import { frontierFamily } from "@/data/families";
 import { podcastQuotes } from "@/data/podcast-quotes";
 import { PodcastQuotes } from "@/components/podcast-quotes";
 import { Revisions } from "@/components/revisions";
+import { Sources } from "@/components/sources";
 import { checkModels, verificationRows } from "@/data/verification";
 
 export function generateStaticParams() {
@@ -58,6 +59,8 @@ export default async function ProposalPage({
       <div className="mt-4">
         <ProposalBadge proposal={proposal} />
       </div>
+
+      <Sources sources={proposal.sources} />
 
       <p className="mt-6 text-base leading-relaxed text-stone-700">
         {proposal.summary}

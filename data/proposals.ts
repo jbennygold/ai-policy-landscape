@@ -9,6 +9,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-03-20",
     instrument: "framework",
+    sources: [
+      {
+        label: "Legislative recommendations (PDF)",
+        url: "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+        kind: "text",
+      },
+      {
+        label: "White House announcement",
+        url: "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+        kind: "official",
+      },
+    ],
     themes: ["child-safety", "economic", "infrastructure"],
     oversight: "none",
     preemption: "seeks",
@@ -80,6 +92,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-06-02",
     instrument: "executive-order",
+    sources: [
+      {
+        label: "Executive order text",
+        url: "https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/",
+        kind: "text",
+      },
+      {
+        label: "Federal Register, 91 FR 34565 (PDF)",
+        url: "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf",
+        kind: "text",
+      },
+      {
+        label: "White House fact sheet",
+        url: "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-promotes-advanced-artificial-intelligence-innovation-and-security/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -139,6 +168,28 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-09-29",
     instrument: "industry",
+    sources: [
+      {
+        label: "Executive Order 14434 text",
+        url: "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+        kind: "text",
+      },
+      {
+        label: "Executive Order 14434, Federal Register (PDF)",
+        url: "https://www.govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20321.pdf",
+        kind: "text",
+      },
+      {
+        label: "Accord text (Wikisource transcription; no White House copy found)",
+        url: "https://en.wikisource.org/wiki/White_House_Accord_on_Super_Intelligence",
+        kind: "text",
+      },
+      {
+        label: "White House fact sheet",
+        url: "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -205,6 +256,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-03-18",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Discussion draft text (PDF)",
+        url: "https://www.blackburn.senate.gov/services/files/15AAEA28-5403-480D-8720-5E4C2D6F2A9A",
+        kind: "text",
+      },
+      {
+        label: "Section-by-section summary (PDF)",
+        url: "https://www.blackburn.senate.gov/services/files/FBF38798-2235-4550-B49B-14F7C7A0C7A6",
+        kind: "official",
+      },
+      {
+        label: "Blackburn press release",
+        url: "https://www.blackburn.senate.gov/2026/3/technology/blackburn-releases-discussion-draft-of-national-policy-framework-for-artificial-intelligence/3b3b6458-b6c7-478b-9859-374949586765",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "child-safety", "rights"],
     oversight: "verification",
     preemption: "seeks",
@@ -264,6 +332,18 @@ export const proposals: Proposal[] = [
     year: "2025",
     introduced: "2025-12",
     instrument: "industry",
+    sources: [
+      {
+        label: "Report on Lehane's December 2025 LinkedIn post (EdTech Innovation Hub)",
+        url: "https://www.edtechinnovationhub.com/news/openais-chris-lehane-chief-global-affairs-officer-calls-for-unified-national-ai-safety-standards",
+        kind: "reporting",
+      },
+      {
+        label: "Later Lehane post on the same theme (OpenAI, Jul 15, 2026)",
+        url: "https://openai.com/index/advancing-ai-safety-through-state-and-federal-action/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "seeks",
@@ -362,6 +442,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-04-06",
     instrument: "industry",
+    sources: [
+      {
+        label: "Full document (PDF)",
+        url: "https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf",
+        kind: "text",
+      },
+      {
+        label: "OpenAI announcement",
+        url: "https://openai.com/index/industrial-policy-for-the-intelligence-age/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic"],
     oversight: "verification",
     preemption: "silent",
@@ -423,6 +515,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-06-02",
     instrument: "industry",
+    sources: [
+      {
+        label: "Full blueprint (PDF)",
+        url: "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+        kind: "text",
+      },
+      {
+        label: "OpenAI announcement",
+        url: "https://openai.com/index/frontier-safety-blueprint/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "seeks",
@@ -486,6 +590,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-06-10",
     instrument: "industry",
+    sources: [
+      {
+        label: "Full Advanced AI Framework (PDF)",
+        url: "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+        kind: "text",
+      },
+      {
+        label: "Framework summary page",
+        url: "https://www.anthropic.com/policy-on-the-ai-exponential/aaif",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "seeks",
@@ -554,6 +670,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-16",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Reuters (via The Star), citing Politico, Oct 17, 2026",
+        url: "https://www.thestar.com.my/tech/tech-news/2026/10/17/anthropic-quietly-pitches-its-own-ai-safety-bill-to-lawmakers-politico-reports",
+        kind: "reporting",
+      },
+      {
+        label: "Semafor: leaked bill sparks backlash, Oct 20, 2026",
+        url: "https://www.semafor.com/article/10/20/2026/anthropics-leaked-ai-bill-sparks-backlash",
+        kind: "reporting",
+      },
+      {
+        label: "Anthropic's Advanced AI Framework, which the draft reflects",
+        url: "https://www.anthropic.com/policy-on-the-ai-exponential/aaif",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "seeks",
@@ -630,6 +763,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-08",
     instrument: "industry",
+    sources: [
+      {
+        label: "Microsoft white paper (PDF)",
+        url: "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-AI-Safety-Cant-Wait.pdf",
+        kind: "text",
+      },
+      {
+        label: "Brad Smith, AI safety can't wait (Microsoft On the Issues)",
+        url: "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "silent",
@@ -701,6 +846,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-04-02",
     instrument: "framework",
+    sources: [
+      {
+        label: "Full report (PDF)",
+        url: "https://www.datocms-assets.com/160835/1777905205-cht_report_theairoadmap.pdf",
+        kind: "text",
+      },
+      {
+        label: "Report page",
+        url: "https://www.humanetech.com/ai-roadmap",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic", "child-safety", "rights"],
     oversight: "verification",
     preemption: "opposes",
@@ -761,6 +918,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-08-06",
     instrument: "framework",
+    sources: [
+      {
+        label: "Full blueprint (PDF)",
+        url: "https://ari.us/wp-content/uploads/2026/08/26.08.06-Frontier-AI-Framework-FINAL.pdf",
+        kind: "text",
+      },
+      {
+        label: "ARI press release",
+        url: "https://ari.us/americans-for-responsible-innovation-releases-framework-for-federal-ai-governance/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "opposes",
@@ -832,6 +1001,28 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-07-21",
     instrument: "bill",
+    sources: [
+      {
+        label: "SAFE AI Act bill text (PDF)",
+        url: "https://www.warner.senate.gov/wp-content/uploads/2026/07/SAFE-AI-Act.pdf",
+        kind: "text",
+      },
+      {
+        label: "AI AGENT Act bill text (PDF)",
+        url: "https://www.warner.senate.gov/wp-content/uploads/2026/07/AI-AGENT-v260721.pdf",
+        kind: "text",
+      },
+      {
+        label: "A Framework for America's AI Future: agenda booklet (PDF)",
+        url: "https://www.warner.senate.gov/wp-content/uploads/2026/07/FINAL-AI-Framework-Booklet.pdf",
+        kind: "official",
+      },
+      {
+        label: "Press release rolling out the agenda (Jul 21, 2026)",
+        url: "https://www.warner.senate.gov/newsroom/press-releases/warner-rolls-out-comprehensive-ai-legislative-agenda-focused-on-responsible-innovation-workers-and-national-security/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic", "infrastructure", "child-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -911,6 +1102,13 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-09-29",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (S. 5576, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119s5576is/html/BILLS-119s5576is.htm",
+        kind: "text",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -979,6 +1177,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-07",
     instrument: "framework",
+    sources: [
+      {
+        label: "Principles for Safe and Secure American AI (PDF)",
+        url: "https://www.commerce.senate.gov/wp-content/uploads/2026/10/AI-Safety-Principles-10.5-v2.pdf",
+        kind: "text",
+      },
+      {
+        label: "Commerce Committee press release",
+        url: "https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic", "child-safety", "rights"],
     oversight: "intervention",
     preemption: "silent",
@@ -1046,6 +1256,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-09-11",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Semafor: bipartisan AI safety bill gains momentum (Sep 10, 2026)",
+        url: "https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill",
+        kind: "reporting",
+      },
+      {
+        label: "Reuters (via The Star): negotiators consider requiring AI firms to mitigate major risks",
+        url: "https://www.thestar.com.my/tech/tech-news/2026/09/12/us-senate-negotiators-consider-requiring-ai-firms-to-mitigate-known-major-risks",
+        kind: "reporting",
+      },
+      {
+        label: "Nextgov: lawmakers clash on safety testing language",
+        url: "https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/",
+        kind: "reporting",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "seeks",
@@ -1110,6 +1337,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-04-20",
     instrument: "framework",
+    sources: [
+      {
+        label: "AI Dividend policy document (PDF)",
+        url: "https://www.alexbores.nyc/files/Bores-Dividend_Policy.pdf",
+        kind: "text",
+      },
+      {
+        label: "Gizmodo coverage",
+        url: "https://gizmodo.com/house-candidate-unveils-plan-to-pay-americans-who-face-ai-job-displacement-2000748609",
+        kind: "reporting",
+      },
+    ],
     themes: ["economic"],
     oversight: "none",
     preemption: "silent",
@@ -1168,6 +1407,18 @@ export const proposals: Proposal[] = [
     year: "2025",
     introduced: "2025-09-17",
     instrument: "framework",
+    sources: [
+      {
+        label: "AI for America roadmap (PDF)",
+        url: "https://www.kelly.senate.gov/wp-content/uploads/2025/09/KELLY-AI-FOR-AMERICA.pdf",
+        kind: "text",
+      },
+      {
+        label: "Kelly press release",
+        url: "https://www.kelly.senate.gov/newsroom/press-releases/kelly-releases-ai-for-america-a-roadmap-to-make-ai-work-for-all-americans-not-just-big-companies/",
+        kind: "official",
+      },
+    ],
     themes: ["economic", "infrastructure", "frontier-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -1279,6 +1530,23 @@ export const proposals: Proposal[] = [
     year: "2025",
     introduced: "2025-10-06",
     instrument: "framework",
+    sources: [
+      {
+        label: "Report: The Big Tech Oligarchs' War Against Workers (PDF)",
+        url: "https://www.sanders.senate.gov/wp-content/uploads/10.6.2025-The-Big-Tech-Oligarchs-War-Against-Workers.pdf",
+        kind: "text",
+      },
+      {
+        label: "AI Data Center Moratorium Act text (PDF)",
+        url: "https://www.sanders.senate.gov/wp-content/uploads/AI-Data-Center-Moratorium.-FINAL-Text.pdf",
+        kind: "text",
+      },
+      {
+        label: "Press release on the report",
+        url: "https://www.sanders.senate.gov/press-releases/news-sanders-releases-report-on-big-tech-oligarchs-war-against-workers-warns-ai-could-eliminate-nearly-100-million-u-s-jobs/",
+        kind: "official",
+      },
+    ],
     themes: ["economic", "infrastructure"],
     oversight: "none",
     preemption: "silent",
@@ -1403,6 +1671,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-09-23",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (S. 5493, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm",
+        kind: "text",
+      },
+      {
+        label: "Bill text (H.R. 10538, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Sanders–Casar press release",
+        url: "https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "silent",
@@ -1476,6 +1761,13 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-04-08",
     instrument: "framework",
+    sources: [
+      {
+        label: "AI for the People, by Ro Khanna (The Nation, Apr 8, 2026)",
+        url: "https://www.thenation.com/article/society/ro-khanna-ai-democracy-blueprint/",
+        kind: "text",
+      },
+    ],
     themes: ["economic", "frontier-safety", "rights", "infrastructure"],
     oversight: "verification",
     preemption: "opposes",
@@ -1549,6 +1841,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-08-03",
     instrument: "resolution",
+    sources: [
+      {
+        label: "Resolution text (H. Res. 1471, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hres1471ih/html/BILLS-119hres1471ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Khanna press release",
+        url: "https://khanna.house.gov/media/press-releases/release-rep-khanna-introduces-data-center-bill-rights",
+        kind: "official",
+      },
+    ],
     themes: ["infrastructure"],
     oversight: "none",
     preemption: "silent",
@@ -1633,6 +1937,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-08-06",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 10044, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Casar press release",
+        url: "https://casar.house.gov/media/press-releases/news-casar-leads-introduction-new-bill-protect-workers-threat-ai-mass",
+        kind: "official",
+      },
+    ],
     themes: ["economic"],
     oversight: "none",
     preemption: "silent",
@@ -1708,6 +2024,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-07",
     instrument: "framework",
+    sources: [
+      {
+        label: "Middle Class Jobs Plan (PDF)",
+        url: "https://www.gallego.senate.gov/wp-content/uploads/2026/10/Ruben-Gallegos-Middle-Class-Jobs-Plan.pdf",
+        kind: "text",
+      },
+      {
+        label: "Gallego press release",
+        url: "https://www.gallego.senate.gov/news/press-releases/gallego-unveils-sweeping-economic-agenda-to-restore-americas-middle-class/",
+        kind: "official",
+      },
+    ],
     themes: ["economic", "infrastructure", "rights"],
     oversight: "none",
     preemption: "silent",
@@ -1786,6 +2114,18 @@ export const proposals: Proposal[] = [
     year: "2025",
     introduced: "2025-09-29",
     instrument: "state-law",
+    sources: [
+      {
+        label: "Chaptered bill text",
+        url: "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+        kind: "text",
+      },
+      {
+        label: "Governor's signing release",
+        url: "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "disclosure",
     preemption: "not-applicable",
@@ -1847,6 +2187,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-09-18",
     instrument: "executive-order",
+    sources: [
+      {
+        label: "Signed Executive Order N-9-26 (PDF)",
+        url: "https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf",
+        kind: "text",
+      },
+      {
+        label: "Governor's press release",
+        url: "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "opposes",
@@ -1913,6 +2265,13 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-11-18",
     instrument: "framework",
+    sources: [
+      {
+        label: "GovOps report, AI Safety in 2026 and Beyond (PDF)",
+        url: "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+        kind: "text",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "opposes",
@@ -1983,6 +2342,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-07",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (as introduced)",
+        url: "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+        kind: "text",
+      },
+      {
+        label: "Attorney General Bonta release on the AI bills he sponsors",
+        url: "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "not-applicable",
@@ -2055,6 +2426,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-07",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (as introduced)",
+        url: "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27",
+        kind: "text",
+      },
+      {
+        label: "Attorney General Bonta release on the AI bills he sponsors",
+        url: "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+        kind: "official",
+      },
+      {
+        label: "Palo Alto Online: Becker announces bill",
+        url: "https://paloaltoonline.com/technology/2026/12/07/menlo-park-lawmaker-announces-bill-to-slow-development-of-self-improving-ai",
+        kind: "reporting",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "not-applicable",
@@ -2127,6 +2515,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-07-06",
     instrument: "state-law",
+    sources: [
+      {
+        label: "Public Act 104-0538 (PDF)",
+        url: "https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf",
+        kind: "text",
+      },
+      {
+        label: "SB 315 bill status",
+        url: "https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&SessionID=114",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "not-applicable",
@@ -2192,6 +2592,23 @@ export const proposals: Proposal[] = [
     year: "2025",
     introduced: "2025-12-19",
     instrument: "state-law",
+    sources: [
+      {
+        label: "RAISE Act as signed (S6953B, Ch. 699 of 2025)",
+        url: "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B",
+        kind: "text",
+      },
+      {
+        label: "Chapter amendment, signed Mar 27, 2026 (S8828, PDF)",
+        url: "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+        kind: "text",
+      },
+      {
+        label: "Governor Hochul's signing release",
+        url: "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "disclosure",
     preemption: "not-applicable",
@@ -2252,6 +2669,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-08-18",
     instrument: "executive-order",
+    sources: [
+      {
+        label: "Signed Executive Order 2026-05 (PDF)",
+        url: "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/eo/2026-05.pdf",
+        kind: "text",
+      },
+      {
+        label: "Governor's press release",
+        url: "https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-signs-executive-order-on-data-center-developmen",
+        kind: "official",
+      },
+    ],
     themes: ["infrastructure"],
     oversight: "none",
     preemption: "not-applicable",
@@ -2327,6 +2756,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-08-03",
     instrument: "executive-order",
+    sources: [
+      {
+        label: "Directive letter to PUCT and ERCOT (PDF)",
+        url: "https://gov.texas.gov/uploads/files/press/Thomas_Gleeson_Pablo_Vegas_Data_Centers_Directive_Letter_to_PUCT_ERCOT_August_2026_.pdf",
+        kind: "text",
+      },
+      {
+        label: "Governor's press release",
+        url: "https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit",
+        kind: "official",
+      },
+    ],
     themes: ["infrastructure"],
     oversight: "none",
     preemption: "not-applicable",
@@ -2396,6 +2837,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-06-04",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Discussion draft text (PDF)",
+        url: "https://trahan.house.gov/uploadedfiles/the_great_american_ai_act_discussion_draft.pdf",
+        kind: "text",
+      },
+      {
+        label: "Section-by-section (PDF)",
+        url: "https://trahan.house.gov/uploadedfiles/gaaia_discussion_draft_section-by-section.pdf",
+        kind: "official",
+      },
+      {
+        label: "Trahan press release",
+        url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3783",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic"],
     oversight: "verification",
     preemption: "seeks",
@@ -2463,6 +2921,28 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-07-23",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 9925, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm",
+        kind: "text",
+      },
+      {
+        label: "FRONTIER Act 2.0 discussion draft (Dec 16, 2026, PDF)",
+        url: "https://trahan.house.gov/uploadedfiles/frontier_2.0.pdf",
+        kind: "text",
+      },
+      {
+        label: "FRONTIER Act 2.0 section-by-section (PDF)",
+        url: "https://trahan.house.gov/uploadedfiles/frontier_act_2.0_section-by-section_12.16.2026.pdf",
+        kind: "official",
+      },
+      {
+        label: "Obernolte–Trahan press release (July 2026)",
+        url: "https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "seeks",
@@ -2644,6 +3124,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-11-19",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Discussion draft text (PDF)",
+        url: "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        kind: "text",
+      },
+      {
+        label: "Press release on the draft text (Dec 2, 2026)",
+        url: "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+        kind: "official",
+      },
+      {
+        label: "Outline (Nov 19, 2026, PDF)",
+        url: "https://beyer.house.gov/UploadedFiles/SAFE_AI_Act_Outline.pdf",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "opposes",
@@ -2724,6 +3221,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-11-24",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 11157, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/html/BILLS-119hr11157ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Gottheimer press release",
+        url: "https://gottheimer.house.gov/posts/release-gottheimer-introduces-bipartisan-federal-legislation-to-make-ai-development-safer-and-more-transparent",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "verification",
     preemption: "silent",
@@ -2794,6 +3303,28 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-16",
     instrument: "bill",
+    sources: [
+      {
+        label: "Independent AI Examiner Act text (PDF)",
+        url: "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+        kind: "text",
+      },
+      {
+        label: "AI Risk Assessment and Safety Act text (PDF)",
+        url: "https://www.kelly.senate.gov/wp-content/uploads/2026/12/AI-Risk-Assessment-and-Safety-Act.pdf",
+        kind: "text",
+      },
+      {
+        label: "Defense AI Accountability Act text (PDF)",
+        url: "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Defense-AI-Accountability-Act.pdf",
+        kind: "text",
+      },
+      {
+        label: "Kelly press release",
+        url: "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "silent",
@@ -2872,6 +3403,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-14",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (S. 5953, introduced, PDF)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119s5953is/pdf/BILLS-119s5953is.pdf",
+        kind: "text",
+      },
+      {
+        label: "Banks press release",
+        url: "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "silent",
@@ -2942,6 +3485,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-07-23",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 9917, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Lieu–Moran press release",
+        url: "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "intervention",
     preemption: "silent",
@@ -3008,6 +3563,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-12-09",
     instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 11301, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Gottheimer–Moolenaar press release",
+        url: "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "liability",
     preemption: "silent",
@@ -3079,6 +3646,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-01",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Hawley press release (Oct 1, 2026)",
+        url: "https://www.hawley.senate.gov/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act/",
+        kind: "official",
+      },
+      {
+        label: "Nextgov coverage",
+        url: "https://www.nextgov.com/artificial-intelligence/2026/10/ai-firms-should-be-held-liable-their-models-actions-lawmakers-say/416374/",
+        kind: "reporting",
+      },
+    ],
     themes: ["frontier-safety"],
     oversight: "liability",
     preemption: "silent",
@@ -3140,6 +3719,23 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-07",
     instrument: "draft-bill",
+    sources: [
+      {
+        label: "Discussion draft text (PDF)",
+        url: "https://trahan.house.gov/uploadedfiles/claim_act_final.pdf",
+        kind: "text",
+      },
+      {
+        label: "Press release on the discussion draft (Oct 7, 2026)",
+        url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3861",
+        kind: "official",
+      },
+      {
+        label: "Press release on bicameral introduction (Dec 9, 2026)",
+        url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "rights"],
     oversight: "liability",
     preemption: "opposes",
@@ -3203,6 +3799,18 @@ export const proposals: Proposal[] = [
     year: "2026",
     introduced: "2026-10-01",
     instrument: "framework",
+    sources: [
+      {
+        label: "National AI Charter Act framework (PDF)",
+        url: "https://jayapal.house.gov/wp-content/uploads/2026/10/FINAL-National-AI-Charter-Act-Framework.pdf",
+        kind: "text",
+      },
+      {
+        label: "Jayapal press release",
+        url: "https://jayapal.house.gov/2026/10/01/jayapal-introduces-legislative-framework-establishing-national-charter-system-to-rein-in-ai/",
+        kind: "official",
+      },
+    ],
     themes: ["frontier-safety", "economic", "child-safety", "rights"],
     oversight: "intervention",
     preemption: "opposes",

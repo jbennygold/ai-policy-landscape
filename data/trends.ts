@@ -173,6 +173,11 @@ export function assertTrendData(list: Proposal[], today = new Date()): void {
       throw new Error(`${p.slug}: day out of range in ${p.introduced}`);
     if (monthValue(p.introduced) > todayValue)
       throw new Error(`${p.slug}: introduced date ${p.introduced} is in the future`);
+    if (p.sources.length === 0)
+      throw new Error(`${p.slug}: needs at least one source`);
+    for (const s of p.sources)
+      if (!s.url.startsWith("https://"))
+        throw new Error(`${p.slug}: source URL must be https: ${s.url}`);
     if (p.themes.length === 0)
       throw new Error(`${p.slug}: needs at least one theme`);
     if (new Set(p.themes).size !== p.themes.length)
