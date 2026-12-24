@@ -11,6 +11,12 @@ These override any request to add or update content quickly.
 - A proposal's citations go in its `sources` array in `data/proposals.ts`: `text` for legislative or full text, `official` for the sponsor's own pages, `reporting` for press. Prefer them in that order.
 - Claims in other data files (`rsi.ts`, `verification.ts`, `compare.ts`, `open-weights.ts` and so on) must be supported by a source listed on that proposal. Add the source if it's missing.
 - Open the source and check the number, date and bill status against it. Don't fill these in from memory.
+- If only press reports describe a proposal, say so in the entry. Don't present reported details as confirmed text.
+
+## Analysis
+
+- Be even-handed. Hold proposals from every party, company and group to the same standard, with real strengths and weaknesses for each.
+- Keep three things distinct: what the text says, what its sponsors claim, and our own analysis.
 
 ## Run
 
@@ -25,7 +31,7 @@ There is no test suite. Before calling a change done:
 
 1. `npm run build`. It type-checks, prerenders every page, and runs `assertTrendData` (`data/trends.ts`), which fails on bad or future dates, missing or non-https sources, and mismatched themes and oversight levels.
 2. Open each page you affected in `npm run dev`, at desktop and phone width.
-3. For content changes, list each new or changed claim next to the source URL that supports it. The build only checks that a proposal has a source, not that the source backs the claim.
+3. For content changes, finish with a table of each new or changed claim, the source URL that supports it, and whether you opened that source. List anything you couldn't verify below it. The build only checks that a proposal has a source, not that the source backs the claim.
 
 Quick type check only: `npx tsc --noEmit`
 
