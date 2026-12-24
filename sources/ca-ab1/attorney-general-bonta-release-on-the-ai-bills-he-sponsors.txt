@@ -1,0 +1,44 @@
+Proposal: ca-ab1
+Document: Attorney General Bonta release on the AI bills he sponsors
+Kind: official
+Source: https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+Retrieved: 2026-12-23
+
+---
+
+Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health | State of California - Department of Justice - Office of the Attorney General
+ Skip to main content
+
+Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health
+
+- Press Release
+
+- Attorney General Bonta Sponsors AI Bills Urgently Needed to …
+
+Monday, December 7, 2026
+
+Contact: (916) 210-6000, agpressoffice@doj.ca.gov
+
+“The rapidly evolving nature of AI technology demands flexibility, urgency, and responsiveness — California is ready to meet the moment.”
+
+SACRAMENTO — California Attorney General Rob Bonta today announced sponsoring an initial package of bills this legislative session that will strengthen the regulatory framework surrounding AI and the enforcement authority of the California Department of Justice (DOJ). Today’s efforts build on California's existing laws addressing frontier AI models and children's AI safety, like SB 53 and SB 1119, and reflect an important next step towards a comprehensive regulatory framework to protect California's people, critical infrastructure, and economy against threats posed by AI. Attorney General Bonta will also work to support additional legislative efforts beyond those being announced today to advance these goals.
+
+“The rapidly evolving nature of AI technology demands flexibility, urgency, and responsiveness — California is ready to meet the moment. Today, I announce my support for legislation that will allow California to meet evolving AI in this critical moment,” said Attorney General Rob Bonta. “We must continue to harness the benefits of AI while also taking further steps to protect our residents from the full spectrum of risks associated with AI, including the risk rapidly designed tech will hurt our kids, harm our economy, threaten our privacy, or throw our communities into chaos. California has been a leader in both innovation and the responsible regulation of emerging technologies, and our continued leadership in adopting state-level protections is essential.”
+
+AB 1 would build on California's first in the country frontier AI model law (SB 53), expanding on its reporting and transparency requirements, mandating independent oversight and disclosure of safety incidents, and empowering the California Governor's Office of Emergency Services (CalOES) to take action if a model threatens the public.
+
+“Day in and day out we hear the escalating reports of breaches, hacking attacks, and system vulnerabilities,” said Assemblymember Rebecca Bauer-Kahan (D-Orinda). “We cannot ignore the risks frontier AI poses to our communities and our critical infrastructure. The pace of AI development is accelerating, and its capabilities have exceeded our ability to keep Californians safe. But that is a choice, and one we can no longer aﬀord to make. The message to all Californians today is that we are stepping up to do what the Federal Government has failed to do: slow down the pace of acceleration and take steps to ensure that the AI systems being built do not create risks to you, the people. We believe Californians deserve no less. AB 1 will do what leading technology companies, to this point, have refused to do. AB 1 will require that their technology is safe, tested, monitored and able to be contained.”
+
+AB 24 will hold developers legally accountable for actions taken by their models and agents by ensuring that in enforcement actions brought by the Attorney General, AI companies cannot pass on the blame to AI agents for violating the law. Specifically, this bill would establish that in any civil action brought by the Attorney General, any action taken by an artificial intelligence model or agent shall be deemed to be the intentional act of the developer or developers of that AI model or agent. This bill encourages careful vetting of AI products before they are deployed and ensures that there is a legal entity held to account if AI is shown to violate California law in enforcement cases brought by the Attorney General.
+
+“AI models and agents aren’t ‘acting autonomously’ when they take harmful actions – they’re being developed, released, and used without sufficient safety measures,” said Assemblymember Maggy Krell (D-Sacramento). “This bill protects people from the harms of AI products that haven’t been carefully vetted by developers. It holds AI developers accountable in civil enforcement actions, and it strengthens the incentives for developers to deploy their products responsibly.”
+
+AB 11 will enhance the privacy rights of all Californians, and in doing so stop AI companies from buying sensitive personal information and using it to train their AI models. This bill would amend the California Consumer Privacy Act to prohibit a business, service provider, or contractor from selling or sharing the sensitive personal information of a consumer to a third party. This includes consumers’ most personal info, such as social security number, financial account information, precise geo-location, racial or ethnic origin, religious or philosophical beliefs, genetic data, biometric information, health information, sexual orientation or citizenship and immigration status.
+
+“Californians should not have to worry that their sensitive personal information is being exploited for use without their knowledge and sold to the highest bidder,” said Assemblymember Christopher M. Ward (D-San Diego). “From precise location data to deeply personal information, AB 11 draws a clear line—it puts the safety and privacy of everyday Californians first.”
+
+SB 27 will protect our state and its economy by authorizing CalOES to pace new AI development when capabilities outrun developers’ ability to manage risk. The bill also includes important reporting and transparency provisions.
+
+“The race to develop increasingly powerful AI systems is far outpacing essential safeguards,” said Senator Josh Becker (D-Menlo Park). “The Keeping Human Control of AI Act establishes transparency, accountability, and a mechanism to pace AI development when capabilities outpace safety. We will not win the AI race if we create a system we can neither understand nor control. California must lead in ensuring that humans remain in control of AI — not the other way around.”
+
+# # #

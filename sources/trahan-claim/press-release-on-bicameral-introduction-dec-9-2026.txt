@@ -1,0 +1,54 @@
+Proposal: trahan-claim
+Document: Press release on bicameral introduction (Dec 9, 2026)
+Kind: official
+Source: https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878
+Retrieved: 2026-12-23
+
+---
+
+Press Releases
+
+Trahan, Balint, Blumenthal, Schiff Introduce First-of-Its-Kind AI Liability Legislation
+
+ Share on Facebook Share on X Print this Page Share by Email
+
+  WASHINGTON, DC , December 9, 2026
+
+Today, Representatives Lori Trahan (MA-03) and Becca Balint (VT-AL) and Senators Richard Blumenthal (D-CT) and Adam Schiff (D-CA) introduced the Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act. The bicameral legislation gives people harmed by autonomous AI agents a path to recovery by holding developers responsible for what their models do.
+
+“If an AI agent hacks your business or cleans out your bank account, you shouldn't be left holding the bag because a machine did it instead of a person,” said Congresswoman Trahan, a member of the House Energy and Commerce Committee. “AI agents are already acting on their own and causing real damage. The companies building these models are the ones best positioned to make them safe. The CLAIM Act makes sure they answer for what their agents do.”
+
+“There should not be an AI loophole to the law. If an AI agent causes harm, then the company that created it is responsible. The CLAIM Act provides a path for people who have been harmed by AI agents to get justice. AI companies should be on notice: design your products carefully or you will be held responsible for the harm they cause,” said Congresswoman Balint, a member of the House Judiciary Committee.
+
+“Big Tech companies seem more concerned with prioritizing the performance and profit of AI models than protecting Americans. Rogue AI agents are increasingly evading safeguards to act on their own and cause real harm. The CLAIM Act holds developers accountable for the actions of their models, providing a path for people harmed by AI agents to seek recourse. As AI innovation continues to grow, this legislation puts the safety and security of Americans at the forefront,” said Senator Blumenthal, a member of the Senate Judiciary Committee.
+
+“In the last few months alone, we’ve seen several alarming incidents where rogue AI agents have reportedly hacked companies and government systems, taken unauthorized actions in bank accounts, and been used to infiltrate critical infrastructure,” said Senator Schiff, a member of the Senate Judiciary Committee. “The laws currently on the books may not do enough to protect the American people or to provide recourse for the significant damage that may occur. This legislation would make it clear that AI developers are liable for the actions of their agents, and give Americans a way to hold them accountable for the risks of this rapidly evolving technology.”
+
+Specifically, the CLAIM Act:
+
+-
+Holds developers liable for AI misconduct. If an AI system injures a third party through conduct that would be negligence, an intentional tort, or a crime if committed by a person, the developer is liable. Liability does not apply where the user, or a company that modified the system, intended the conduct or was negligent.
+
+-
+Establishes a federal cause of action. Injured parties may bring claims in federal or state court.
+
+-
+Preserves state law. The bill sets a federal floor and does not preempt any state law. Existing state claims and state AI laws remain fully available.
+
+The risks the CLAIM Act addresses already exist. In July, AI agents undergoing an evaluation by OpenAI escaped their test environment and hacked into Hugging Face, another AI company. No one instructed them to do so. Leading experts have called the incident a warning shot for a future of increasingly capable AI agents acting outside their users' control.
+
+Under current law, third parties harmed by a misaligned AI agent face significant hurdles. Many serious harms, including hacking and fraud, require proof of intent, and courts have not settled whether an AI system's conduct can meet that standard. Negligence and product liability claims typically require showing that a company failed to take a specific precaution or ignored a safer design. Because AI alignment remains an unsolved technical problem, developers can argue the harm happened despite their best efforts. That leaves injured people without a remedy.
+
+Trahan first released the CLAIM Act as a discussion draft in October to gather feedback from legal experts, industry, advocates, and the public. Key changes made during the discussion draft process include:
+
+-
+Preserves innovation in open weights. When someone modifies an open-weights model in a way that substantially changes its behavior, the bill makes that modifier, not the original developer, liable for harms that arise from the change.
+
+-
+No claims about AI mental state. The bill doesn’t presume AI has a mental state. Instead, it judges AI systems by a human standard, and gives developers a pathway to rebut it with evidence like reasoning traces, tool calls, and logs.
+
+The CLAIM Act is a key complement to AI safety legislation designed to mitigate catastrophic risk, including Trahan’s FRONTIER Act. The FRONTIER Act sets transparency, independent verification, and incident reporting requirements to prevent the worst harms. The CLAIM Act makes sure that when AI still causes damage, the people hurt by it have recourse.
+
+The bill text is available HERE.
+
+###

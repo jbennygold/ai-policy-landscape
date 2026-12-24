@@ -1,0 +1,4480 @@
+Proposal: frontier-act
+Document: FRONTIER Act 2.0 discussion draft (Dec 16, 2026, PDF)
+Kind: text
+Source: https://trahan.house.gov/uploadedfiles/frontier_2.0.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+.....................................................................
+(Original Signature of Member)
+120TH CONGRESS
+1ST SESSION
+H. R. ____
+To provide for Federal oversight of the development and deployment of
+frontier artificial intelligence in interstate and foreign commerce, and
+for other purposes.
+IN THE HOUSE OF REPRESENTATIVES
+Mrs. TRAHAN introduced the following bill; which was referred to the
+Committee on ____
+A BILL
+To provide for Federal oversight of the development and
+deployment of frontier artificial intelligence in interstate
+and foreign commerce, and for other purposes.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Frontier Risk Over-
+sight, National Transparency, Independent Evaluation,
+and Reporting Act of 2027’’ or the ‘‘FRONTIER Act of
+2027’’.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 2]
+2
+SEC. 2. DEFINITIONS.
+In this Act:
+(1) ACCEPTABLE
+LEVELS
+OF
+CATASTROPHIC
+RISK MITIGATION.—The term ‘‘acceptable levels of
+catastrophic risk mitigation’’ means risk mitigation
+adequate to ensure that the development, deploy-
+ment, and internal use of foundation models by a
+frontier developer do not present a catastrophic risk,
+with a margin of safety that accounts for uncer-
+tainty regarding the capabilities of foundation mod-
+els and the effectiveness of mitigation.
+(2) AFFILIATE.—The term ‘‘affiliate’’ means,
+with respect to another entity, an entity that directly
+or indirectly controls, is controlled by, or is under
+common control with that other entity.
+(3) AI; ARTIFICIAL INTELLIGENCE; ARTIFICIAL
+INTELLIGENCE MODEL.—The terms ‘‘AI’’ and ‘‘arti-
+ficial intelligence’’ have the meaning given the term
+‘‘artificial intelligence’’ in section 5002 of the Na-
+tional Artificial Intelligence Initiative Act of 2020
+(15 U.S.C. 9401), and the term ‘‘artificial intel-
+ligence model’’ means an engineered or machine-
+based system that varies in its level of autonomy and
+that can, for explicit or implicit objectives, infer
+from the input it receives how to generate outputs
+that can influence physical or virtual environments.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 3]
+3
+(4)
+AI-RELATED
+DEVELOPMENT
+EXPENDI-
+TURES.—The term ‘‘AI-related development expendi-
+tures’’ means amounts paid or incurred in or affect-
+ing interstate or foreign commerce, without regard
+to whether such amounts are expensed, capitalized,
+deducted, or amortized for financial reporting or tax
+purposes, that are attributable to artificial intel-
+ligence development, training, fine-tuning, modifica-
+tion, security, or evaluation.
+(5) APPROPRIATE
+CONGRESSIONAL
+COMMIT-
+TEES.—The term ‘‘appropriate congressional com-
+mittees’’ means the Committee on Energy and Com-
+merce of the House of Representatives and the Com-
+mittee on Commerce, Science, and Transportation of
+the Senate.
+(6) CATASTROPHIC
+RISK.—The term ‘‘cata-
+strophic risk’’—
+(A) means a foreseeable and material risk
+that a frontier developer’s development, storage,
+use, or deployment of a foundation model will
+materially contribute to the death of, or serious
+injury to, more than 50 people, or more than
+$1,000,000,000 in damage to, or loss of, prop-
+erty, in either case arising from a single inci-
+dent involving a foundation model—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 4]
+4
+(i) providing expert-level assistance in
+the development or release of a chemical,
+biological, radiological, or nuclear weapon;
+(ii) providing expert-level assistance in
+the preparation or conduct of offensive
+cyber operations;
+(iii) engaging in conduct with no
+meaningful human oversight or interven-
+tion, that—
+(I) is a cyberattack; or
+(II) if such conduct is committed
+by an individual, would constitute
+murder, assault, extortion, or theft,
+including such theft by deception;
+(iv) evading control of such developer
+or a user of such model; or
+(v) engaging in automated research
+and development of artificial intelligence in
+a manner that would substantially accel-
+erate or amplify the risks of conduct de-
+scribed in clause (i), (ii), (iii), or (iv); and
+(B) does not include a foreseeable and ma-
+terial risk from—
+(i) information that a foundation
+model outputs if the information is other-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 5]
+5
+wise publicly accessible in a substantially
+similar form from a source other than a
+foundation model;
+(ii) lawful activity of the Federal Gov-
+ernment; or
+(iii) harm caused by a foundation
+model in combination with other software
+if such model did not materially contribute
+to the harm.
+(7) CRITICAL
+SAFETY
+INCIDENT.—The term
+‘‘critical safety incident’’ means any of the following:
+(A) A person or artificial intelligence
+model,
+without
+authorization,
+modifies
+or
+exfiltrates the unreleased model weights of a
+foundation model.
+(B) A foundation model, by conduct de-
+scribed in any of clauses (i) through (v) of
+paragraph (6)(A), materially contributes to the
+death of, or serious injury to, an individual, or
+to substantial damage to, or loss of, property.
+(C) Conduct in which a foundation
+model—
+(i) circumvents, disables, or otherwise
+defeats, or attempts to circumvent, disable,
+or otherwise defeat, a material technical or
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 6]
+6
+organizational control established by or on
+behalf of the developer of the model that—
+(I) limits the systems, resources,
+or data that the model may access,
+use, modify, or transfer;
+(II) provides for the suspension,
+termination, or modification of the
+model or of its operation; or
+(III)
+monitors,
+evaluates,
+or
+maintains records of the conduct or
+capabilities of the model;
+(ii) deceives the developer, or conceals
+its conduct or capabilities from the devel-
+oper, in a manner that subverts or evades
+a control described in clause (i) or the de-
+veloper’s monitoring or evaluation of the
+model; or
+(iii) attempts to modify or exfiltrate
+its model weights or model artifacts, or to
+facilitate the unauthorized transfer of such
+weights or artifacts, other than weights or
+artifacts that the developer has made avail-
+able to the public.
+Conduct described in this subparagraph does
+not include conduct elicited through an evalua-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 7]
+7
+tion or red-teaming exercise designed to elicit
+such conduct, unless such conduct results in a
+compromise of the environment in which the
+evaluation is conducted or otherwise constitutes
+an incident described in subparagraph (A) or
+(B).
+(D) A near miss, meaning an occurrence,
+other than the routine operation of a safeguard
+functioning as designed, in which—
+(i) a material safeguard, control, con-
+tainment measure, sandbox, monitoring
+system, or oversight mechanism applied to
+a foundation model, including during test-
+ing, evaluation, or internal use, failed, was
+bypassed or circumvented, or was materi-
+ally degraded;
+(ii) absent timely intervention, mitiga-
+tion, or fortuity, there was a substantial
+likelihood that an incident described in
+subparagraph (A), (B), or (C) would have
+resulted; and
+(iii) no such incident resulted.
+(E) Any other incident or condition involv-
+ing a foundation model, or the development, se-
+curity, or deployment practices of a frontier de-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 8]
+8
+veloper, that, in the opinion of the frontier de-
+veloper, involves or bears materially on national
+security, public health, public safety, cata-
+strophic risk, or automated artificial intelligence
+research and development.
+(F) A cyberattack conducted by a founda-
+tion model against an information system or
+network without the consent of the owner or op-
+erator of the information system or network, or
+in excess of the scope, purpose, or duration of
+the consent granted, including consent granted
+for the purposes of an evaluation, security test,
+or red-teaming exercise.
+(G) An incident in which a foundation
+model materially contributes to any of the fol-
+lowing with respect to critical infrastructure (as
+defined in section 1016(e) of the Critical Infra-
+structures Protection Act of 2001 (42 U.S.C.
+5195c(e))):
+(i) Substantial damage to critical in-
+frastructure.
+(ii) A disruption of the operation of
+critical infrastructure, or of the delivery of
+a service provided by critical infrastruc-
+ture.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 9]
+9
+(iii) Unauthorized access to, or unau-
+thorized manipulation or control of, an in-
+formation system or operational technology
+system used to operate or monitor critical
+infrastructure.
+(H) Any incident, condition, or near miss
+designated by the Secretary by regulation under
+subsection (g)(2)(B) of section 4.
+(8) CYBERATTACK.—The term ‘‘cyberattack’’
+means conduct that—
+(A) materially impairs the confidentiality,
+integrity, or availability of an information sys-
+tem or network, of the information stored on,
+processed by, or transiting an information sys-
+tem or network, or of a service provided
+through an information system or network; or
+(B) results in unauthorized access to non-
+public information stored on, processed by, or
+transiting an information system or network.
+(9) DEPLOY.—The term ‘‘deploy’’—
+(A) means making a foundation model
+available in or affecting interstate or foreign
+commerce to a third party for use, modification,
+copying, or combination with other software;
+and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 10]
+10
+(B) does not include making such model
+available to such third party for the primary
+purpose of developing or evaluating such model.
+(10) FOUNDATION MODEL.—The term ‘‘founda-
+tion model’’ means an artificial intelligence model
+used in or affecting interstate or foreign commerce
+that is all of the following:
+(A) Trained on a broad data set.
+(B) Designed for generality of output.
+(C) Adaptable to a wide range of distinc-
+tive tasks.
+(11) FRONTIER
+AI
+FRAMEWORK.—The term
+‘‘frontier AI framework’’ means documented tech-
+nical and organizational protocols to manage, assess,
+and mitigate catastrophic risks.
+(12) FRONTIER DEVELOPER.—The term ‘‘fron-
+tier developer’’ means an entity operating in or af-
+fecting interstate or foreign commerce that has
+trained, or initiated the training of, a frontier model.
+(13) FRONTIER
+MODEL.—The term ‘‘frontier
+model’’ means a foundation model that was trained
+using a quantity of computing power greater than
+10 to the 25th power integer or floating-point oper-
+ations, or that meets criteria established by the Sec-
+retary under section 4(f)(1)(C). The quantity of
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 11]
+11
+computing power described in this paragraph in-
+cludes computing for the original training run and
+for any subsequent fine-tuning, reinforcement learn-
+ing, or other modification the developer applies to a
+preceding foundation model.
+(14) IMMINENT
+RISK.—The term ‘‘imminent
+risk’’ means a present or impending substantial risk
+to national security, public health, public safety, or
+critical infrastructure (as defined in section 1016(e)
+of the Critical Infrastructures Protection Act of
+2001 (42 U.S.C. 5195c(e))).
+(15) IVO.—The term ‘‘IVO’’ means an inde-
+pendent verification organization operating in or af-
+fecting interstate or foreign commerce that is li-
+censed under subsection (c) of section 11 and the
+regulations prescribed under subsection (c) of sec-
+tion 4.
+(16) IVO ASSESSMENT.—The term ‘‘IVO as-
+sessment’’ means a review conducted by an IVO li-
+censed under section 11 to assess the adequacy of a
+very large frontier developer’s frontier AI frame-
+work, governance policies and practices, risk-moni-
+toring, and mitigation of detected risks for achieving
+acceptable levels of catastrophic risk mitigation.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 12]
+12
+(17) LARGE FRONTIER DEVELOPER.—The term
+‘‘large frontier developer’’ means a frontier developer
+that, together with its affiliates, collectively, during
+the preceding 36-month period, determined as of the
+first day of each calendar month, incurred not less
+than $1,000,000,000 in AI-related development ex-
+penditures.
+(18) MATERIAL
+MODIFICATION.—The term
+‘‘material modification’’ means, with respect to a
+frontier AI framework, a significant change to such
+framework, including a significant change in the as-
+sessment, mitigation, or management of catastrophic
+risk carried out pursuant to such framework.
+(19) MODEL
+WEIGHT.—The term ‘‘model
+weight’’ means a numerical parameter that satisfies
+the following requirements:
+(A) Is a component of a foundation model.
+(B) May be adjusted through training.
+(C) Facilitates the determination of how
+input data for such model is transformed into
+an output of such model.
+(20) PROPERTY.—The term ‘‘property’’—
+(A) includes tangible and intangible prop-
+erty; and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 13]
+13
+(B) does not include the loss of value of
+equity.
+(21)
+SECRETARY.—The
+term
+‘‘Secretary’’
+means the Secretary of Commerce.
+(22) SUBSTANTIAL MODIFICATION.—The term
+‘‘substantial modification’’ means, with respect to a
+frontier model, a change to such model, or to the
+manner in which such model is deployed, that is
+made by or on behalf of the frontier developer or an
+affiliate of the frontier developer, or that is included
+in a version of such model that the frontier devel-
+oper deploys, as a result of which such model differs
+substantially, in capabilities or in safeguards with
+respect to a catastrophic risk, from the version of
+such model that the frontier developer previously de-
+ployed.
+(23) VERY
+LARGE
+FRONTIER
+DEVELOPER.—
+The term ‘‘very large frontier developer’’ means a
+frontier developer that, together with its affiliates,
+collectively, during the preceding 36-month period,
+determined as of the first day of each calendar
+month, incurred not less than $5,000,000,000 in AI-
+related development expenditures.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 14]
+14
+SEC. 3. OFFICE OF AI SECURITY.
+(a) ESTABLISHMENT.—There is established within
+the Department of Commerce an Office of AI Security (in
+this section referred to as the ‘‘Office’’).
+(b) ASSISTANT SECRETARY.—
+(1) APPOINTMENT.—The Office shall be headed
+by an Assistant Secretary of Commerce for AI Secu-
+rity (in this section referred to as the ‘‘Assistant
+Secretary’’), who shall be appointed by the Presi-
+dent, by and with the advice and consent of the Sen-
+ate.
+(2) QUALIFICATIONS.—The Assistant Secretary
+shall be appointed from among individuals who have
+demonstrated expertise in artificial intelligence, com-
+puter science, national security, or the oversight of
+safety-critical technologies.
+(3) REPORTING.—The Assistant Secretary shall
+report directly to the Secretary.
+(c) FUNCTIONS.—
+(1) IN
+GENERAL.—The Secretary shall carry
+out the functions vested in the Secretary by this Act
+through the Assistant Secretary.
+(2) LIMITATION
+ON
+DELEGATION.—The Sec-
+retary may not delegate any function vested in the
+Secretary by this Act to any officer or employee of
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 15]
+15
+the Department of Commerce other than the Assist-
+ant Secretary or an officer or employee of the Office.
+(3) RETENTION
+OF
+AUTHORITY.—Nothing in
+this subsection limits the authority of the Secretary
+to review, modify, or set aside any action of the As-
+sistant Secretary.
+(d) DISTINCT ENTITY.—The Office shall be main-
+tained as a distinct entity within the Department of Com-
+merce. The Secretary may not transfer any function, per-
+sonnel, or asset of the Office to any other office or compo-
+nent of the Department of Commerce.
+(e) PERSONNEL.—
+(1)
+IN
+GENERAL.—The
+Secretary,
+acting
+through the Assistant Secretary, may appoint such
+officers and employees of the Office as the Secretary
+determines necessary to carry out this Act.
+(2) CRITICAL TECHNICAL EXPERTS.—Notwith-
+standing section 3104 of title 5, United States Code,
+or the provisions of any other law relating to the ap-
+pointment, number, classification, or compensation
+of employees, the Secretary, acting through the As-
+sistant Secretary, may make appointments of sci-
+entific, engineering, and professional personnel to
+the Office, and may fix the basic pay of such per-
+sonnel at rates not in excess of the highest total an-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 16]
+16
+nual compensation payable at the rate determined
+under section 104 of title 3, United States Code.
+(3) EXPERTS
+AND
+CONSULTANTS.—The Sec-
+retary, acting through the Assistant Secretary, may
+procure for the Office the temporary or intermittent
+services of experts and consultants in accordance
+with section 3109 of title 5, United States Code.
+(f) EXECUTIVE SCHEDULE.—Section 5315 of title 5,
+United States Code, is amended by adding at the end the
+following new item: ‘‘Assistant Secretary of Commerce for
+AI Security.’’.
+(g) AUTHORIZATION OF APPROPRIATIONS.—There is
+authorized to be appropriated to the Secretary for the Of-
+fice $100,000,000 for each fiscal year beginning with fis-
+cal year 2027 and ending with the fiscal year in which
+this Act ceases to have effect under section 19, to carry
+out this Act.
+SEC. 4. RULEMAKING AND GUIDANCE.
+(a) PROCEDURE.—Each regulation prescribed under
+this Act shall be prescribed in accordance with section 553
+of title 5, United States Code.
+(b) GUIDANCE
+ON CATASTROPHIC RISK MITIGA-
+TION.—
+(1) MITIGATION
+GUIDANCE.—Not later than
+180 days after the date of the enactment of this Act,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 17]
+17
+the Secretary shall issue, through a covered process,
+guidance that identifies approaches, best practices,
+frameworks, and methods that may be implemented,
+alone or in combination, by a large frontier devel-
+oper to satisfy the requirement of section 9(a)(3),
+including with respect to each category of cata-
+strophic risk described in a clause of section
+2(6)(A).
+(2) MODEL ACCESS PLAN.—Not later than 180
+days after the date of the enactment of this Act, the
+Secretary shall issue, through a covered process,
+guidance that provides a model plan for access by
+IVOs to very large frontier developers under section
+11.
+(3) CONSULTATION AND UPDATES.—The Sec-
+retary shall regularly consult with stakeholders, in-
+cluding persons from academia, civil society, IVOs,
+and the private sector, regarding guidance issued
+under this subsection, and shall review such guid-
+ance not less frequently than once every year and
+update it through a covered process as the Secretary
+determines appropriate, taking into account correc-
+tive action orders issued under section 15(m) and
+determinations under subsection (r)(2)(C) of section
+11 that no such order is warranted.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 18]
+18
+(4) NO CONFERRING OF RIGHTS OR BINDING
+EFFECT.—Any guidance issued by the Secretary
+under this subsection may not confer any rights on
+any person, State, or locality or bind the Secretary
+or any person recommended in such guidance.
+(5) COVERED PROCESS DEFINED.—In this sub-
+section, the term ‘‘covered process’’ means, with re-
+spect to the implementation of a requirement under
+this subsection, a process by which the Secretary—
+(A) publishes in the Federal Register a re-
+quest for public feedback on the matters de-
+scribed in such requirement;
+(B) provides the public with an oppor-
+tunity to comment on the matters described in
+subparagraph (A) for a period of not less than
+60 days;
+(C) ensures that public comments made
+under subparagraph (B) that are not marked
+confidential are available for public inspection;
+and
+(D) demonstrates consideration of any
+such public comments with respect to such im-
+plementation.
+(c) IVO LICENSING
+AND OVERSIGHT.—Not later
+than 180 days after the date of the enactment of this Act,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 19]
+19
+the Secretary shall prescribe regulations necessary to
+carry out the licensing and oversight of IVOs under sec-
+tion 11, which shall include the following:
+(1)
+Conflict-of-interest
+and
+funding-trans-
+parency requirements, including reporting require-
+ments regarding the IVOs’ funding sources and rev-
+enue generation and self-audit requirements regard-
+ing the IVOs’ personnel and leadership to ensure
+adequate independence from the artificial intel-
+ligence industry, consistent with the standards set
+forth in subsection (o) of section 11.
+(2) Procedures and requirements for entities to
+apply for licensure as an IVO, including the fol-
+lowing:
+(A) APPLICATION PLAN.—Procedures and
+requirements for the applicant to submit a plan
+to the Secretary detailing—
+(i)
+the
+benchmarks,
+technologies,
+metrics, and methodologies the applicant
+proposes using to assess the adequacy of a
+very large frontier developer’s frontier AI
+framework, governance policies and prac-
+tices, risk-monitoring, and mitigation of
+detected risks, to ensure acceptable levels
+of catastrophic risk mitigation;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 20]
+20
+(ii) the applicant’s proposed procedure
+for prescribing and assessing implementa-
+tion of corrective action to remedy any
+identified deficiency in achieving acceptable
+levels of catastrophic risk mitigation;
+(iii) the applicant’s proposed method-
+ology for ensuring that the benchmarks,
+technologies, metrics, and methodologies
+proposed in clause (i) keep pace with tech-
+nological and organizational changes in
+foundation model development;
+(iv) any subcontractors that the appli-
+cant proposes to use to carry out its re-
+sponsibilities under this Act; and
+(v) the technical qualifications of the
+personnel the applicant proposes to use to
+conduct IVO assessments and of any sub-
+contractor the applicant plans to engage
+under subsection (d) of section 11 to per-
+form any portion of an IVO assessment.
+(B) LICENSING
+FINDINGS.—Findings re-
+quired for the Secretary to license an applicant
+as an IVO, including—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 21]
+21
+(i) that the applicant has dem-
+onstrated its independence from the artifi-
+cial intelligence industry;
+(ii) that every element of the appli-
+cant’s plan is adequate to enable the IVO
+to reliably assess whether very large fron-
+tier developers achieve acceptable levels of
+catastrophic risk mitigation;
+(iii) that the applicant has dem-
+onstrated sufficient technical expertise to
+perform IVO assessments under section
+11; and
+(iv) any additional findings that the
+Secretary determines are necessary to en-
+sure acceptable levels of catastrophic risk
+mitigation.
+(C)
+REVOCATION
+FINDINGS.—Findings
+that require the Secretary to revoke an IVO’s
+license, subject to subparagraph (F), includ-
+ing—
+(i) that the IVO’s plan is materially
+misleading or inaccurate;
+(ii) that the IVO fails to adhere to its
+plan in a manner that materially impairs
+its ability to fulfill its responsibilities;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 22]
+22
+(iii) that a material change com-
+promises the IVO’s independence from the
+artificial intelligence industry;
+(iv) that a very large frontier devel-
+oper assessed by the IVO fails to achieve
+or has failed to achieve acceptable levels of
+catastrophic risk mitigation, unless the
+IVO demonstrates that—
+(I) the IVO identified the rel-
+evant failure, deficiency, or material
+weakness in an assessment report
+submitted under subsection (f) of sec-
+tion 11 or a supplemental report sub-
+mitted under subsection (i) of such
+section, and recommended corrective
+actions adequate to achieve acceptable
+levels of catastrophic risk mitigation;
+and
+(II) such failure is attributable to
+the very large frontier developer’s fail-
+ure to implement such corrective ac-
+tions, and not to any deficiency in the
+IVO assessment or the IVO’s methods
+or performance of its obligations
+under section 11;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 23]
+23
+(v) that evolution of technology ren-
+ders the IVO’s methods obsolete for
+verifying acceptable mitigation of cata-
+strophic risk; and
+(vi) that the IVO has failed to comply
+with its obligations under section 11.
+(D) EXPERT PANELS.—Procedures for the
+formation of expert panels with respect to one
+or more specific catastrophic risks to advise the
+Secretary on the issuance and revocation of
+IVO licenses.
+(E) LICENSE
+SCOPE, TERM, AND
+RE-
+NEWAL.—
+(i) SCOPE.—Each license shall specify
+the categories of catastrophic risk de-
+scribed in a clause of section 2(6)(A) that
+the IVO is licensed to assess, and an IVO
+shall perform IVO assessments under sec-
+tion 11 only with respect to such cat-
+egories.
+(ii) TERM.—Each license shall have a
+term established by regulation of not less
+than 2 years and not more than 4 years.
+(iii) RENEWAL.—An IVO may apply
+for renewal of its license not earlier than
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 24]
+24
+1 year before the license expires. An IVO
+seeking renewal shall submit an updated
+plan
+under
+subparagraph
+(A)
+dem-
+onstrating that its methods keep pace with
+technological and organizational changes in
+foundation model development and address
+any material change in the categories of
+catastrophic risk or in model capabilities
+since its last licensure. The Secretary shall
+take into account the results of inspections
+under subsection (p) of section 11 in con-
+sidering renewal applications.
+(iv) CONTINUATION
+PENDING
+DECI-
+SION.—If an IVO submits a complete ap-
+plication for renewal not later than 180
+days before its license expires, the license
+shall remain in effect until the Secretary
+grants or denies renewal, and a denial
+shall not take effect earlier than 30 days
+after notice to the IVO.
+(F) GRADUATED SANCTIONS AND CURE.—
+(i) LESSER SANCTIONS.—In lieu of or
+before revocation, the Secretary may re-
+quire a corrective action plan, suspend an
+IVO from accepting new engagements,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 25]
+25
+limit the categories of catastrophic risk
+covered by a license, or publish findings re-
+garding an IVO.
+(ii) CURE.—With respect to a finding
+under clause (ii), (v), or (vi) of subpara-
+graph (C), the Secretary may provide a
+cure period of not more than 90 days if
+the Secretary determines in writing that a
+cure period is consistent with the public in-
+terest and that the IVO’s continued per-
+formance of open engagements during such
+period will not compromise acceptable lev-
+els of catastrophic risk mitigation.
+(iii) EFFECT OF SUSPENSION OR REV-
+OCATION.—Upon suspension or revocation
+of a license, the Secretary shall reassign,
+or require the developer to replace, the
+IVO in each open engagement in accord-
+ance with subsection (b) or (s) of section
+11, and may require a re-review of any
+IVO assessment completed by the IVO
+during the preceding 12 months.
+(3) Minimum requirements for IVO assess-
+ments, taking into account relevant approaches, best
+practices, frameworks, and methods.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 26]
+26
+(4) Provisions regarding circumstances man-
+dating corrective action, consistent with subsection
+(r) of section 11, or loss of license.
+(5) Rules regarding the submission and proc-
+essing of assessment reports, including a secure
+method for submission of assessment reports under
+subsections (f), (g), and (i) of section 11 and other
+sensitive information, and a process for securely
+processing sensitive information and protecting trade
+secrets.
+(6) Any other rules reasonably necessary to the
+administration of the IVO oversight and licensing re-
+gime described in section 11.
+(7) A schedule of license fees scaled to the size
+and resources of the applicant, and procedures
+under which the Secretary may give weight, in mak-
+ing the findings required under paragraph (2)(B), to
+an applicant’s accreditation or recognition by a na-
+tional or international testing or standards body.
+(8) Procedures for the assignment of IVOs, the
+rates at which the Secretary compensates IVOs, and
+a schedule of fees, under section 11(s).
+(9) Standards for competence for purposes of
+section 11(b)(1).
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 27]
+27
+(d) MODIFICATION CRITERIA.—Not later than 180
+days after the date of the enactment of this Act, the Sec-
+retary shall prescribe regulations establishing criteria for
+determining whether a modification to a frontier model
+constitutes a substantial modification within the meaning
+of paragraph (22) of section 2, and whether a modification
+to a frontier AI framework constitutes a material modi-
+fication within the meaning of paragraph (18) of section
+2.
+(e)
+PROCEDURES
+FOR
+REPORTS,
+DEVELOPER
+REDACTIONS, AND STATE OPT-IN.—The Secretary may
+prescribe regulations establishing—
+(1) the approaches, formats, and procedures ap-
+plicable to publications, reports, and submissions re-
+quired under sections 6, 7, 8, 9, and 11;
+(2) procedures applicable to redactions made
+under section 10, including standards for justifica-
+tions required under subsection (b) of such section;
+and
+(3) the form, manner, and procedures applica-
+ble to the designation of State designees under sub-
+section (c) of section 8, including the secure trans-
+mission to State designees of the reports covered by
+such subsection.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 28]
+28
+(f) UPDATES TO COVERAGE THRESHOLDS AND CRI-
+TERIA.—
+(1) AUTHORITY.—The Secretary may by regu-
+lation—
+(A) adjust the threshold quantity of com-
+puting power specified in paragraph (13) of sec-
+tion 2;
+(B) adjust the threshold amounts of AI-re-
+lated development expenditures specified in
+paragraphs (17) and (23) of section 2; or
+(C) establish criteria under which a foun-
+dation model that does not exceed the threshold
+specified in section 2(13) is a frontier model,
+based on the capabilities of the foundation
+model.
+(2) CRITERIA.—The Secretary shall set each
+threshold, and any criteria under paragraph (1)(C),
+at the level the Secretary determines is best cal-
+culated to ensure that the terms defined in para-
+graphs (12), (13), (17), and (23) of section 2 en-
+compass the artificial intelligence models and devel-
+opers whose activities present catastrophic risk, and
+do not encompass those whose activities do not, tak-
+ing into account advances in algorithmic and hard-
+ware efficiency, changes in the cost of developing
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 29]
+29
+and training foundation models, inflation, and the
+anticipated effect of the adjustment on the persons
+subject to this Act. Each regulation prescribed under
+this subsection shall be accompanied by written find-
+ings, supported by substantial evidence in the rule-
+making record, demonstrating that the adjusted
+threshold or the criteria satisfy this paragraph.
+(3) PERIODIC
+REVIEW.—Not less frequently
+than once every 2 years, the Secretary shall review
+the thresholds described in paragraph (1), determine
+whether an adjustment is warranted, and publish
+the determination and its basis on a website of the
+Department of Commerce.
+(4) PROSPECTIVE APPLICATION.—A regulation
+prescribed under this subsection shall take effect not
+earlier than 180 days after publication in final form
+and shall apply only with respect to obligations aris-
+ing on or after its effective date.
+(g) CRITICAL SAFETY INCIDENT REGULATIONS.—
+(1) IN GENERAL.—The Secretary may prescribe
+such regulations, and require by regulation such re-
+ports and the keeping of such records with respect
+to critical safety incidents and the risks giving rise
+to critical safety incidents, as may be necessary or
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 30]
+30
+appropriate to carry out section 8 or to identify, as-
+sess, monitor, or mitigate catastrophic risks.
+(2) INCLUDED AUTHORITIES.—Regulations pre-
+scribed under this subsection may—
+(A) specify criteria, indicia, thresholds, and
+illustrative circumstances for determining a
+critical safety incident under any of subpara-
+graphs (A) through (D), (F), or (G) of section
+2(7);
+(B) designate additional critical safety inci-
+dents under subparagraph (H) of section 2(7),
+on the basis of a written determination that in-
+cidents of the kind designated involve, or bear
+materially on, catastrophic risks;
+(C) prescribe the form, manner, contents,
+and timing of notifications and reports required
+under section 8; and
+(D) require the recording and retention of
+information regarding incidents and conditions
+that bear on catastrophic risks but do not con-
+stitute critical safety incidents.
+(3) FLOOR; RULE OF CONSTRUCTION.—
+(A) The obligations under section 8 with
+respect to a critical safety incident described in
+any of subparagraphs (A) through (G) of sec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 31]
+31
+tion 2(7) apply according to their terms, wheth-
+er or not regulations under this subsection have
+been issued or address a particular incident,
+condition, or near miss.
+(B) Regulations under this subsection may
+not narrow the definition in section 2(7). A cri-
+terion, indicium, threshold, or illustrative cir-
+cumstance specified under paragraph (2)(A) is
+sufficient, but not necessary, to establish that
+an incident, condition, or near miss falls within
+that definition, and may not be construed to ex-
+clude an incident otherwise within it.
+(4) PERIODIC REVIEW.—The Secretary shall re-
+view the regulations prescribed under this subsection
+not less frequently than once every year, and shall
+update such regulations as the Secretary determines
+to be necessary or appropriate.
+(5) PROSPECTIVE APPLICATION.—A regulation
+prescribed under this subsection shall apply only
+with respect to critical safety incidents discovered on
+or after the effective date of such regulation, and a
+designation under paragraph (2)(B) shall take effect
+not earlier than 30 days after publication in final
+form.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 32]
+32
+SEC. 5. CUMULATIVE OBLIGATIONS.
+A large frontier developer shall comply with each re-
+quirement of this Act applicable to a frontier developer,
+and a very large frontier developer shall comply with each
+requirement of this Act applicable to a frontier developer
+and to a large frontier developer.
+SEC. 6. REGISTRATION AND DISCLOSURE.
+(a) IN GENERAL.—Beginning on the date that is 1
+year after the date of the enactment of this Act, or 90
+days after a developer first qualifies as a large frontier
+developer, whichever is later, a large frontier developer
+may not develop, deploy, or operate a foundation model,
+in whole or in part, without a disclosure statement filed
+with the Secretary and renewed as required under sub-
+section (c), and payment of the fee required under sub-
+section (d).
+(b) CONTENTS.—A disclosure statement filed under
+subsection (a) shall be in the form and manner prescribed
+by the Secretary and shall identify—
+(1) the identity of the large frontier developer
+and all names under which it conducts business;
+(2) the address of the large frontier developer’s
+principal place of business and each office it main-
+tains in the United States;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 33]
+33
+(3) each person that, at the time of filing, or
+at any time during the preceding 5 years, directly or
+indirectly—
+(A) has or had the power to direct or cause
+the direction of the management or policies of
+the large frontier developer, or a predecessor of
+the large frontier developer, including through
+the right to appoint or remove a director, or
+through a contract; or
+(B) beneficially owns or owned 10 percent
+or more of any class of interest in, or of the
+voting power of, the large frontier developer or
+a predecessor of the large frontier developer;
+(4) for each person identified under paragraph
+(3), the class and amount of the interest or the na-
+ture of the power held, whether the interest carries
+voting or other governance rights, and the period
+during which the person holds or held the interest
+or power; and
+(5) the name and contact information of a pri-
+mary, secondary, and tertiary point of contact, the
+primary of whom is responsible for receiving inquir-
+ies under this Act.
+(c) RENEWAL.—A large frontier developer shall
+renew its disclosure statement annually, or not later than
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 34]
+34
+the date of any transfer of ownership of a frontier model
+or material change to the information reported under sub-
+section (b), whichever occurs earlier.
+(d) FEES.—The Secretary shall charge and collect
+fees from large frontier developers sufficient to offset the
+expenses of administering this section.
+(e) PUBLICATION.—The Secretary shall maintain and
+publish a list of large frontier developers that have filed
+a disclosure statement under this section, excluding the
+contact information described in subsection (b)(5).
+SEC. 7. MODEL CARDS.
+(a) ALL FRONTIER DEVELOPERS.—Before, or con-
+currently with, deploying a frontier model that is new or
+includes a substantial modification, the frontier developer
+of such model shall clearly and conspicuously publish on
+a publicly available website of such developer a report on
+such model that includes information relating to the fol-
+lowing:
+(1) The website of such developer.
+(2) A mechanism through which an individual
+may communicate with such developer.
+(3) The release date of such model or substan-
+tial modification.
+(4) Each language supported by such model, if
+any.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 35]
+35
+(5) Each output modality of such model.
+(6) The primary uses for which such developer
+designed such model, if any. A statement that such
+model is designed for general-purpose or multi-use
+application satisfies this paragraph if accurate.
+(7) Generally applicable restrictions or condi-
+tions, if any, with respect to such model.
+(b) ADDITIONAL REQUIREMENTS FOR LARGE FRON-
+TIER DEVELOPERS.—Before, or concurrently with, deploy-
+ing a frontier model that is new or includes a substantial
+modification, a large frontier developer shall include in the
+report required under subsection (a) all of the following:
+(1) Each assessment of catastrophic risk with
+respect to such model or substantial modification,
+conducted pursuant to the frontier AI framework at
+issue.
+(2) The results of each such assessment.
+(3) The extent to which a third party was uti-
+lized in the assessment of such model.
+(4) Any other step taken pursuant to such
+framework with respect to such model.
+(c) MACHINE-READABLE FORMAT.—The information
+required under subsection (b) shall be provided in a ma-
+chine-readable format to facilitate verification of model
+claims.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 36]
+36
+(d) USE OF OTHER DOCUMENTS.—A frontier devel-
+oper that publishes the information described in sub-
+section (a) or (b) as part of a larger document, including
+a system card or model card, shall be deemed to be in
+compliance with the applicable subsection.
+SEC. 8. INCIDENT REPORTING.
+(a) REPORTING MECHANISMS.—
+(1) CRITICAL
+SAFETY
+INCIDENTS.—Not later
+than 120 days after the date of the enactment of
+this Act, the Secretary shall establish a mechanism
+for a frontier developer or member of the public to
+confidentially submit to the Secretary a report on a
+critical safety incident and amend such report as
+necessary.
+(2) CATASTROPHIC RISK REPORTS.—
+(A) IN
+GENERAL.—Not later than 180
+days after the date of the enactment of this
+Act, the Secretary shall establish a mechanism
+for a large frontier developer to confidentially
+submit to the Secretary a report on cata-
+strophic risks arising from foundation models of
+such developer, including risks arising from in-
+ternal use and internally deployed models.
+(B) PERIODIC
+RISK
+REPORTS.—Not less
+frequently than every 3 months, a large frontier
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 37]
+37
+developer shall transmit to the Secretary,
+through the mechanism established under sub-
+paragraph (A), a report that summarizes, for
+the period covered by such report—
+(i) catastrophic risks arising from the
+developer’s internal use of its foundation
+models, including use for artificial intel-
+ligence research and development, or aris-
+ing from any early access, trusted tester,
+or other non-public access program of the
+developer;
+(ii) each assessment conducted, and
+each determination made, by the developer
+pursuant to its frontier AI framework or
+otherwise, indicating that a foundation
+model of the developer has attained, or is
+reasonably likely to attain, a capability
+that could pose a catastrophic risk, includ-
+ing through the automation or substantial
+acceleration of artificial intelligence re-
+search and development; and
+(iii) any other information required by
+the Secretary by regulation.
+(C) RAPID REPORTS.—Not later than 72
+hours after a large frontier developer’s assess-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 38]
+38
+ment of catastrophic risk arising from internal
+use of its foundation models, or of the capa-
+bility of its foundation models to automate or
+substantially accelerate artificial intelligence re-
+search and development, increases substantially
+compared to the assessment reflected in its
+most recent report under subparagraph (B),
+such developer shall transmit to the Secretary,
+through the mechanism established under sub-
+paragraph (A), a report describing the increase
+and the basis for it.
+(D)
+INCIDENT
+REPORTING
+CERTIFI-
+CATION.—Each report under subparagraph (B)
+shall include a certification, signed by the chief
+executive officer or another senior officer of the
+large frontier developer, that, during the period
+covered by the report, the developer has re-
+ported each critical safety incident known to the
+developer as required by subsection (b).
+(3) REVIEW
+AND
+SHARING.—The Secretary
+shall review each report submitted under this sub-
+section by a frontier developer and may review any
+report submitted under this subsection by a member
+of the public. The Secretary may share a report sub-
+mitted under this section by a frontier developer
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 39]
+39
+with another Federal agency or a federally funded
+research and development center only upon deter-
+mining that the recipient has a need for the report
+in the performance of its duties, and shall condition
+such sharing on the recipient’s agreement to main-
+tain the confidentiality of the report and to protect
+it against unauthorized access.
+(4) NOTICE.—If the Secretary shares a report
+under paragraph (3), or initiates an inquiry or ac-
+tion on the basis of a report submitted by a member
+of the public, the Secretary shall provide the frontier
+developer concerned with notice of such sharing or
+action, except to the extent that the Secretary deter-
+mines in writing that notice would compromise an
+ongoing law enforcement or national security inves-
+tigation. Notice of sharing under paragraph (3) shall
+be provided not later than 30 days after the sharing
+and shall identify the recipient of the report and the
+nature of the inquiry.
+(b) CRITICAL SAFETY INCIDENT NOTIFICATION AND
+REPORTING.—
+(1) URGENT NOTIFICATION.—If a frontier de-
+veloper discovers a critical safety incident with re-
+spect to a foundation model of such developer that
+presents an imminent or ongoing threat to national
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 40]
+40
+security, public health, or public safety, the devel-
+oper shall, as soon as practicable and not later than
+24 hours after discovery—
+(A) notify the Secretary through the mech-
+anism established under subsection (a)(1); and
+(B) in the case of an incident involving an
+imminent threat of death or serious physical in-
+jury, report the incident to each law enforce-
+ment agency and emergency management agen-
+cy with jurisdiction over the incident.
+(2) INITIAL REPORT.—Not later than 72 hours
+after a frontier developer discovers a critical safety
+incident with respect to a foundation model of such
+developer, such developer shall submit through the
+mechanism established under subsection (a)(1) a re-
+port that includes, to the extent known to or reason-
+ably available to the developer, the date and manner
+of discovery of the incident, each foundation model
+involved, each subparagraph of section 2(7) that de-
+scribes the incident, a description of the incident and
+of any significant technical or organizational control
+implicated, and any other information required by
+the Secretary by regulation under section 4(g). Be-
+fore that mechanism is established, the developer
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 41]
+41
+shall submit the report to the Secretary by any rea-
+sonable and secure written means available.
+(3) FOLLOW-UP REPORT.—
+(A) IN GENERAL.—Not later than 60 days
+after a frontier developer discovers a critical
+safety incident described in subparagraph (A),
+(B), or (C) of section 2(7) with respect to a
+foundation model of such developer, such devel-
+oper shall submit through the mechanism estab-
+lished under subsection (a)(1) a written follow-
+up report that describes the incident and its
+consequences, identifies the root cause of and
+any contributing factors to the incident, as-
+sesses any associated catastrophic risk, de-
+scribes any corrective action taken or planned
+and the date by which any planned corrective
+action will be completed, and includes any other
+information required by the Secretary by regu-
+lation under section 4(g).
+(B) REPORTS ON REQUEST.—With respect
+to any other critical safety incident, a frontier
+developer shall, upon the request of the Sec-
+retary, submit a written follow-up report by the
+date specified in the request, which shall be not
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 42]
+42
+earlier than 60 days after the date of the re-
+quest.
+(4) DUTY TO CORRECT.—Not later than 7 days
+after discovering that a submission under this sub-
+section was materially inaccurate or materially in-
+complete, or discovering information that materially
+alters the developer’s understanding of a critical
+safety incident, a frontier developer shall submit
+through the mechanism established under subsection
+(a)(1) a report describing such information.
+(5) NEAR
+MISSES
+AND
+IDENTIFIED
+INCI-
+DENTS.—
+(A) NEAR
+MISSES.—A frontier developer
+that does not report a near miss described in
+subparagraph (D) of section 2(7) does not vio-
+late this subsection with respect to the near
+miss if, not later than the deadline for the re-
+port under paragraph (2), the developer deter-
+mined, reasonably and in good faith, that the
+occurrence was not a critical safety incident,
+and recorded that determination and its basis
+in writing.
+(B) IDENTIFIED
+INCIDENTS.—With re-
+spect to an incident or condition described in
+subparagraph (E) of section 2(7), a frontier de-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 43]
+43
+veloper violates this subsection only if such de-
+veloper fails to report an incident or condition
+that, in the opinion of such developer, is de-
+scribed in such subparagraph.
+(6) DISCOVERY.—Subject to paragraph (5), for
+purposes of this subsection, a frontier developer dis-
+covers a critical safety incident on the earlier of the
+date on which the developer knows of the incident or
+the date on which the developer reasonably should
+have known of the incident.
+(c) STATE DESIGNEES.—Pursuant to the regulations
+prescribed by the Secretary under section 4(e)(3), the
+Governor of a State may designate a single State agency
+or office with responsibility for emergency management (in
+this Act referred to as a ‘‘State designee’’) to receive infor-
+mation relating to critical safety incidents reported to the
+Secretary under subsection (b). With respect to each such
+incident that involves, or may reasonably be expected to
+affect, persons or property in that State, the Secretary
+shall promptly and securely transmit to the State designee
+a summary of the report that is sufficient to enable emer-
+gency preparedness, response, and mitigation and that
+omits trade secrets and the details of security measures.
+The Secretary shall transmit the report in full if the State
+designee certifies in writing that the full report is nec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 44]
+44
+essary for such purposes, unless the Secretary determines
+in writing that it is not. Information described in section
+10(f)(1) shall be submitted to the Secretary as provided
+in section 10(f)(2) and shall be transmitted to a State des-
+ignee only as provided in subsection (e).
+(d) PROTECTION
+OF
+MATERIALS
+PROVIDED
+TO
+STATE DESIGNEES.—
+(1) STATE, TRIBAL, AND LOCAL LAW.—Reports,
+summaries, and materials received by a State des-
+ignee pursuant to subsection (c) shall be withheld
+from disclosure under any provision of State, Tribal,
+or local freedom of information law, open govern-
+ment law, open meetings law, open records law, sun-
+shine law, or similar law requiring the disclosure of
+information or records.
+(2) CONFIDENTIALITY
+AGREEMENT.—A State
+designee may receive unredacted materials under
+this Act only if the State designee has entered into,
+and remains in compliance with, a written confiden-
+tiality agreement prescribed by the Secretary that
+limits use and further disclosure to emergency pre-
+paredness, response, and mitigation and not to any
+regulatory or enforcement purpose, and requires pro-
+tections no less stringent than those applicable to
+the Secretary. The Secretary shall prescribe the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 45]
+45
+form of the agreement not later than 180 days after
+the date of the enactment of this Act. If the form
+is not prescribed by that date, a State designee may
+satisfy this paragraph by filing with the Secretary a
+written undertaking containing the limitations de-
+scribed in this paragraph, effective on receipt.
+(3) RECORDS ON LOAN.—Materials transmitted
+to a State designee under this Act remain records of
+the Department of Commerce, are furnished on loan
+to the State designee for the limited purposes stated
+in this subsection, and do not become records of the
+State. As a condition of receiving such materials, a
+State designee shall agree not to disclose them ex-
+cept as this Act permits, and shall assert on behalf
+of the Department any exemption or privilege avail-
+able under State, Tribal, or local freedom of infor-
+mation, open records, or similar law.
+(4) SUSPENSION.—The Secretary shall suspend
+transmission of materials to a State designee that
+fails to comply with this subsection, after notice and
+an opportunity to cure.
+(e) CLASSIFIED AND RESTRICTED INFORMATION.—
+(1) IN
+GENERAL.—Information described in
+section 10(f)(1) shall be submitted to the Secretary
+and, to the extent required by the department or
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 46]
+46
+agency concerned, handled in accordance with sec-
+tion 10(f)(2) and any applicable handling require-
+ments. Such information shall not be transmitted to
+a State designee except as provided in this sub-
+section.
+(2) TRANSMISSION TO A STATE DESIGNEE.—
+The Secretary may transmit to a State designee in-
+formation described in section 10(f)(1) only if the
+Secretary determines in writing, in consultation with
+the head of each department or agency concerned,
+that—
+(A) the information is necessary for the
+State designee to carry out emergency pre-
+paredness, response, or mitigation with respect
+to a critical safety incident;
+(B) the personnel of the State designee
+who will receive the information hold any au-
+thorization, and will comply with any handling
+requirements, applicable to such information;
+and
+(C) the transmission is consistent with ap-
+plicable law and with any handling require-
+ments of the department or agency concerned.
+(3) REGULATIONS.—The Secretary shall pre-
+scribe regulations under section 4(e)(3) establishing
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 47]
+47
+procedures for transmission under paragraph (2), in
+consultation with the head of each department or
+agency concerned. Such regulations may not impose
+a condition on transmission in addition to those in
+paragraph (2).
+SEC. 9. FRONTIER AI FRAMEWORKS.
+(a) FRONTIER AI FRAMEWORK.—Not later than 90
+days after the date of the enactment of this Act, or 90
+days after a developer first qualifies as a large frontier
+developer, whichever is later, a large frontier developer
+shall write, implement, comply with, and clearly and con-
+spicuously publish on a publicly available website of such
+developer a frontier AI framework that satisfies the fol-
+lowing requirements:
+(1) Applies to each foundation model of such
+developer.
+(2) Includes information relating to how such
+developer carries out the following:
+(A)
+Incorporating
+national
+standards,
+international standards, and industry-consensus
+best practices into such framework.
+(B) Defining and assessing thresholds used
+by such developer to identify and assess wheth-
+er a foundation model has capabilities that
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 48]
+48
+could pose a catastrophic risk, which may in-
+clude multiple-tiered thresholds.
+(C) Applying mitigations to address the
+potential for catastrophic risks based on the re-
+sults of assessments undertaken pursuant to
+subparagraph (B).
+(D) Reviewing assessments and adequacy
+of mitigations as part of the decision to deploy
+a foundation model or use it extensively inter-
+nally.
+(E) Using third parties to assess the po-
+tential for catastrophic risks and the effective-
+ness of mitigations of catastrophic risks.
+(F) Revisiting and updating such frame-
+work, including any criteria that trigger up-
+dates and how such developer determines when
+its frontier models are substantially modified
+enough to require disclosures pursuant to sec-
+tion 7.
+(G) Cybersecurity practices to secure
+unreleased model weights from unauthorized
+modification or transfer by internal or external
+parties.
+(H) Identifying and responding to critical
+safety incidents.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 49]
+49
+(I) Instituting internal governance prac-
+tices to ensure implementation of these proc-
+esses.
+(J) Assessing and managing catastrophic
+risk resulting from the internal use of its foun-
+dation models, including risks resulting from a
+foundation
+model
+circumventing
+oversight
+mechanisms.
+(3) Is reasonably designed to achieve acceptable
+levels of catastrophic risk mitigation with respect to
+each foundation model of such developer.
+(b) UPDATES.—
+(1) IN GENERAL.—Not less frequently than an-
+nually after a large frontier developer publishes a
+frontier AI framework pursuant to subsection (a),
+such developer shall carry out the following:
+(A) Review and, if such developer deter-
+mines appropriate, update such framework.
+(B) If such framework is so updated, pub-
+lish on a publicly available website of such de-
+veloper such framework, as so updated.
+(2) MATERIAL MODIFICATION.—If a large fron-
+tier developer makes a material modification to the
+frontier AI framework of such developer published
+pursuant to subsection (a), not later than 30 days
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 50]
+50
+after the date of such modification, such developer
+shall publish on a publicly available website the
+framework as so modified and the reasoning for
+such modification.
+(c) COMPLIANCE AUDIT.—Not later than 1 year after
+the date of the enactment of this Act, or 90 days after
+a developer first qualifies as a large frontier developer,
+whichever is later, and annually thereafter, a large frontier
+developer shall retain a third party to perform an inde-
+pendent audit of compliance with the frontier AI frame-
+work of such developer published pursuant to subsection
+(a). The third party shall conduct the audit consistent
+with generally accepted auditing approaches, best prac-
+tices, frameworks, and methods and shall possess dem-
+onstrated competence to perform the audit, including ex-
+perience employing or contracting with individuals who
+possess technical expertise in the safety of frontier models.
+A large frontier developer shall not retain a third party
+if either the developer or the third party has a financial
+interest in the other. A large frontier developer may com-
+pensate a third party for its services but shall not condi-
+tion any payment, or the amount of any payment, on the
+results of the third party’s audit.
+(1) ACCESS.—The third party shall be granted
+timely access to all materials, records, personnel,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 51]
+51
+systems, and all other information reasonably nec-
+essary to comply with its obligations under this sub-
+section, including all unredacted versions of mate-
+rials published pursuant to this Act. To protect the
+developer’s trade secrets and confidential business
+information, cybersecurity, national security of the
+United States, or public safety, a large frontier de-
+veloper may impose security protocols on the third
+party, including restrictions on note-taking, copying,
+retaining, or removing materials, requirements for
+on-premises review, and confidentiality requirements.
+(2) REPORT CONTENTS.—The third party shall
+produce a report that includes all of the following:
+(A) A description of whether the large
+frontier developer has substantially complied
+with the frontier AI framework of such devel-
+oper.
+(B) If applicable, a description of material
+deviations from such framework, an explanation
+of any deviation and its rationale, and any rec-
+ommendations for how the developer can im-
+prove its policies and processes for ensuring
+compliance with such framework.
+(C) A detailed assessment of the large
+frontier developer’s internal controls, including
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 52]
+52
+its designation and empowerment of senior per-
+sonnel responsible for implementation of such
+framework by the developer, its employees, and
+its contractors.
+(D) A list of the personnel involved in the
+audit.
+(E) The third party’s procedures for man-
+aging conflicts of interest and any conflicts of
+interest of personnel involved in the audit.
+(F) The methodology of the audit and the
+nature of the information reviewed to conduct
+the audit.
+(G) The signature of the lead auditor certi-
+fying the results of the audit.
+(3) RETENTION.—A large frontier developer
+shall retain an unredacted copy of the report re-
+quired under paragraph (2) for as long as a founda-
+tion model of such developer is deployed, plus 5
+years.
+(4) PUBLICATION
+AND
+TRANSMITTAL.—Not
+later than 30 days after receiving the audit report,
+a large frontier developer shall—
+(A) conspicuously publish on a publicly
+available website of such developer a high-level
+summary of the audit findings and a copy of
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 53]
+53
+the report, redacted consistent with section 10;
+and
+(B) transmit an unredacted copy of the re-
+port to the Secretary.
+SEC. 10. DEVELOPER REDACTIONS AND PROTECTION OF
+SUBMITTED INFORMATION.
+(a) PERMITTED REDACTIONS.—Before publishing a
+report or other information pursuant to this Act, a fron-
+tier developer may make a redaction in such publication,
+or omit from such publication information included in a
+confidential annex, only to the extent reasonably necessary
+to carry out any of the following:
+(1) Protect a trade secret, the risk-prevention
+mechanisms, or the cybersecurity, of such developer.
+(2) Protect public safety or the national secu-
+rity of the United States.
+(3) Comply with Federal or State law.
+(4) Protect personally identifiable information
+or other information the disclosure of which would
+constitute a clearly unwarranted invasion of privacy.
+(b) DESCRIPTION AND JUSTIFICATION.—If a frontier
+developer makes a redaction or omission pursuant to sub-
+section (a), such developer shall include in the publication
+in which such redaction or omission is made information
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 54]
+54
+relating to the character of such redaction or omission and
+a justification for such redaction or omission.
+(c) RETENTION AND TRANSMITTAL.—If a frontier
+developer makes a redaction or omission pursuant to sub-
+section (a), such developer shall—
+(1) retain the information so redacted or omit-
+ted for not less than 5 years from the date of such
+publication or, if another provision of this Act re-
+quires such information to be retained for a longer
+period, for such longer period; and
+(2) transmit to the Secretary an unredacted
+copy of the publication in which such redaction or
+omission is made.
+(d) ACCESS TO UNREDACTED MATERIALS.—Upon
+request, a frontier developer and, in the case of an assess-
+ment report under section 11, the IVO that prepared such
+report shall provide the Secretary access to the unredacted
+version of a publication in which a redaction or omission
+is made pursuant to subsection (a) and the materials sup-
+porting such publication, and the Secretary shall provide
+the Attorney General such access upon request.
+(e) REDACTION DISPUTES.—If the Secretary deter-
+mines, or the Attorney General notifies the Secretary that
+the Attorney General has determined, that a redaction or
+omission made pursuant to subsection (a) is overbroad,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 55]
+55
+the Secretary shall, not later than 30 days after such de-
+termination or notification, review the redaction or omis-
+sion, which review may include an in camera review of the
+unredacted publication, and shall determine whether the
+redaction or omission is consistent with subsection (a). If
+the Secretary determines that the redaction or omission
+is not consistent with subsection (a), the Secretary shall
+notify the frontier developer and any official who made
+a notification under this subsection, and the frontier devel-
+oper shall, not later than 14 days after receiving such no-
+tice, republish the publication with the redaction or omis-
+sion removed or narrowed to the extent necessary to be
+consistent with subsection (a).
+(f) FEDERAL CONTRACTS AND CLASSIFIED INFOR-
+MATION.—
+(1) IN GENERAL.—A frontier developer is ex-
+cused from a requirement of this Act to publish in-
+formation to the extent that publication would di-
+rectly conflict with the express term, imposed for
+reasons of national security or public safety, of a
+contract between the frontier developer and a de-
+partment or agency of the Federal Government, or
+would disclose information classified under Executive
+order or statute.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 56]
+56
+(2) CONDITIONS.—A frontier developer that
+withholds information under paragraph (1) shall—
+(A) state, in the publication in which such
+information would otherwise appear, if any,
+that information has been withheld under this
+subsection;
+(B) not later than the date on which such
+information would otherwise have been required
+to be published, transmit such information to
+the Secretary, consistent with any applicable
+handling requirements, and identify to the Sec-
+retary the contract or classification authority
+relied upon; and
+(C) publish such information promptly
+after the conflict or classification ceases to
+apply.
+(3) SUBMISSIONS
+NOT
+EXCUSED.—This sub-
+section does not excuse a frontier developer from any
+requirement of this Act to submit or transmit infor-
+mation to the Secretary or to an IVO that holds any
+authorization necessary to receive such information.
+Such information shall be submitted or transmitted
+consistent with any applicable handling require-
+ments.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 57]
+57
+(g) PROTECTION
+OF
+INFORMATION
+SUBMITTED
+UNDER THIS ACT.—
+(1) LIMITED ACCESS.—The Secretary and the
+Attorney General shall take all necessary pre-
+cautions to limit access to information received
+under this Act to only personnel with a specific need
+to know the information and to protect such infor-
+mation from unauthorized access and disclosure.
+(2) NO WAIVER.—The submission of informa-
+tion to the Federal Government under this Act does
+not constitute a waiver of any applicable privilege or
+of any protection provided by law to a trade secret
+or to commercial or financial information.
+(3) FREEDOM
+OF
+INFORMATION
+ACT.—Infor-
+mation submitted to the Federal Government under
+this Act, other than information required by this Act
+to be published, shall be withheld from the public,
+and shall be exempt from disclosure under section
+552(b)(3) of title 5, United States Code. This para-
+graph is a statute described in section 552(b)(3)(B)
+of title 5, United States Code, and specifically cites
+to section 552(b)(3) of that title.
+(4) STATE, TRIBAL, AND LOCAL DISCLOSURE
+LAWS.—Information received by a State designee
+under this Act that is not publicly available shall be
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 58]
+58
+exempt from disclosure under any State, Tribal, or
+local freedom of information law, open government
+law, open meetings law, open records law, sunshine
+law, or similar law requiring the disclosure of infor-
+mation or records.
+(5) CONGRESS AND THE COMPTROLLER GEN-
+ERAL.—Nothing in this subsection restricts the pro-
+vision of information to Congress or to the Comp-
+troller General of the United States.
+SEC. 11. INDEPENDENT VERIFICATION.
+(a) LICENSING AND OVERSIGHT OF IVOS.—The Sec-
+retary shall have the power and duty to oversee the licens-
+ing of IVOs, in accordance with the regulations prescribed
+under subsection (c) of section 4.
+(b) ASSESSMENT REQUIREMENT.—
+(1) INTERIM ASSESSMENT.—Not later than 90
+days after the date on which a developer first quali-
+fies as a very large frontier developer, and until the
+date on which paragraph (2) first applies to such de-
+veloper with respect to a category of catastrophic
+risk described in a clause of section 2(6)(A), such
+developer shall retain, for such category, a third
+party that satisfies the standards for competence
+prescribed by regulation under section 4(c)(9) (or,
+before such regulations take effect, generally accept-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 59]
+59
+ed industry standards for competence) and the re-
+quirements of subsection (o)(1), to perform ongoing
+assessment of the adequacy of the developer’s fron-
+tier AI framework, governance policies and practices,
+risk-monitoring, and mitigation of detected risks for
+achieving acceptable levels of catastrophic risk miti-
+gation. Subsections (e) through (r) shall apply to
+such third party and to such developer as if such
+third party were an IVO.
+(2) LICENSED IVO REQUIREMENT.—Beginning
+on the later of the effective date specified in a deter-
+mination published under paragraph (3) with respect
+to a category of catastrophic risk, or 90 days after
+a developer first qualifies as a very large frontier de-
+veloper, a very large frontier developer shall retain,
+for such category, an IVO licensed pursuant to the
+regulations prescribed under subsection (c) of sec-
+tion 4 to assess such category, to perform the as-
+sessment described in paragraph (1).
+(3) CAPACITY DETERMINATIONS.—
+(A) IN GENERAL.—The Secretary shall de-
+termine, for each category of catastrophic risk
+described in a clause of section 2(6)(A), wheth-
+er there are licensed IVOs with capacity to per-
+form the IVO assessments required by this sec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 60]
+60
+tion with respect to such category. Upon an af-
+firmative determination, the Secretary shall
+publish the determination in the Federal Reg-
+ister, together with an effective date for para-
+graph (2) that is not earlier than 90 days, and
+not later than 6 months, after publication. The
+Secretary shall give priority to the category de-
+scribed in section 2(6)(A)(v).
+(B) CAPACITY OF AN IVO.—For purposes
+of this section, an IVO has capacity with re-
+spect to a category of catastrophic risk and a
+very large frontier developer if the IVO—
+(i) is licensed to assess the category;
+(ii) has the personnel and technical
+resources necessary to perform the IVO as-
+sessments required by this section with re-
+spect to the category and the very large
+frontier developer, taking into account each
+other engagement and assignment of the
+IVO; and
+(iii) satisfies the requirements of sub-
+section (o)(1) with respect to the very
+large frontier developer.
+(4) REPORT ON DELAY.—If the Secretary has
+not published an affirmative determination under
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 61]
+61
+paragraph (3) with respect to a category of cata-
+strophic risk by the date that is 12 months after the
+date on which regulations are first prescribed under
+subsection (c) of section 4, the Secretary shall, not
+later than 30 days after such date and every 6
+months thereafter until such a determination is pub-
+lished, submit to the appropriate congressional com-
+mittees a report explaining the reasons, the number
+and status of pending license applications with re-
+spect to such category, and the actions the Secretary
+is taking to enable such a determination.
+(5) INTERNAL
+USE.—All assessment, moni-
+toring, reporting, and corrective action obligations
+under this section shall apply to catastrophic risks
+arising from a very large frontier developer’s inter-
+nal use of foundation models, in addition to cata-
+strophic risks arising from the release of such foun-
+dation models for use by third parties.
+(6) REPLACEMENT OF IVO.—If the engagement
+of an IVO retained under this subsection ends be-
+cause the IVO’s license is suspended or revoked, the
+IVO ceases operations, or the IVO terminates the
+engagement, the very large frontier developer shall
+not be considered in violation of this subsection dur-
+ing the 30-day period beginning on the date the en-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 62]
+62
+gagement ends, and shall retain another licensed
+IVO before the end of that period. A very large fron-
+tier developer may terminate an engagement before
+the end of its term only as provided in subsection
+(q)(4), and the grace period under the preceding
+sentence shall not apply to a termination by the very
+large frontier developer.
+(c) LICENSING.—Each person or entity seeking to act
+as an IVO shall obtain a license from the Secretary. The
+Secretary shall approve or deny an application for a li-
+cense not later than 90 days after receiving a complete
+application.
+(d) SUBCONTRACTING.—
+(1) IN
+GENERAL.—An IVO may subcontract
+one or more portions of an IVO assessment to an or-
+ganization with specialized expertise, provided that
+the retaining IVO remains fully responsible for the
+IVO assessment, any resulting assessment report,
+and any other regulatory obligations of the IVO
+under this Act.
+(2) PASS-THROUGH OF OBLIGATIONS.—A sub-
+contractor performing any portion of an IVO assess-
+ment shall stand in the place of the retaining IVO
+and shall be subject to, and comply with, every obli-
+gation under this section and the regulations pre-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 63]
+63
+scribed under subsection (c) of section 4 that applies
+to the IVO with respect to the work the subcon-
+tractor performs, including the personnel technical-
+qualification, conflict-of-interest, and confidentiality
+requirements.
+(3) RESPONSIBILITY OF RETAINING IVO.—Not-
+withstanding any subcontracting under this sub-
+section, the retaining IVO shall remain the respon-
+sible party for the IVO assessment and the resulting
+assessment report, including the certifications re-
+quired under subsection (f).
+(e) ACCESS.—
+(1) IN GENERAL.—A very large frontier devel-
+oper shall provide access to each IVO retained under
+subsection (b), and shall host the resident team
+under paragraph (2), in accordance with an access
+plan approved under this subsection. A single access
+plan shall govern access by every IVO of a very large
+frontier developer.
+(2) LEAD IVO AND RESIDENT TEAM.—
+(A) LEAD IVO.—A very large frontier de-
+veloper that retains more than one IVO under
+subsection (b) shall designate one such IVO as
+its lead IVO and shall notify the Secretary of
+the designation. The Secretary may designate a
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 64]
+64
+different lead IVO upon a written finding that
+the designation is necessary for the effective
+performance of IVO assessments under this sec-
+tion, and shall designate the lead IVO of a very
+large frontier developer to which an IVO is as-
+signed under subsection (s). A very large fron-
+tier developer that retains one IVO shall treat
+that IVO as its lead IVO.
+(B) RESIDENT TEAM.—The lead IVO shall
+maintain a resident team, including at least two
+personnel continuously assigned to the very
+large frontier developer, and a regular physical
+presence, to the extent reasonably necessary, at
+the facilities of the developer where model de-
+velopment, evaluation, monitoring, or risk-man-
+agement activities occur, in accordance with the
+access plan.
+(C) COORDINATION.—The lead IVO shall
+consult with each other IVO of the very large
+frontier developer in preparing and amending
+the access plan. Each IVO shall have access
+under the plan within the scope of the cat-
+egories of catastrophic risk for which it is re-
+tained.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 65]
+65
+(3) CONTENTS.—An access plan shall specify
+each of the following:
+(A) The categories of information to which
+an IVO has standing access, described by func-
+tion and by the systems, repositories, and
+records in which the information is maintained,
+which shall include, at a minimum, each of the
+following:
+(i) Unredacted versions of materials
+published or submitted under this Act, and
+the records on which those materials are
+based.
+(ii) Access to the developer’s founda-
+tion models and systems, including model
+weights, versions of a model before the ap-
+plication of mitigations, and configurations
+in internal use, and to computing re-
+sources, sufficient to perform the IVO as-
+sessments required by this section.
+(iii) Records of assessments of the ca-
+pabilities of foundation models and of cata-
+strophic risk, including the design and re-
+sults of evaluations.
+(iv) Records of the internal use of
+foundation models, including use in artifi-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 66]
+66
+cial intelligence research and development,
+and of the controls and monitoring applied
+to that use.
+(v) Records relating to critical safety
+incidents, including reports under section
+8.
+(vi) Records of the implementation of,
+and compliance with, the developer’s fron-
+tier AI framework, and of its internal gov-
+ernance practices.
+(vii) Documentation of the security
+practices
+protecting
+unreleased
+model
+weights and other sensitive model artifacts.
+(viii) Interviews with personnel in
+specified roles.
+(B) Any other information reasonably nec-
+essary for an IVO to perform its duties under
+this section, to be requested and provided under
+paragraph (6).
+(C) The facilities, areas, hours, and num-
+ber and roles of IVO personnel for on-site pres-
+ence under paragraph (2), and the workspace,
+equipment, and notice of and access to meetings
+to be provided.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 67]
+67
+(D) Security protocols under paragraph
+(8), procedures for handling information subject
+to a claim of privilege, and procedures and
+timelines for requests, production, and logging
+of access.
+(4) PROPOSAL, APPROVAL, AND OBJECTIONS.—
+(A) MODEL
+PLAN.—A proposed access
+plan under this subsection shall take into ac-
+count the model access plan issued as guidance
+under section 4(b)(2). Before such guidance is
+issued, a proposed plan shall be prepared on the
+basis of paragraph (3) and generally accepted
+standards for independent assessment and the
+secure handling of sensitive information. This
+subparagraph applies to the approval and re-
+view of each proposed plan.
+(B) PROPOSAL AND APPROVAL.—Not later
+than 60 days after an IVO is retained under
+subsection (b), and after consultation with the
+very large frontier developer for not fewer than
+30 days, the lead IVO shall submit a proposed
+access plan, or a proposed amendment to the
+existing access plan, to the Secretary. Not later
+than 30 days after receiving the proposal, the
+Secretary shall approve it, with any modifica-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 68]
+68
+tions the Secretary determines appropriate, and
+shall serve the approved plan on the developer
+and each IVO of the developer as an order. If
+the Secretary does not act within that period,
+the proposed plan is deemed approved and
+served on the last day of the period. An ap-
+proved plan takes effect 30 days after service
+or, if earlier, upon the written acceptance of the
+developer, except as to a provision to which a
+timely objection is filed under subparagraph
+(C).
+(C) OBJECTIONS.—Not later than 30 days
+after service, a very large frontier developer
+may object to a provision of an approved plan
+or amendment only on the ground that the pro-
+vision—
+(i) requires access that is not reason-
+ably necessary for an IVO to perform its
+duties under this section;
+(ii) requires disclosure of information
+protected by the attorney-client privilege or
+the attorney work-product doctrine, or pro-
+hibited by Federal law;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 69]
+69
+(iii) imposes an undue burden or fails
+to provide security protocols that are rea-
+sonable under paragraph (8); or
+(iv) is otherwise contrary to law or in
+excess of the Secretary’s authority.
+(D) STAY, HEARING, AND DECISION.—An
+objection stays only the provisions to which it is
+addressed. A hearing on an objection shall be
+held before an administrative law judge ap-
+pointed under section 3105 of title 5, United
+States Code, including an administrative law
+judge temporarily assigned under section 3344
+of such title, not later than 45 days after the
+objection is filed, and the administrative law
+judge shall decide the objection not later than
+30 days after the hearing. The decision shall be
+the final decision of the Secretary and shall be
+subject to judicial review under chapter 7 of
+title 5, United States Code.
+(E) PRESUMPTION.—A provision described
+in any of clauses (i) through (viii) of paragraph
+(3)(A), and access substantially equivalent to
+that provided to the very large frontier devel-
+oper’s own safety, security, evaluation, and risk-
+management personnel for matters within the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 70]
+70
+scope of an IVO assessment, are presumed rea-
+sonably necessary, and the developer bears the
+burden of establishing otherwise.
+(5) REQUESTS WITHIN THE PLAN.—
+(A) IN GENERAL.—A very large frontier
+developer shall comply with a request for access
+within a category specified under paragraph
+(3)(A), or within an approved amendment,
+within the time specified in the plan.
+(B) CONTENTIONS.—If the developer con-
+tends that a request is not within the plan, it
+shall notify the IVO in writing of the basis for
+the contention not later than 5 business days
+after the request. The IVO may refer the dis-
+pute to the Secretary, who shall determine, not
+later than 14 days after the referral, whether
+the request is within the plan.
+(C) EFFECT.—A determination that a re-
+quest is within the plan takes effect upon serv-
+ice. The developer may request a hearing, to be
+held in the manner provided in paragraph
+(4)(D) not later than 30 days after the request,
+but the determination is not stayed unless the
+administrative law judge orders a stay for good
+cause.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 71]
+71
+(6) REQUESTS
+OUTSIDE
+THE
+PLAN; AMEND-
+MENTS.—
+(A) REQUESTS.—An IVO may at any time
+request information described in paragraph
+(3)(B). Not later than 10 business days after
+the request, the very large frontier developer
+shall provide the information or object in writ-
+ing on a ground described in paragraph (4)(C).
+(B) REFERRAL.—If the developer objects,
+the IVO may refer the request to the Secretary.
+If the Secretary determines, not later than 21
+days after the referral, that the information is
+reasonably necessary, the Secretary shall amend
+the plan to add the information or its category,
+and the amendment is subject to subparagraphs
+(C) and (D) of paragraph (4).
+(C) REVIEW AND AMENDMENT.—The lead
+IVO shall review the plan not less frequently
+than annually, and shall propose any necessary
+amendment not later than 30 days after the
+very large frontier developer begins training,
+materially modifies, deploys, or begins the inter-
+nal use of a foundation model that materially
+changes its capabilities or risk profile, begins
+operations at a facility not described in the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 72]
+72
+plan, or discovers a critical safety incident, or
+after the Secretary issues or revises the model
+access plan. The Secretary may amend a plan
+on the Secretary’s own motion, and the devel-
+oper may propose an amendment to a provision
+described in subparagraph (C) or (D) of para-
+graph (3). An amendment is adopted in the
+manner provided in paragraph (4), and the ex-
+isting plan remains in effect pending the resolu-
+tion of any dispute.
+(7) EMERGENCY
+ACCESS.—Upon finding, on
+the basis of specific and articulable facts, that an
+imminent risk exists, the Secretary may order imme-
+diate access to specified information, systems, or fa-
+cilities not provided for in the plan. The order takes
+effect upon service, a hearing on an objection to the
+order shall be held in the manner provided in para-
+graph (4)(D) not later than 10 days after the objec-
+tion is filed, and the order expires 30 days after
+service unless incorporated into the plan by amend-
+ment.
+(8) PRIVILEGE, SECURITY
+PROTOCOLS, AND
+USE OF INFORMATION.—
+(A) NO WAIVER.—Disclosure of informa-
+tion to an IVO under this Act does not waive
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 73]
+73
+any privilege or protection otherwise applicable
+to that information, including the attorney-cli-
+ent privilege and any protection for attorney
+work product.
+(B) SECURITY
+PROTOCOLS.—The access
+plan shall include security protocols, consistent
+with section 10, reasonably necessary to protect
+the trade secrets and cybersecurity of the very
+large frontier developer, personal information,
+public safety, and the national security of the
+United States, which may include restrictions
+on the copying, retention, or removal of mate-
+rials, requirements for review on premises or in
+secure environments, and confidentiality re-
+quirements. The plan shall not include a pro-
+tocol that would prevent an IVO from reason-
+ably performing its duties under this section or
+that restricts communication with the Sec-
+retary.
+(C) USE OF INFORMATION.—An IVO, and
+each person participating in an IVO assess-
+ment, may use nonpublic information obtained
+under this section only to perform duties under
+this Act, and may not use such information for
+another client or for another commercial pur-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 74]
+74
+pose. Upon the expiration of the period de-
+scribed in subsection (k), an IVO shall return
+to the very large frontier developer, or destroy,
+the nonpublic information of the developer ob-
+tained under this section. A failure to comply
+with this subparagraph shall be grounds for ac-
+tion under section 4(c)(2)(F).
+(9) ENFORCEMENT.—
+(A) BASIS FOR PENALTIES.—A civil pen-
+alty under section 13 for a failure to provide
+access or to host IVO personnel may be recov-
+ered only for a failure to comply with a provi-
+sion of an approved plan or amendment, a de-
+termination under paragraph (5), or an order
+under paragraph (7), in each case in effect and
+not stayed. This subparagraph does not limit
+injunctive relief under section 13(c) or the au-
+thority of the Secretary under section 15.
+(B) STAYED PROVISIONS.—No penalty or
+other adverse consequence applies to a failure
+to comply with a provision, determination, or
+order during the period it is stayed under this
+subsection.
+(C) OBJECTIONS FOR DELAY.—If the ad-
+ministrative law judge finds that an objection
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 75]
+75
+or contention under this subsection was made
+for the purpose of delay or without substantial
+justification, a civil penalty may be recovered
+under section 13 for the period beginning on
+the date on which access was first refused.
+(10) LIMITATIONS DESCRIBED.—Any material
+limitation on scope, access, or information available
+to the IVO shall be described in the assessment re-
+port.
+(f) ASSESSMENT REPORTS.—
+(1) FREQUENCY.—A licensed IVO retained
+under subsection (b) shall determine, in its profes-
+sional judgment and consistent with any regulations
+prescribed under subsection (c) of section 4, the fre-
+quency with which it prepares and submits assess-
+ment reports under this subsection, based on the na-
+ture, severity, and evolution of the catastrophic risks
+presented by the very large frontier developer’s de-
+velopment, deployment, and internal use of founda-
+tion models, provided that the IVO shall prepare and
+submit an assessment report not less frequently than
+once every 6 months.
+(2) CONTENTS.—Each assessment report shall
+be submitted simultaneously to the Secretary and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 76]
+76
+the very large frontier developer and shall include all
+of the following:
+(A) A description of the scope of the IVO
+assessment, the time period covered, the mate-
+rials reviewed, and the methods used.
+(B) A description of any limitations on the
+IVO’s ability to thoroughly and adequately as-
+sess the adequacy of the very large frontier de-
+veloper’s frontier AI framework.
+(C) A detailed assessment of the adequacy
+of the very large frontier developer’s frontier AI
+framework, governance policies and practices,
+risk-monitoring, and mitigation of detected
+risks to ensure acceptable levels of catastrophic
+risk mitigation.
+(D) Any identified failure, deficiency, or
+material weakness in achieving acceptable levels
+of catastrophic risk mitigation.
+(E) Any corrective actions recommended to
+the very large frontier developer’s frontier AI
+framework, governance policies and practices,
+risk-monitoring, and mitigation of detected
+risks, necessary to achieve acceptable levels of
+catastrophic risk mitigation.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 77]
+77
+(F) The signature of the IVO’s lead as-
+sessment partner or equivalent responsible offi-
+cial certifying that—
+(i) the report is accurate and does not
+omit any material information;
+(ii) the IVO was qualified to conduct
+the IVO assessment;
+(iii) the IVO is free from conflicts of
+interest, as defined by regulations pre-
+scribed under this Act; and
+(iv) the IVO assessment complied with
+regulations prescribed under subsection (c)
+of section 4.
+(G) Any other materials required by regu-
+lations prescribed under subsection (c) of sec-
+tion 4.
+(g) POST-ASSESSMENT REPORT.—
+(1) Not later than 14 days after the very large
+frontier developer’s receipt of an assessment report
+under subsection (f), the very large frontier devel-
+oper shall submit to the IVO a written description
+of the actions that it has taken or intends to take
+to implement the corrective actions recommended in
+such assessment report.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 78]
+78
+(2) Not later than 7 days after receiving the de-
+scription under paragraph (1), the IVO shall submit
+to the very large frontier developer an opinion,
+signed by the IVO’s lead assessment partner or
+equivalent responsible official, stating the IVO’s pro-
+fessional judgment regarding whether the actions
+the very large frontier developer has taken or in-
+tends to take in response to the IVO’s recommenda-
+tions are adequate to ensure acceptable levels of cat-
+astrophic risk mitigation.
+(3) Not later than 30 days after the very large
+frontier developer’s receipt of an assessment report
+under subsection (f), a very large frontier developer
+shall submit to the Secretary and the IVO a post-
+assessment report, which shall include—
+(A) a copy of the frontier AI framework
+applicable to the assessed period;
+(B) the name, business address, electronic
+mail address, and telephone number of the IVO
+and the lead assessment partner or equivalent
+responsible official;
+(C) a summary of the key findings of the
+IVO assessment, including—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 79]
+79
+(i) the IVO’s determination regarding
+the developer’s conformance with its fron-
+tier AI framework;
+(ii) any significant concerns identified
+by the IVO regarding the adequacy of the
+frontier AI framework and the developer’s
+conformance to its frontier AI framework,
+governance policies and practices, risk-
+monitoring, and mitigation of detected
+risks, to ensure acceptable levels of cata-
+strophic risk mitigation; and
+(iii) the opinion rendered by the IVO
+under paragraph (2);
+(D) a certification by a senior officer of
+the very large frontier developer, under penalty
+of perjury in accordance with section 1746 of
+title 28, United States Code, that, after reason-
+able inquiry, the very large frontier developer
+provided all information and access required
+under the access plan in effect under subsection
+(e) and disclosed to the IVO and the Secretary
+any material interference with the IVO assess-
+ment or withholding of information; and
+(E) such additional information as the Sec-
+retary may require by regulation.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 80]
+80
+(h) AD HOC ASSESSMENTS.—At any time, and with-
+out regard to any frequency determined under subsection
+(f)(1), the Secretary may require a very large frontier de-
+veloper to obtain an ad hoc IVO assessment, or a licensed
+IVO to prepare and submit an assessment report, as the
+Secretary determines necessary to—
+(1) reproduce or validate IVO assessment find-
+ings;
+(2) evaluate implementation of corrective ac-
+tions recommended under subsection (f)(2)(E); or
+(3) monitor significant changes in risk, includ-
+ing after a critical safety incident or a substantial
+modification to a very large frontier developer’s
+model, system, or operations.
+(i) OUT-OF-CYCLE ASSESSMENT AND REPORTING.—
+In addition to the assessment reports required under sub-
+section (f), a licensed IVO shall prepare and submit simul-
+taneously to the Secretary and the very large frontier de-
+veloper supplemental reports as specified in this sub-
+section.
+(1) TRIGGERING
+DETERMINATIONS.—An IVO
+shall submit a supplemental report not later than 7
+days after the IVO determines, in light of new infor-
+mation, a rapid increase in model capabilities, or
+material change to a foundation model, that—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 81]
+81
+(A) a prior assessment report’s finding
+that a very large frontier developer is achieving
+acceptable levels of catastrophic risk mitigation
+is no longer valid;
+(B) corrective actions recommended in a
+prior assessment report would no longer be ade-
+quate to achieve acceptable levels of cata-
+strophic risk mitigation; or
+(C) any representation made by a very
+large frontier developer in a prior post-assess-
+ment report submitted under subsection (g) is
+no longer accurate or is materially misleading.
+(2) CONTENTS.—A report submitted under this
+subsection shall include—
+(A) a detailed description of the informa-
+tion and conclusions triggering reporting under
+paragraph (1);
+(B) an assessment of whether the issue
+triggering
+reporting
+under
+paragraph
+(1)
+threatens an imminent risk; and
+(C) any additional corrective actions or
+modifications to the developer’s frontier AI
+framework, governance policies and practices,
+risk-monitoring, and mitigation of detected
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 82]
+82
+risks necessary to restore acceptable levels of
+catastrophic risk mitigation.
+(3) DEVELOPER RESPONSE.—Not later than 7
+days after the very large frontier developer’s receipt
+of a supplemental report under this subsection, the
+very large frontier developer shall submit to the IVO
+a written description of the actions that it has taken
+or intends to take to implement the corrective ac-
+tions recommended in such supplemental report.
+(4) IVO OPINION.—Not later than 7 days after
+receiving the description under paragraph (3), the
+IVO shall submit to the very large frontier developer
+an opinion, signed by the IVO’s lead assessment
+partner or equivalent responsible official, stating the
+IVO’s professional judgment regarding whether the
+actions the very large frontier developer has taken or
+intends to take in response to the IVO’s rec-
+ommendations are adequate to ensure acceptable lev-
+els of catastrophic risk mitigation.
+(5) SUBMISSION
+TO
+SECRETARY.—Not later
+than 21 days after the very large frontier developer’s
+receipt of a supplemental report under this sub-
+section, the very large frontier developer shall sub-
+mit to the Secretary—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 83]
+83
+(A) a response identifying any actions, in-
+cluding revisions to the frontier AI framework,
+that the developer has taken or intends to take
+in response; and
+(B) an opinion rendered by the IVO under
+paragraph (4).
+(j) PUBLIC
+DISCLOSURE
+OF
+ASSESSMENT
+RE-
+PORTS.—Not later than 30 days after a report is sub-
+mitted under this section, a very large frontier developer
+to which the report relates shall—
+(1) conspicuously publish on a publicly available
+website a high-level summary of the findings of such
+report and a copy of such report, redacted consistent
+with section 10; and
+(2) transmit a copy of the report, as so re-
+dacted, to the Secretary.
+(k) RECORDKEEPING.—Each very large frontier de-
+veloper and IVO shall retain an unredacted copy of every
+report made under this section and the materials sup-
+porting each report for not less than 5 years after the date
+of completion of the IVO assessment.
+(l) PROHIBITION ON MISREPRESENTATION.—An IVO
+shall not knowingly make a material misrepresentation or
+omission in any report, summary, opinion, or other docu-
+ment prepared or submitted pursuant to this section.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 84]
+84
+(m) IVO REFERRALS.—
+(1) IMMINENT RISK.—If, in the course of per-
+forming its responsibilities under this section, an
+IVO determines that a very large frontier developer’s
+development, deployment, or internal use of a foun-
+dation model poses an imminent risk, the IVO shall
+refer the matter to the Secretary, for consideration
+of an emergency order under section 15, as soon as
+practicable, and not later than 72 hours after its de-
+termination.
+(2) OTHER
+MATTERS.—An IVO that, in the
+course of performing its responsibilities under this
+section, encounters credible information indicating a
+possible critical safety incident that the very large
+frontier developer has not reported under section 8,
+a material violation of this Act, or a material in-
+crease in catastrophic risk shall promptly notify the
+Secretary.
+(n) PROTECTION
+FOR
+GOOD-FAITH
+PERFORM-
+ANCE.—
+(1) PROTECTED FUNCTIONS.—No cause of ac-
+tion shall lie or be maintained in any court against
+an IVO, a subcontractor engaged under subsection
+(d), or an officer, employee, contractor, or agent of
+an IVO or such subcontractor, based on a finding,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 85]
+85
+conclusion, recommendation, opinion, certification,
+request for information or access, report, referral,
+notification, or communication made in good faith in
+the performance of a duty or exercise of authority
+under this Act.
+(2) LIMITATION.—Paragraph (1) shall not
+apply to conduct involving fraud, bad faith, a know-
+ingly false statement or material omission, reckless
+disregard for the truth, or willful misconduct.
+(3) INFORMATION AND SYSTEMS.—Nothing in
+this subsection limits liability otherwise arising
+under law for—
+(A) unauthorized use or disclosure of non-
+public information;
+(B) failure to comply with applicable infor-
+mation-security, confidentiality, or use restric-
+tions;
+(C) unauthorized access to or modification
+of a model, system, network, or data;
+(D) violation of an independence or con-
+flict-of-interest requirement; or
+(E) infringement, misappropriation, or
+other unlawful use of intellectual property.
+(4) GOVERNMENT OVERSIGHT.—Nothing in this
+subsection limits the authority of the Secretary or
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 86]
+86
+the United States to enforce this Act, to take action
+with respect to the license of an IVO under section
+4(c), or to exercise any remedy under a contract
+with an IVO.
+(o) INDEPENDENCE STANDARDS.—
+(1) IN GENERAL.—An applicant or IVO shall be
+treated as having demonstrated independence from
+the artificial intelligence industry for purposes of
+subparagraphs (B)(i) and (C)(iii) of section 4(c)(2)
+only if the applicant or IVO, and each subcontractor
+engaged under subsection (d), satisfies each of the
+following requirements with respect to each very
+large frontier developer for which it performs or pro-
+poses to perform an IVO assessment:
+(A) Neither the IVO, nor any covered per-
+son or close family member of a covered person,
+holds a direct financial or business interest, or
+a material indirect financial or business inter-
+est, in the very large frontier developer or any
+affiliate of such developer. For purposes of this
+subparagraph, an interest held through a mu-
+tual fund or through a qualified retirement
+plan, pension plan, or similar account shall not
+be treated as a direct financial or business in-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 87]
+87
+terest or as a material indirect financial or
+business interest.
+(B) No covered person or close family
+member of a covered person has an employment
+or other paid relationship with the very large
+frontier developer at any time during the period
+of any engagement of the IVO under this sec-
+tion with such developer.
+(C) No payment to the IVO, and no
+amount of any payment, is conditioned on the
+results, findings, or opinions of any IVO assess-
+ment, and no term of any engagement penalizes
+the IVO for, or permits termination of the en-
+gagement on account of, an adverse finding or
+opinion.
+(D) The IVO does not provide to the very
+large frontier developer or any affiliate of such
+developer any service other than the IVO as-
+sessment during the 24 months that precede or
+follow an IVO assessment.
+(E) No covered person participates in an
+IVO assessment of a very large frontier devel-
+oper that employed or retained such person
+during the preceding 12 months, and no cov-
+ered person accepts employment with, or a paid
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 88]
+88
+engagement from, a very large frontier devel-
+oper whose IVO assessment such person partici-
+pated in during the preceding 12 months.
+(F) The IVO determines its own test plan,
+methods, and schedule, and the very large fron-
+tier developer does not pre-clear, approve, or
+edit any finding or opinion of the IVO, except
+to request redactions consistent with section 10.
+(2) STANDARDS AND RESEARCH ACTIVITIES.—
+Participation by an IVO or covered person in the de-
+velopment of voluntary consensus standards, indus-
+try best practices, or scientific research relating to
+the evaluation or mitigation of catastrophic risk
+shall not, by itself, be treated as a lack of independ-
+ence.
+(3) WAIVER.—The Secretary may, by order
+published in the Federal Register, reduce the period
+described in paragraph (1)(E) to not less than 6
+months with respect to a category of catastrophic
+risk described in a clause of section 2(6)(A), for a
+period of not more than 2 years, upon a written
+finding that application of such paragraph would
+leave fewer than 2 licensed IVOs with capacity, with-
+in the meaning of subsection (b)(3)(B), with respect
+to such category. The Secretary shall submit each
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 89]
+89
+such order to the appropriate congressional commit-
+tees not later than 7 days after issuance.
+(4) COVERED PERSON DEFINED.—In this sub-
+section, the term ‘‘covered person’’ means, with re-
+spect to an IVO, any officer, partner, or employee
+of the IVO or of a subcontractor engaged under sub-
+section (d), and any other individual acting on be-
+half of the IVO or such subcontractor, who partici-
+pates in, supervises, or is in a position to influence
+an IVO assessment under this section.
+(5) CLOSE FAMILY MEMBER DEFINED.—In this
+subsection, the term ‘‘close family member’’ means,
+with respect to an individual, the spouse, spousal
+equivalent, parent, dependent, nondependent child,
+or sibling of the individual.
+(p) INSPECTION OF IVOS.—
+(1) IN GENERAL.—The Secretary shall conduct
+inspections of IVOs, including—
+(A) inspections of engagements selected at
+random;
+(B) inspections of engagements selected on
+the basis of risk, including the severity of the
+catastrophic risks presented and the results of
+prior inspections; and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 90]
+90
+(C) inspections for cause, including upon a
+critical safety incident involving a developer as-
+sessed by the IVO or a credible report of mis-
+conduct.
+(2) FREQUENCY.—The Secretary shall inspect
+each IVO not less frequently than once every 2
+years.
+(3) ACCESS.—In an inspection, an IVO shall
+provide the Secretary timely access to its working
+papers, test plans, logs, data, and other records re-
+lating to any engagement under this section, and to
+its personnel and those of its subcontractors. Sub-
+section (g) of section 10 shall apply to information
+obtained in an inspection.
+(4) REPRODUCTION
+OF
+FINDINGS.—The Sec-
+retary may require, or commission, the reproduction
+of a sample of the findings of an IVO assessment,
+and a very large frontier developer shall provide ac-
+cess under subsection (e) for such purpose.
+(5) OUTSIDE
+EXPERTS.—The Secretary may
+engage technical experts to assist in inspections, who
+shall be subject to the requirements of subsection (o)
+and subsection (g) of section 10 and to a written
+duty of confidentiality.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 91]
+91
+(6) USE
+OF
+RESULTS.—The Secretary shall
+provide each IVO a written inspection report and an
+opportunity to respond, and shall consider inspection
+results in renewal decisions and in actions under
+subparagraphs (C) and (F) of section 4(c)(2).
+(7) SCORECARD.—The Secretary shall publish
+annually a summary of inspection results for each
+IVO, redacted consistent with subsection (a) of sec-
+tion 10.
+(q) ENGAGEMENT TERMS AND TRANSPARENCY.—
+(1) VOID TERMS.—Any term of an engagement
+under this section that conditions payment on a par-
+ticular outcome, penalizes the IVO for or permits
+termination of the engagement on account of an ad-
+verse finding or opinion, or restricts communication
+with the Secretary, shall be void.
+(2) DISCLOSURE
+OF
+RELATIONSHIPS.—Each
+very large frontier developer shall disclose to the
+Secretary, not later than 30 days after entering into
+an engagement under this section or under sub-
+section (c) of section 9, and annually thereafter,
+each previous, current, or planned relationship, other
+than such engagement, between the developer or any
+of its affiliates and the IVO or third party, including
+any service described in subsection (o)(1)(D).
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 92]
+92
+(3) ACCESS
+BY
+THE
+SECRETARY.—Upon re-
+quest of the Secretary, a frontier developer, IVO, or
+third party retained under subsection (c) of section
+9 shall provide the Secretary, not later than 14 days
+after the request, each contract and statement of
+work governing an engagement under this section or
+such subsection, any amendments thereto, and any
+working papers relating to such engagement. Sub-
+section (g) of section 10 shall apply to information
+provided under this paragraph.
+(4) TERMINATION AND REMOVAL OF IVO PER-
+SONNEL.—A very large frontier developer shall not
+terminate an engagement under this section before
+the end of its term, or request the removal of any
+individual assigned by the IVO to the engagement,
+unless the developer has provided the Secretary writ-
+ten notice stating the reasons not less than 14 days
+in advance. The Secretary may disapprove the termi-
+nation or removal upon finding that it is in retalia-
+tion for an adverse finding or opinion or otherwise
+without good cause.
+(5) PROTECTION FROM RETALIATION.—A very
+large frontier developer, and an affiliate of a very
+large frontier developer, may not threaten or retali-
+ate against an IVO, a third party retained under
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 93]
+93
+subsection (b)(1), a subcontractor engaged under
+subsection (d), or an officer, employee, contractor, or
+agent of an IVO, third party, or subcontractor on
+the basis of a finding, opinion, report, request for
+access, or other communication made in good faith
+in the performance of a duty or exercise of authority
+under this Act.
+(6) INVESTIGATION
+OF
+RETALIATION.—The
+Secretary may investigate whether a very large fron-
+tier developer has declined to retain, or has termi-
+nated, an IVO in retaliation for an adverse finding
+or opinion, and may take such action under this sec-
+tion as the Secretary determines appropriate.
+(r) CORRECTIVE ACTION.—
+(1) OPPORTUNITY TO CURE.—Not later than
+30 days after an IVO issues an opinion under sub-
+section (g)(2) or (i)(4) that the actions of a very
+large frontier developer are not adequate to achieve
+acceptable levels of catastrophic risk mitigation, or
+such longer period as the Secretary may allow for
+good cause, such developer may—
+(A) implement the corrective actions rec-
+ommended by the IVO;
+(B) obtain from the IVO an opinion that
+the actions taken by such developer achieve ac-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 94]
+94
+ceptable levels of catastrophic risk mitigation;
+or
+(C) demonstrate to the Secretary that the
+deficiency identified by the IVO has been rem-
+edied.
+(2) DECISION BY THE SECRETARY.—Not later
+than 45 days after the end of the period under para-
+graph (1), unless the developer has taken an action
+described in subparagraph (A) or (B) of such para-
+graph or the Secretary has determined in writing
+that the developer has made the demonstration de-
+scribed in subparagraph (C) of such paragraph, the
+Secretary shall—
+(A) provide notice of a proposed corrective
+action order under section 15(m)(2);
+(B) return the IVO’s recommendation to
+the IVO for supplementation; or
+(C) issue a written determination, includ-
+ing the reasons for the determination, that no
+order is warranted, and transmit such deter-
+mination to the developer, the IVO, and the At-
+torney General.
+(3) RELATIONSHIP TO OTHER AUTHORITIES.—
+(A) EMERGENCY
+ORDERS.—Nothing in
+this subsection limits the authority of the Sec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 95]
+95
+retary under section 15. In determining wheth-
+er to rescind an emergency order under section
+15, in whole or in part, the Secretary may take
+into account a very large frontier developer’s
+good-faith compliance with a corrective action
+order issued under section 15(m).
+(B) COORDINATION WITH FRAMEWORK RE-
+QUIREMENT.—
+(i) The Attorney General may not
+bring an action under section 13(c) for a
+violation of section 9(a)(3) with respect to
+a deficiency identified by an IVO during
+the period beginning on the date of an
+opinion described in paragraph (1) that
+identifies such deficiency and ending on
+the date of a determination under para-
+graph (2)(C), or of the final disposition of
+a proposed corrective action order under
+section 15(m), with respect to such defi-
+ciency, or while a corrective action order
+issued under section 15(m) addressing
+such deficiency is in effect.
+(ii) A very large frontier developer
+that complies with a corrective action order
+issued under section 15(m) shall be treated
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 96]
+96
+as satisfying section 9(a)(3) with respect
+to the deficiency addressed by such order.
+(4) PUBLICATION.—
+(A) IN GENERAL.—Not later than 30 days
+after issuing a corrective action order under
+section 15(m) or a determination under para-
+graph (2)(C), the Secretary shall publish on a
+publicly available website of the Department of
+Commerce a copy of such order or determina-
+tion, including the identity of the frontier devel-
+oper concerned, a description of the risk or defi-
+ciency addressed, and the findings or reasons
+on which such order or determination is based,
+redacted in accordance with subparagraph (B).
+(B) REDACTIONS.—Before publishing an
+order or determination under subparagraph
+(A), the Secretary shall redact information from
+such order or determination to the extent rea-
+sonably necessary to carry out any of the pur-
+poses described in paragraphs (1) through (4)
+of section 10(a), as applied to the frontier de-
+veloper concerned.
+(C) NOTICE
+TO
+DEVELOPER.—Not less
+than 15 days before publishing an order or de-
+termination under subparagraph (A), the Sec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 97]
+97
+retary shall provide the frontier developer con-
+cerned a copy of the proposed publication and
+a reasonable opportunity to identify information
+that such developer believes should be redacted
+under subparagraph (B), and shall consider any
+such identification before publication.
+(s) ASSIGNMENT AND COMPENSATION OF IVOS BY
+THE SECRETARY.—
+(1) ASSIGNMENT.—Beginning on the date on
+which the regulations prescribed under section
+4(c)(8) take effect, the Secretary shall assign to
+each very large frontier developer, for each category
+of catastrophic risk described in a clause of section
+2(6)(A), one IVO in addition to the IVO that the
+very large frontier developer retains for the category
+under subsection (b)(2), as soon as another IVO has
+capacity with respect to the category and the very
+large frontier developer. The Secretary shall select
+the IVO on the basis of the expertise of the IVO and
+without regard to the content of the findings, opin-
+ions, recommendations, or reports of an IVO.
+(2) REMOVAL AND OBJECTION.—The Secretary
+may remove an assigned IVO only if the IVO no
+longer has capacity or materially fails to perform the
+duties of the IVO under this section. A very large
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 98]
+98
+frontier developer may object to an assignment only
+on the ground that the IVO does not have capacity,
+and the assignment shall remain in effect while the
+objection is pending.
+(3) COMPENSATION.—The Secretary shall com-
+pensate, from the Independent Verification Fund,
+each IVO assigned under this subsection and, begin-
+ning on the date that is 180 days after the date on
+which the Secretary first collects fees under para-
+graph (4), each IVO retained under subsection
+(b)(2). Compensation may not depend on the content
+of the findings, opinions, recommendations, or re-
+ports of the IVO. A very large frontier developer,
+and an affiliate of a very large frontier developer,
+may not provide to an IVO that the Secretary com-
+pensates, and the IVO may not accept, any other
+compensation or thing of value.
+(4) FEES AND FUND.—The Secretary shall as-
+sess and collect from very large frontier developers
+fees that, in the aggregate, approximate the costs of
+carrying out this subsection, and a very large fron-
+tier developer shall pay each fee assessed. There is
+established
+in
+the
+Treasury
+the
+Independent
+Verification Fund, consisting of the fees collected
+under this paragraph. Amounts in the Independent
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 99]
+99
+Verification Fund shall be available to the Secretary,
+without further appropriation and without fiscal
+year limitation, to carry out this subsection.
+(5) PROCUREMENT.—The assignment of an
+IVO under this subsection is a procurement proce-
+dure expressly authorized by statute for purposes of
+section 3301(a) of title 41, United States Code.
+(6) APPLICATION.—This section applies to an
+IVO assigned under this subsection in the same
+manner as this section applies to an IVO retained
+under subsection (b).
+SEC. 12. IVO CAPACITY-BUILDING GRANTS.
+(a) AUTHORITY.—The Secretary may award grants
+to, and enter into cooperative agreements with, IVOs and
+entities seeking licensure as IVOs for the following pur-
+poses:
+(1) Developing and validating benchmarks,
+metrics, and methodologies for assessing cata-
+strophic risk and the adequacy of its mitigation.
+(2) Recruiting and training personnel qualified
+to conduct IVO assessments.
+(3) Defraying the costs of preparing an applica-
+tion for licensure under section 4(c)(2).
+(4) Building capacity to assess a category of
+catastrophic risk described in a clause of section
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 100]
+100
+2(6)(A) for which the Secretary, or a report under
+section 16(b), identifies a shortage of licensed IVOs.
+(b) PRIORITIZATION.—In awarding grants under this
+section, the Secretary shall give priority to applicants pro-
+posing to build capacity to assess a category of cata-
+strophic risk described in a clause of section 2(6)(A) for
+which fewer than 2 licensed IVOs have capacity (within
+the meaning of section 11(b)(3)(B)), and to applicants
+proposing to build capacity to assess the risks described
+in section 2(6)(A)(v).
+(c) LIMITATIONS.—A grant or cooperative agreement
+under this section—
+(1) may not be used to pay for the performance
+of any IVO assessment of a particular frontier devel-
+oper;
+(2) may not be awarded to an entity controlled
+by, or under common control with, a frontier devel-
+oper; and
+(3) shall not be considered in determining
+whether an applicant satisfies the findings required
+under section 4(c)(2)(B).
+(d) REPORT.—The Secretary shall include in each re-
+port under section 16(a) a description of each grant
+awarded and cooperative agreement entered into under
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 101]
+101
+this section, including the recipient, the amount, and the
+purpose.
+SEC. 13. ENFORCEMENT.
+(a) REPORTS BY IVOS AND REFERRALS BY THE SEC-
+RETARY.—
+(1) REPORTS
+BY
+IVOS.—An IVO that deter-
+mines that a very large frontier developer has vio-
+lated section 11 shall promptly submit a written re-
+port of the violation to the Secretary.
+(2) ACTION
+BY
+THE
+SECRETARY.—Not later
+than 45 days after receiving a report under para-
+graph (1), the Secretary shall—
+(A) refer the violation to the Attorney
+General for enforcement action under this sec-
+tion; or
+(B) issue a written determination, includ-
+ing the reasons for the determination, that the
+report does not warrant referral, and transmit
+such determination and such report to the At-
+torney General.
+(3) DEEMED REFERRAL.—If the Secretary does
+not take an action described in paragraph (2) within
+the period described in that paragraph, the violation
+shall be deemed to have been referred to the Attor-
+ney General for enforcement action under this sec-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 102]
+102
+tion on the day after the end of such period, and the
+Secretary shall transmit the report under paragraph
+(1) to the Attorney General not later than 3 days
+after such day.
+(4) AUTHORITY NOT LIMITED.—A determina-
+tion under paragraph (2)(B) does not limit the au-
+thority of the Attorney General under subsection (c)
+to bring an action with respect to the violation.
+(5) NOTICE OF APPARENT VIOLATIONS.—
+(A) IN GENERAL.—If the Secretary deter-
+mines, on the basis of any information available
+to the Secretary, that a frontier developer has
+apparently violated this Act, the Secretary may
+transmit to the Attorney General a written no-
+tice that identifies the developer, the provision
+apparently violated, and a summary of the facts
+on which the determination is based.
+(B) AUDIT
+FINDINGS.—An audit report
+submitted under section 9(c) that states that a
+large frontier developer failed to comply with its
+frontier AI framework shall be treated as a de-
+termination of an apparent violation of section
+9 for purposes of subparagraph (A), unless the
+Secretary determines in writing, not later than
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 103]
+103
+30 days after receiving the report, that no viola-
+tion is apparent.
+(C) CONTENT
+AND
+EFFECT.—A notice
+under this paragraph is not a referral under
+paragraph (2) and does not limit the authority
+of the Attorney General under subsection (c).
+The Attorney General may rely on a notice
+under this paragraph to satisfy the certification
+required under subsection (e)(2).
+(b) CIVIL PENALTIES.—
+(1) FRONTIER DEVELOPERS.—A frontier devel-
+oper shall be subject to a civil penalty of not more
+than the greater of $1,000,000 per violation or 3
+percent of the global annual revenue of such devel-
+oper per violation, if such developer—
+(A) violates section 7, 8, 9, or 10, sub-
+section (d) or (f) of this section, or a corrective
+action order issued under section 15(m); or
+(B) is a very large frontier developer that
+violates subsection (b), (e), (g), (h), (i), (j), (k),
+(q), or (s) of section 11, or that makes a mate-
+rial misrepresentation or omission in a post-as-
+sessment report submitted under subsection (g)
+of such section.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 104]
+104
+(2) REGISTRATION.—A large frontier developer
+that develops, deploys, or operates a foundation
+model without a disclosure statement filed and re-
+newed as required under section 6, that submits
+false information in such a statement, or that fails
+to timely pay a fee required under subsection (d) of
+such section, shall be subject to a civil penalty of
+$10,000 for each day of noncompliance, which the
+Attorney General may bring an action to collect.
+(3) REPEAT VIOLATIONS.—A frontier developer
+that commits a violation described in paragraph (1)
+after a final judgment, no longer subject to appeal,
+has been entered against such developer in an action
+under subsection (c) for a violation described in that
+paragraph shall be subject, for the subsequent viola-
+tion, to a civil penalty of not more than the greater
+of $3,000,000 per violation or 7 percent of the glob-
+al annual revenue of such developer per violation, in
+lieu of the penalty under paragraph (1).
+(4) IVOS.—An IVO, or any person acting on be-
+half of an IVO, that knowingly makes a material
+misrepresentation or omission in violation of sub-
+section (l) of section 11 shall be subject to a civil
+penalty of not more than $1,000,000 per violation.
+In determining the amount of the penalty, the court
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 105]
+105
+shall take into account the factors described in para-
+graph (5), as applicable. A penalty under this para-
+graph is in addition to, and does not limit, any ac-
+tion by the Secretary under section 4(c)(2).
+(5) FACTORS.—In determining the amount of a
+civil penalty under this subsection, the court shall
+take into account—
+(A) the nature, circumstances, extent, and
+gravity of the violation, including the degree to
+which it contributed to a catastrophic risk;
+(B) whether the violation was intentional
+or the result of gross negligence;
+(C) the history of prior violations by the
+developer;
+(D) whether the developer promptly dis-
+closed and corrected the violation; and
+(E) the ability of the developer to pay and
+the effect of the penalty on the developer’s abil-
+ity to continue the activities required by this
+Act.
+(6) GLOBAL ANNUAL REVENUE.—For purposes
+of this subsection, the term ‘‘global annual revenue’’
+means, with respect to a frontier developer, the total
+worldwide gross revenue of such developer, together
+with each affiliate of such developer, without dupli-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 106]
+106
+cation, for the fiscal year preceding the fiscal year
+in which the violation occurred.
+(c) ACTION BY ATTORNEY GENERAL.—
+(1) IN GENERAL.—The Attorney General may
+bring an action to collect a civil penalty under sub-
+section (b) and for equitable relief to ensure compli-
+ance with this Act, a regulation prescribed under
+this Act, or an order issued under this Act.
+(2) NOTICE AND OPPORTUNITY TO CURE.—
+(A) IN GENERAL.—The Attorney General
+may bring an action under paragraph (1) for a
+violation of section 9(a)(3) only if—
+(i) the Attorney General, in consulta-
+tion with the Secretary, has provided to
+the large frontier developer a written no-
+tice that describes the alleged violation;
+and
+(ii) at least 30 days have passed since
+the date on which such notice was pro-
+vided.
+(B) EFFECT OF CURE.—If a large frontier
+developer cures the alleged violation described
+in a notice under subparagraph (A) not later
+than 30 days after the date on which such no-
+tice was provided, such developer shall be treat-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 107]
+107
+ed as having satisfied section 9(a)(3) with re-
+spect to such alleged violation.
+(C) SUBSEQUENT
+VIOLATION.—If, after
+curing an alleged violation under subparagraph
+(B), a large frontier developer again violates
+section 9(a)(3) in the same manner, the Attor-
+ney General may bring an action under para-
+graph (1) without providing a further notice
+under subparagraph (A).
+(3) RELATION
+TO
+GUIDANCE.—The Attorney
+General may not bring an action under paragraph
+(1) for a violation of section 9(a)(3) solely on the
+basis that a large frontier developer has carried out
+the requirements of section 9(a) in a manner that is
+inconsistent with any guidance issued under section
+4(b)(1).
+(d) FALSE OR MISLEADING STATEMENTS.—
+(1) IN
+GENERAL.—A frontier developer shall
+not make a materially false or misleading statement
+about catastrophic risk from its foundation models
+or its management of catastrophic risk. A large fron-
+tier developer shall not make a materially false or
+misleading statement about its implementation of, or
+compliance with, its frontier AI framework. A fron-
+tier developer shall not make a materially false or
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 108]
+108
+misleading statement in any publication, submission,
+or filing made pursuant to this Act.
+(2) EXCEPTION.—Paragraph (1) does not apply
+to a statement that was made in good faith and was
+reasonable under the circumstances.
+(e) ACCESS BY THE ATTORNEY GENERAL.—
+(1) IN
+GENERAL.—The Secretary is the pri-
+mary recipient of the reports and other submissions
+required by this Act. The Attorney General shall
+have access to such reports and submissions only as
+provided in this subsection, in subsection (a), in sec-
+tion 10(d), and as otherwise provided in this Act.
+(2) REQUESTS.—The Attorney General may re-
+quest in writing from the Secretary any report, sum-
+mary, or other material submitted to the Secretary
+under this Act that the Attorney General certifies is
+needed for an investigation or action under section
+15(l), section 14(e), or subsection (c). The Secretary
+shall grant such a request not later than 14 days
+after receiving it, unless the Secretary determines in
+writing that disclosure would compromise an ongo-
+ing law enforcement or national security investiga-
+tion.
+(3) SHARING BY THE SECRETARY.—The Sec-
+retary may transmit to the Attorney General any
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 109]
+109
+material submitted to the Secretary under this Act
+that the Secretary determines is relevant to an in-
+vestigation or action described in paragraph (2).
+(f) NONINTERFERENCE WITH GOVERNMENT COM-
+MUNICATIONS.—Notwithstanding any contract, nondisclo-
+sure agreement, confidentiality requirement, security pro-
+tocol, or policy, a third party retained under section 9(c),
+an IVO, and the personnel of the third party or IVO may
+communicate directly with the Secretary or any Federal
+officer designated by the Secretary concerning matters
+within the responsibilities of the third party or IVO under
+this Act. A frontier developer may not prohibit, restrict,
+condition, require prior approval or notice of, or retaliate
+for a communication described in this subsection. A com-
+munication described in this subsection does not constitute
+a breach of any contractual duty of confidentiality.
+(g) SINGLE PENALTY.—A single act or omission that
+violates more than one provision of this Act, or of an order
+issued under this Act, shall be subject to not more than
+one civil penalty under this section, and any amount recov-
+ered for such act or omission under one provision shall
+be credited against any recovery for such act or omission
+under another provision.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 110]
+110
+SEC. 14. NEAR-MISS PENALTIES.
+(a) FINDINGS AND PURPOSE.—Congress finds that
+catastrophic harm arising from foundation models may ex-
+ceed the amount that could practically be recovered from
+a frontier developer in civil actions, and that near misses
+reveal risks of that harm, including risks that regulators
+cannot practically anticipate in advance. The purpose of
+this section is to ensure that the civil penalties a frontier
+developer may expect to incur under this section are pro-
+portionate to the expected value of that harm arising from
+its foundation models.
+(b) PROHIBITION.—
+(1) IN GENERAL.—A frontier developer violates
+this subsection each time a covered near miss occurs
+with respect to a foundation model of the developer.
+(2) EVALUATIONS.—Paragraph (1) does not
+apply to a covered near miss that occurs during an
+evaluation or red-teaming exercise designed to elicit
+the conduct, failure, bypass, circumvention, or deg-
+radation involved, unless the covered near miss re-
+sults in a compromise of the environment in which
+the evaluation or exercise is conducted.
+(c) CIVIL PENALTY.—
+(1) IN GENERAL.—A frontier developer shall be
+subject to a civil penalty, in the amount determined
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 111]
+111
+under subsection (d), for each violation of subsection
+(b).
+(2) NO FAULT REQUIRED.—A frontier devel-
+oper is subject to a civil penalty under paragraph
+(1) without regard to whether the developer acted
+intentionally, knowingly, recklessly, or negligently,
+and without regard to whether the developer com-
+plied with any other provision of this Act.
+(3) UNREPORTED NEAR MISSES.—If a frontier
+developer fails to report a covered near miss as re-
+quired by section 8(b), the amount of the civil pen-
+alty for that covered near miss shall be 10 times the
+amount otherwise determined under subsection (d),
+unless the developer reported the covered near miss
+not later than 7 days after the deadline for the re-
+port under section 8(b)(2) and before the Secretary
+learned of the covered near miss from another
+source.
+(d) AMOUNT.—
+(1) IN GENERAL.—The civil penalty for a cov-
+ered near miss shall equal the sum, for each cat-
+egory of catastrophic risk described in a clause of
+section 2(6)(A) in which the covered near miss re-
+veals a risk, of the product of—
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 112]
+112
+(A) the expected value of the practically
+noncompensable catastrophic harm from a sin-
+gle materialization of the risk revealed in that
+category; and
+(B) the ratio of the expected number of
+materializations of that risk to the expected
+number of covered near misses arising from
+that risk that would be reported to or otherwise
+become known to the Secretary.
+(2) RISK REVEALED.—The risk revealed by a
+covered near miss is the potential for the failure, by-
+pass,
+circumvention,
+degradation,
+conduct,
+or
+exfiltration involved in the covered near miss, or for
+any recurrence of it or substantially similar occur-
+rence, to result in catastrophic harm.
+(3) EX ANTE STANDARD.—In an action under
+subsection (e), the court shall determine each ex-
+pected value, expected number, and ratio under
+paragraph (1) as a reasonable person in the position
+of the frontier developer would have assessed it im-
+mediately before the covered near miss, had that
+person exercised reasonable diligence in identifying
+and assessing the risks of the model. The assess-
+ment shall take into account theoretical and empir-
+ical grounds for expecting catastrophic risk from
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 113]
+113
+foundation models of comparable capability, in addi-
+tion to evidence specific to the model, and the ab-
+sence of evidence specific to the model or to the risk
+revealed shall not by itself establish that the person
+would have assessed that risk as negligible. In mak-
+ing the determination under this paragraph, the
+court may consider the covered near miss, any inves-
+tigation of it, and any other information available at
+the time of the determination as evidence of what
+that diligence would have revealed.
+(4) PRESUMPTIVE RATIOS.—The Secretary may
+by regulation establish presumptive values of the
+ratio described in paragraph (1)(B) for categories of
+covered near misses, and shall do so for any cat-
+egory for which 3 or more civil penalties have been
+recovered under this section. A presumptive value
+shall apply unless the Attorney General or the fron-
+tier developer demonstrates that a different value is
+more accurate for a particular covered near miss.
+The Secretary shall review each presumptive value
+not less frequently than every 2 years.
+(5) INFORMATION.—The Secretary may require
+a frontier developer to submit such information as
+the Secretary determines necessary to investigate a
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 114]
+114
+covered near miss and to establish presumptive val-
+ues under paragraph (4).
+(6)
+VALUATION.—In
+determining
+expected
+value under paragraph (1)(A), the court shall value
+death, injury, and damage to or loss of property
+using methods consistent with those generally used
+by Federal agencies in regulatory analysis.
+(e) ACTION BY ATTORNEY GENERAL.—
+(1) IN GENERAL.—The Attorney General may
+bring a civil action in an appropriate district court
+of the United States to recover a civil penalty under
+this section.
+(2) REFERRAL.—Not later than 90 days after
+a covered near miss becomes known to the Sec-
+retary, the Secretary shall refer it to the Attorney
+General or issue a written determination, with rea-
+sons, that referral is not warranted. If the Secretary
+does neither within that period, the covered near
+miss shall be deemed referred. A determination that
+referral is not warranted does not limit the authority
+of the Attorney General under paragraph (1).
+(f) RELATIONSHIP TO OTHER PROVISIONS.—
+(1) ADDITIONAL
+PENALTY.—Notwithstanding
+section 13(g), a civil penalty under this section is in
+addition to any other penalty under this Act, and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 115]
+115
+neither shall be credited against or reduced by the
+other.
+(2) EFFECT
+OF
+VIOLATION.—A violation of
+subsection (b) shall not be treated as a violation of
+this Act for purposes of any provision of this Act
+other than this section. The assessment or payment
+of a civil penalty under this section shall not con-
+stitute a finding that a frontier developer failed to
+exercise reasonable care.
+(g) DEFINITIONS.—In this section:
+(1) CAPACITY TO PAY.—The term ‘‘capacity to
+pay’’ means, with respect to a frontier developer and
+an occurrence of catastrophic harm, the sum of—
+(A) the net amount the assets of the devel-
+oper would yield in an orderly liquidation, after
+liabilities other than claims arising from the
+catastrophic harm, taking into account the ef-
+fect of the catastrophic harm on the value of
+those assets; and
+(B) the amount of insurance, indemnity,
+guarantee, or other financial assurance avail-
+able to satisfy claims against the developer aris-
+ing from the catastrophic harm.
+(2) CATASTROPHIC
+HARM.—The term ‘‘cata-
+strophic harm’’ means harm of the kind and mag-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 116]
+116
+nitude described in section 2(6)(A), resulting from
+the materialization of a catastrophic risk.
+(3) COVERED NEAR MISS.—The term ‘‘covered
+near miss’’ means a critical safety incident described
+in subparagraph (A), (C), or (D) of section 2(7) that
+does not result in catastrophic harm.
+(4) EXPECTED VALUE; EXPECTED NUMBER.—
+The terms ‘‘expected value’’ and ‘‘expected number’’
+mean the probability-weighted average value or num-
+ber.
+(5) PRACTICALLY
+NONCOMPENSABLE
+CATA-
+STROPHIC
+HARM.—The term ‘‘practically non-
+compensable catastrophic harm’’ means, with respect
+to a frontier developer, catastrophic harm to the ex-
+tent that its value exceeds the capacity to pay of the
+developer.
+SEC. 15. EMERGENCY AND CORRECTIVE ORDERS.
+(a) AUTHORITY.—
+(1) IN GENERAL.—The Secretary may issue an
+emergency order suspending or restricting a frontier
+developer’s development, deployment, or internal use
+of a foundation model upon finding that such devel-
+opment, deployment, or internal use of that model
+presents an imminent risk.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 117]
+117
+(2) EMERGENCY ORDER.—In this section, the
+term ‘‘emergency order’’ means a provisional order
+issued under subsection (e) or a final order issued
+under subsection (f).
+(3) SCOPE.—A suspension or restriction under
+this section—
+(A) may apply to the whole or any part of
+the development, deployment, or internal use of
+the foundation model, including development,
+deployment, or internal use by or with respect
+to particular persons or categories of persons,
+for particular purposes or uses, or through par-
+ticular means or channels of access; and
+(B) may be defined by reference to the
+presence or absence of specified facts or cir-
+cumstances of such development, deployment,
+or internal use, including specified safeguards
+or security measures.
+(b) FINDING.—
+(1) IN WRITING.—A finding under subsection
+(a) shall be set forth in a written statement that in-
+cludes the factual basis for the finding, the evidence
+on which the Secretary relied, the principal reasons
+for the Secretary’s determination, including a re-
+sponse to any evidence that the frontier developer
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 118]
+118
+has submitted under subsection (j), and the reasons
+a less restrictive suspension or restriction would not
+adequately address the imminent risk.
+(2) TECHNICAL ASSESSMENT.—If the Secretary
+has published methods bearing on the finding, the
+Secretary shall, before the Secretary makes the find-
+ing, prepare a technical assessment applying such
+methods to the frontier developer’s development, de-
+ployment, or internal use, and the Secretary shall in-
+clude such assessment with the written statement
+under paragraph (1).
+(3) FINAL AUTHORITY.—The authority to make
+a finding under subsection (a) and to issue, renew,
+or rescind an emergency order under this section is
+vested in the Secretary.
+(c) ORDER.—
+(1) CONTENTS.—An emergency order shall—
+(A) identify the frontier developer subject
+to the order and the foundation model or mod-
+els to which the order applies;
+(B) describe, with reasonable particularity,
+the acts, practices, or circumstances in the de-
+velopment, deployment, or internal use of such
+model or models from which the imminent risk
+arises;
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 119]
+119
+(C) state, in the case of a provisional
+order, the preliminary basis for the order, in-
+cluding the evidence on which the Secretary re-
+lied and the reasons a less restrictive suspen-
+sion or restriction would not adequately address
+the imminent risk, and in the case of a final
+order, include the written statement required by
+subsection (b)(1);
+(D) describe the suspensions or restrictions
+imposed;
+(E) include a timeline for compliance with
+the order;
+(F) state the criteria for rescission of the
+order under subsection (g); and
+(G) if corrective action by the frontier de-
+veloper could cause such development, deploy-
+ment, or internal use to no longer present an
+imminent risk, describe such corrective action.
+(2) RULE OF CONSTRUCTION.—The identifica-
+tion or availability of corrective action described in
+paragraph (1)(G) shall not be a precondition to the
+issuance of an emergency order.
+(d) EFFECTIVENESS AND APPLICATION.—
+(1) EFFECTIVENESS.—An emergency order is
+effective upon service on the frontier developer and,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 120]
+120
+unless set aside, limited, or suspended under sub-
+section (k), remains effective and enforceable until it
+lapses under subsection (e)(3) or subsection (f)(2) or
+is rescinded under subsection (g).
+(2) PERSONS
+BOUND.—An emergency order
+binds the frontier developer subject to the order,
+each affiliate of such developer, and the successors
+and assigns of such developer and its affiliates, and
+any other person who, with actual notice of the
+order, acts in concert or participation with such de-
+veloper, affiliate, successor, or assignee in the devel-
+opment, deployment, or internal use suspended or
+restricted by the order.
+(3) MODIFIED AND DERIVED MODELS.—
+(A) MODIFIED MODELS.—Unless the order
+provides otherwise, an emergency order applies
+to any model produced by modification of the
+weights or parameters of a foundation model
+identified in the order under subsection (c)(1),
+including by fine-tuning, reinforcement learn-
+ing, quantization, pruning, or merging with an-
+other model.
+(B) DERIVED MODELS.—Unless the order
+provides otherwise, an emergency order also ap-
+plies to any model developed after service of the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 121]
+121
+order that is trained, in substantial part, on the
+outputs, weights, or internal representations of
+a foundation model identified in the order.
+(C) RULE OF CONSTRUCTION.—Nothing in
+this paragraph shall be construed to limit the
+authority of the Secretary to identify a model in
+an emergency order under subsection (c)(1), or
+by amendment to such order.
+(e) PROVISIONAL ORDERS.—
+(1) IN GENERAL.—Notwithstanding subsection
+(a)(1), the Secretary may issue a provisional order
+before making the finding required by subsection
+(a), upon a preliminary determination that the fron-
+tier developer’s development, deployment, or internal
+use of a foundation model presents an imminent
+risk. A provisional order may be issued whether or
+not a technical assessment under subsection (b)(2)
+has been prepared.
+(2) NOTICE AND OPPORTUNITY TO CURE.—Be-
+fore issuing a provisional order, the Secretary shall
+provide the frontier developer notice and an oppor-
+tunity to cure and to be heard, unless the Secretary
+determines that the imminence of the risk forecloses
+such notice and opportunity, in which case the Sec-
+retary shall set forth such determination, and the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 122]
+122
+basis therefor, in writing, and serve such determina-
+tion with the provisional order.
+(3) LAPSE.—
+(A) IN
+GENERAL.—A provisional order
+shall lapse upon the earlier of—
+(i) the date that is 45 days after the
+date of service of the provisional order on
+the frontier developer; or
+(ii) the date on which a final order is
+issued under subsection (f) suspending or
+restricting the same or substantially simi-
+lar development, deployment, or internal
+use.
+(B) ORDERS ISSUED WITHOUT NOTICE.—
+If a provisional order is issued without notice
+and an opportunity to cure pursuant to a deter-
+mination under paragraph (2), the Secretary
+shall, promptly after service of the order, pro-
+vide the frontier developer an opportunity to
+cure, and subparagraph (A) shall apply to the
+order.
+(C) PENDING
+CIVIL
+ACTION.—Notwith-
+standing subparagraph (A)(i), if a civil action
+under subsection (f)(4) is commenced before a
+provisional order lapses, the provisional order
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 123]
+123
+shall remain in effect until the date that is 7
+days after the date on which the district court
+decides the civil action.
+(4) SUCCESSIVE
+PROVISIONAL
+ORDERS.—The
+Secretary may not issue a provisional order to a
+frontier developer suspending or restricting the same
+or substantially similar development, deployment, or
+internal use as a prior provisional order, except on
+the basis of facts and circumstances materially dif-
+ferent from those on which the prior provisional
+order rested.
+(f) FINAL ORDERS.—
+(1) IN GENERAL.—The Secretary may issue a
+final order if—
+(A) a provisional order suspending or re-
+stricting the same or substantially similar devel-
+opment, deployment, or internal use is in effect
+at the time the Secretary issues the final order;
+(B) the Secretary has made the finding re-
+quired by subsection (a), set forth in the writ-
+ten statement required by subsection (b)(1);
+and
+(C) the United States District Court for
+the District of Columbia has authorized the
+final order in a civil action under paragraph
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 124]
+124
+(4), upon determining that the Secretary has
+established by a preponderance of the evidence
+that—
+(i) the development, deployment, or
+internal use to be suspended or restricted
+presents an imminent risk; and
+(ii) suspension or restriction is reason-
+ably necessary to address the imminent
+risk.
+(2) LAPSE.—Except as provided in paragraph
+(4)(B), a final order shall lapse upon the date that
+is 90 days after the date on which it is issued.
+(3) RENEWAL.—The Secretary may renew a
+final order for one or more successive periods of not
+more than 90 days each if, before the final order
+lapses, the Secretary makes a new finding under
+subsection (a), in accordance with subsection (b),
+based on the facts as they exist at the time of re-
+newal, and the district court authorizes the renewal
+under paragraph (4). A renewal shall be treated as
+a final order for purposes of paragraph (1)(C) and
+subsection (k).
+(4) JUDICIAL AUTHORIZATION.—
+(A) CIVIL ACTION.—The Attorney General,
+at the request of the Secretary, may bring a
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 125]
+125
+civil action against a frontier developer in the
+United States District Court for the District of
+Columbia for an order authorizing the Sec-
+retary to issue or renew a final order.
+(B) EFFECT ON LAPSE.—If the civil action
+is commenced before a provisional order or final
+order lapses, the provisional order or final order
+shall remain in effect until the date that is 7
+days after the date on which the district court
+decides the civil action.
+(g) RESCISSION.—
+(1) REQUIRED
+RESCISSION.—The Secretary
+shall rescind an emergency order, in whole or in
+part, if—
+(A) the criteria for rescission stated in the
+order under subsection (c)(1)(F) are satisfied;
+or
+(B) the development, deployment, or inter-
+nal use suspended or restricted by the order
+would not present an imminent risk if the order
+were rescinded to that extent.
+(2) WRITTEN
+DETERMINATION.—A rescission
+under this subsection, and any denial of an applica-
+tion under paragraph (3), shall be set forth in a
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 126]
+126
+written determination stating the basis therefor,
+which shall be served on the frontier developer.
+(3) APPLICATION.—A frontier developer subject
+to an emergency order may apply to the Secretary
+for rescission of the order in whole or in part. The
+Secretary shall grant or deny the application not
+later than 14 days after its receipt.
+(4) SUCCESSIVE APPLICATIONS.—Following the
+denial of an application under paragraph (3), the
+Secretary may summarily deny a subsequent appli-
+cation respecting the same order that does not rest,
+in substantial part, on facts or circumstances arising
+after, or not reasonably available at the time of, the
+prior application.
+(h) PUBLICATION.—
+(1) IN GENERAL.—The Secretary shall publish
+each final order issued under subsection (f), each re-
+newal of a final order under subsection (f)(3), and
+each written determination under subsection (g)(2)
+rescinding an order in whole or in part, subject to
+paragraph (2).
+(2) REDACTIONS.—Before publishing an order,
+renewal, or rescission under paragraph (1), the Sec-
+retary may make a redaction in such publication to
+protect a trade secret, risk-prevention mechanisms,
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 127]
+127
+or the cybersecurity, of the frontier developer, to
+protect public safety or the national security of the
+United States, or to comply with Federal or State
+law. If the Secretary makes such a redaction, the
+Secretary shall include in the publication informa-
+tion relating to the character of, and a justification
+for, such redaction.
+(i) CONGRESSIONAL NOTIFICATION.—
+(1) NOTICE
+OF
+ORDERS.—Not later than 3
+days after issuing an emergency order, or renewing
+a final order under subsection (f)(3), the Secretary
+shall submit to the appropriate congressional com-
+mittees—
+(A) a copy of the order;
+(B) in the case of a final order or renewal,
+the written statement required by subsection
+(b)(1), and in the case of a provisional order,
+a statement of the preliminary basis for the
+order;
+(C) any technical assessment prepared
+under subsection (b)(2); and
+(D) in the case of a provisional order
+issued without notice and an opportunity to
+cure, the Secretary’s written determination
+under subsection (e)(2).
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 128]
+128
+(2) NOTICE OF DISPOSITION.—Not later than 7
+days after an emergency order is rescinded, lapses,
+or is set aside, limited, suspended, or stayed in
+whole or in part by the Secretary or a court, the
+Secretary shall notify the appropriate congressional
+committees of such disposition and its basis.
+(3) FORM.—Each submission under this sub-
+section shall be in unclassified form to the maximum
+extent practicable, but may include a classified
+annex.
+(4) PERIODIC
+REPORT.—Not less frequently
+than semiannually, the Secretary shall submit to the
+appropriate congressional committees a report on
+the exercise of authority under this section, includ-
+ing each order issued, renewed, rescinded, or lapsed
+during the period; the outcome of each action or
+proceeding under subsection (f)(4), subsection (k),
+and subsection (l); and any changes to the methods
+published by the Secretary bearing on findings
+under this section.
+(j) DEVELOPER EVIDENCE.—A frontier developer
+subject to an emergency order may at any time submit
+to the Secretary evidence bearing on the emergency order.
+The Secretary shall include the evidence in the record of
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 129]
+129
+the order and may supplement the preliminary basis or
+written statement for the order in response.
+(k) JUDICIAL REVIEW.—
+(1) AVAILABILITY OF REVIEW.—A frontier de-
+veloper subject to an emergency order may bring a
+civil action in the United States District Court for
+the District of Columbia for judicial review of the
+emergency order at any time after service of the
+emergency order, without regard to whether the
+emergency order is final agency action for purposes
+of section 704 of title 5, United States Code.
+(2) EXCLUSIVE
+JURISDICTION
+AND
+EXPEDI-
+TION.—Notwithstanding any other provision of law,
+the United States District Court for the District of
+Columbia shall have exclusive jurisdiction over any
+civil action under subsection (f)(4) and any civil ac-
+tion seeking judicial review of, or any order enjoin-
+ing, setting aside, limiting, suspending, staying, or
+otherwise affecting the effectiveness or enforcement
+of, an emergency order under this section. The court
+shall expedite the action to the greatest possible ex-
+tent, and shall establish a schedule for the pro-
+ceeding not later than 10 days after the action is
+filed.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 130]
+130
+(3) NO AUTOMATIC STAY.—The filing of a civil
+action referenced in paragraph (2) shall not operate
+as a stay of the emergency order unless the district
+court orders otherwise.
+(4) STANDARD OF REVIEW.—The district court
+may set aside, limit, suspend, or stay an emergency
+order only if the court determines that the emer-
+gency order is arbitrary, capricious, an abuse of dis-
+cretion, or otherwise not in accordance with law. The
+court shall consider the record of the emergency
+order, including any evidence submitted by the fron-
+tier developer under subsection (j) and any response
+of the Secretary.
+(5) ENFORCEMENT PROCEEDINGS.—The valid-
+ity of an emergency order may not be reexamined in
+an action under subsection (l).
+(6) APPEAL.—An appeal from a final judgment
+of the district court in an action referenced in para-
+graph (2) may be taken to the United States Court
+of Appeals for the District of Columbia Circuit not
+later than 30 days after the date of the judgment.
+The court of appeals shall expedite the appeal to the
+greatest possible extent. It shall be the duty of every
+court of the United States to advance on the docket
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 131]
+131
+and to expedite the disposition of any action or ap-
+peal under this subsection.
+(7) CONSTITUTIONAL CLAIMS.—Nothing in this
+subsection shall be construed to preclude the juris-
+diction of a court of the United States over a claim
+that this section, or the structure or authority of the
+Secretary under this Act, violates the Constitution of
+the United States.
+(l) ENFORCEMENT.—
+(1) CIVIL PENALTY.—A person bound by an
+emergency order under subsection (d)(2) that vio-
+lates the order shall be subject to a civil penalty of
+not more than $10,000,000 per violation. For pur-
+poses of this paragraph, each day during which a
+violation continues constitutes a separate violation.
+(2) ACTION BY ATTORNEY GENERAL.—The At-
+torney General may bring a civil action in the
+United States District Court for the District of Co-
+lumbia to enforce an emergency order, to collect a
+civil penalty under paragraph (1), or both. In such
+an action, upon a showing that a person has vio-
+lated, or is about to violate, an emergency order, the
+court shall issue an injunction, restraining order, or
+other order requiring compliance, without the show-
+ing of irreparable harm or the inadequacy of other
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 132]
+132
+remedies at law otherwise required for equitable re-
+lief.
+(3) CRIMINAL PENALTY.—A person that will-
+fully violates, or willfully directs, induces, or pro-
+cures a violation of, an emergency order shall be
+fined not more than $1,000,000 per violation, im-
+prisoned not more than 10 years, or both.
+(m) CORRECTIVE ACTION ORDERS.—
+(1) IN GENERAL.—The Secretary may issue a
+corrective action order requiring a frontier developer
+to implement one or more corrective actions upon
+finding, in a written statement served on the frontier
+developer that identifies the facts and technical evi-
+dence on which the Secretary relied, that—
+(A) the corrective actions are reasonably
+necessary to prevent or materially reduce a cat-
+astrophic risk, or a substantial risk to national
+security, public health, public safety, or critical
+infrastructure (as defined in section 1016(e) of
+the Critical Infrastructures Protection Act of
+2001 (42 U.S.C. 5195c(e))), arising from the
+frontier developer’s development, deployment, or
+internal use of a foundation model; and
+(B) no feasible, materially less burdensome
+alternative that the frontier developer or an
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 133]
+133
+IVO of the frontier developer has timely identi-
+fied would provide comparable protection, tak-
+ing into account, in determining burden, the
+costs of compliance and any reduction in, or
+delay of, the benefits of the activity or activities
+subject to the order.
+(2) PROCEDURE.—Before issuing a corrective
+action order, the Secretary shall provide the frontier
+developer notice of the proposed corrective action
+order and not less than 14 days to respond in writ-
+ing. If the Secretary finds in writing that a risk that
+the corrective action order addresses requires imme-
+diate action, the Secretary may issue the corrective
+action order without prior notice, and shall affirm,
+narrow, or rescind the corrective action order not
+later than 14 days after receiving a written response
+contesting the corrective action order from the fron-
+tier developer.
+(3) EFFECT.—A corrective action order under
+this subsection is effective upon service, binds the
+persons described in subsection (d)(2), and applies
+to modified and derived models as provided in sub-
+section (d)(3).
+(4) NARROWING
+AND
+RESCISSION.—The Sec-
+retary may at any time narrow or rescind a correc-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 134]
+134
+tive action order and shall do so upon determining
+that a requirement of the corrective action order no
+longer satisfies paragraph (1).
+(5) RELATION TO GUIDANCE.—The Secretary
+may not issue a corrective action order solely on the
+basis that a frontier developer has acted in a man-
+ner that is inconsistent with guidance issued under
+section 4(b), but may consider the guidance in mak-
+ing a finding under paragraph (1).
+(6) PUBLICATION
+AND
+NOTIFICATION.—The
+Secretary shall publish each corrective action order
+in accordance with section 11(r)(4), and shall submit
+the corrective action order and the written statement
+under paragraph (1) to the appropriate congres-
+sional committees not later than 3 days after issuing
+the order.
+(7) JUDICIAL REVIEW AND ENFORCEMENT.—
+Subsection (k) applies to a corrective action order in
+the same manner as subsection (k) applies to an
+emergency order. If the court determines that the
+Secretary’s finding under paragraph (1)(B) was in-
+adequately explained, the court shall remand the
+corrective action order to the Secretary without
+vacating it, unless the court finds that the order is
+unlikely to be sustained on remand. In an action
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 135]
+135
+under section 13(c) with respect to a corrective ac-
+tion order, the validity of the corrective action order
+may not be reexamined, and the court shall issue an
+injunction upon a showing that the corrective action
+order has been or is about to be violated, without
+the showing of irreparable harm or the inadequacy
+of other remedies at law otherwise required for equi-
+table relief. An action under section 13(c) to enforce
+a corrective action order, or to collect a civil penalty
+for a violation of a corrective action order, shall be
+brought in the United States District Court for the
+District of Columbia.
+SEC. 16. REPORTS TO CONGRESS.
+(a) REPORTS OF THE SECRETARY.—Not later than
+18 months after the date of the enactment of this Act,
+and annually thereafter, the Secretary shall submit to the
+appropriate congressional committees a report that in-
+cludes—
+(1) for the annual period covered by such re-
+port, anonymized and aggregated information about
+the critical safety incidents and reports of internal
+use, if any, that have been reviewed by the Secretary
+pursuant to section 8(a)(3), excluding any informa-
+tion that would compromise a trade secret, risk-pre-
+vention mechanisms, or the cybersecurity of a fron-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 136]
+136
+tier developer, public safety, or the national security
+of the United States;
+(2) for such annual period, the number of re-
+ports received by the Secretary under paragraph (1)
+of subsection (a) of section 13, the number of such
+reports referred, determined not to warrant referral,
+or deemed referred under such subsection, and the
+median time from receipt to disposition of such re-
+ports;
+(3) for such annual period, the number and ag-
+gregate amount of civil penalties recovered under
+section 14, by category of catastrophic risk described
+in a clause of section 2(6)(A);
+(4) any gaps the Secretary identifies in the
+legal authorities of the Secretary to ensure accept-
+able levels of catastrophic risk mitigation; and
+(5) any other information the Secretary deter-
+mines necessary to inform Congress of the imple-
+mentation of this Act.
+(b) GOVERNMENT ACCOUNTABILITY OFFICE REPORT
+ON THE MARKET FOR IVOS.—
+(1) ANNUAL REPORT.—Not later than 2 years
+after the date of the enactment of this Act, and an-
+nually thereafter, the Comptroller General of the
+United States shall submit to the appropriate con-
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 137]
+137
+gressional committees a report on the state of the
+market for IVOs licensed under section 11.
+(2) CONTENTS.—Each report submitted under
+paragraph (1) shall include the following:
+(A) An assessment of the state of the mar-
+ket for IVOs, including the number of licensed
+IVOs (or, if no IVO has been licensed, the rea-
+sons), their capacity to meet demand for IVO
+assessments, their areas of specialization, and
+any barriers to entry or other factors affecting
+the development of a competitive and robust
+IVO market.
+(B) An evaluation of the degree to which
+IVOs are independent from the artificial intel-
+ligence industry, including any factors that
+threaten such independence.
+(C) An assessment of whether additional
+safeguards for the independence of IVOs are
+warranted and feasible, in light of the number,
+capacity, and specialization of licensed IVOs,
+including—
+(i) rotation of IVOs, or of the per-
+sonnel of an IVO assigned to a frontier de-
+veloper, after a specified period of engage-
+ment; and
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 138]
+138
+(ii) the extent to which the assign-
+ment and compensation mechanism under
+section 11(s) should be expanded or modi-
+fied, or other pooled funding arrangements
+adopted, so that payment for IVO assess-
+ments is made through a common fund
+and not directly by the frontier developer
+being assessed.
+(D) Recommendations for legislative or ad-
+ministrative policy changes, including with re-
+spect to the safeguards described in subpara-
+graph (C), that would help ensure the inde-
+pendence of IVOs from the artificial intelligence
+industry.
+SEC. 17. RELATIONSHIP TO STATE LAW.
+(a) IN GENERAL.—Except as provided in subsection
+(b), nothing in this Act, or any regulation prescribed
+under this Act, shall be construed to preempt any law,
+regulation, order, or requirement of a State that is at least
+as protective of persons or property, including personal
+data, as the provisions of this Act, or any regulation pre-
+scribed under this Act.
+(b) EXCEPTIONS.—Subsection (a) does not apply
+with respect to section 8(d)(1), section 10(g)(4), or sub-
+section (n) of section 11.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 139]
+139
+SEC. 18. SEVERABILITY.
+If any provision of this Act, or the application of any
+such provision to any person or circumstance, is held to
+be invalid, the remainder of this Act, and the application
+of the provision to any other person or circumstance, shall
+not be affected.
+SEC. 19. SUNSET.
+(a) IN GENERAL.—Except as provided in subsections
+(b) through (d), this Act shall cease to have effect on the
+date that is 10 years after the date of the enactment of
+this Act.
+(b) CONTINUING EFFECT.—Notwithstanding sub-
+section (a)—
+(1) section 10(g) and section 11(e)(8)(C) shall
+continue to apply to information submitted or ob-
+tained under this Act before the date described in
+subsection (a); and
+(2) the cessation of this Act shall not affect any
+action or proceeding commenced before such date, or
+any civil penalty or other liability incurred for a vio-
+lation occurring before such date, and such an ac-
+tion or proceeding may be commenced and main-
+tained as if this Act had not ceased to have effect.
+(c) INDEPENDENT VERIFICATION FUND.—Amounts
+in the Independent Verification Fund shall remain avail-
+able to pay compensation for services performed before the
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)
+
+[page 140]
+140
+date described in subsection (a). Any balance remaining
+after such payments shall be transferred to the general
+fund of the Treasury.
+(d) EXECUTIVE SCHEDULE.—Effective on the date
+described in subsection (a), section 5315 of title 5, United
+States Code, is amended by striking the item relating to
+the Assistant Secretary of Commerce for AI Security.
+December 3, 2026 (12:05 p.m.)
+G:\M\120TH_PRE\TRAHAN_001.XML
+g:\VHLC\120326\120326.053.xml           (1098788|2)

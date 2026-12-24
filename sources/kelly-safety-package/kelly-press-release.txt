@@ -1,0 +1,109 @@
+Proposal: kelly-safety-package
+Document: Kelly press release
+Kind: official
+Source: https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+Retrieved: 2026-12-23
+
+---
+
+Kelly Pushes to Protect Americans from Most Advanced AI Models with New Legislation - Senator Mark Kelly                                                                                               Skip to content
+
+Newsroom • Press Releases
+
+-   December 16, 2026
+
+Kelly Pushes to Protect Americans from Most Advanced AI Models with New Legislation
+
+The three-bill package sets the rulebook, puts examiners inside AI companies, and holds defense contractors and CEOs accountable
+
+Includes “Emergency Brake” to pause training and use of models found to pose imminent risks
+
+Today, Senator Mark Kelly (D-AZ) introduced three bills to protect Americans from risks posed by the most advanced AI models. Kelly’s proposals establish safety requirements based on the risks posed by the most dangerous AI models, put federal examiners inside the companies building them, require safety assessments before AI is used in high-risk military missions, and penalize companies who break the rules. They provide independent examiners with an “emergency brake” to pause the testing or internal use of models found to pose imminent safety risks. And they also hold defense contractors accountable for concealing known risks, misrepresenting safety findings, or failing to conduct required safety assessments.
+
+The AI Risk Assessment and Safety Act, the Independent AI Examiner Act, and the Defense AI Accountability Act build on A Safety and Security Framework for Frontier AI, a proposal Kelly released last month that draws on decades of experience and is based on how America already treats risks like nuclear materials and weapons systems.
+
+“We keep seeing close calls with AI, but tech companies are still writing their own rules and policing themselves. That’s a real problem that threatens the safety and well-being of Americans. When we found a serious issue with the Space Shuttle, we assessed the situation, we fixed what we found, then we tested it before we launched. With AI, we need independent examiners who identify risks, real consequences for companies that cut corners, and an emergency brake when a model poses a serious threat. That’s how we protect Americans before a near miss becomes a disaster,” said Kelly.
+
+“I appreciate Senator Kelly’s continued leadership on AI issues. The safety bills he is introducing today offer a thoughtful approach to addressing AI risks. It is imperative Congress act quickly and proactively to minimize these risks rather than waiting for something bad to happen first,” said Bharat Ramamurti, former Deputy Director of the White House National Economic Council.
+
+“Ensuring the safety of AI systems inside and outside the national security community is vital for our nation as the capabilities of AI models accelerates. Senator Kelly’s proposed AI legislation takes a serious, workable approach to the national security risks of advanced AI. The Examiner Act borrows a model that already works for oversight of other agencies through technical observers, placing guardrails on frontier labs and keeping AI under human supervision without undermining American innovation. The Defense AI Accountability Act creates clear and strong safety standards for AI use cases, based on safety practices the military already uses and that are proven to work. This makes it more likely our troops have access to the AI systems they need to ensure America’s military remains the best in the world, and that those systems are safe,” said Michael Horowitz, former Deputy Assistant Secretary of Defense, Force Development and Emerging Capabilities.
+
+“Senator Kelly’s Defense AI Accountability Act is an important bill that makes a useful contribution to the ongoing debate over how our government should balance the need to use AI to keep Americans safe against the need to keep Americans safe from AI. The bill would require common-sense safety practices that the military already uses to mitigate risks from other hazardous systems, such as requiring safety cases before AI is used in a context where a failure could cost lives,” said Charlie Bullock, Senior Policy Director, Law AI.
+
+“We need to know what powerful AI systems can do, identify any risks, and have effective oversight to keep them safe. Thoughtful legislation is an important component of this mission,” said Russ Altman, Associate Director, Senior Fellow, Stanford University Human-Centered AI (HAI).
+
+“Frontier AI companies shouldn’t be the only ones deciding when their models are too dangerous. Senator Kelly’s legislation would create a clear, tested standard for dangerous capabilities and give federal examiners the access to see what’s happening inside the labs,” said Jason Goldman, technologist and former White House Chief Digital Officer.
+
+“Senator Kelly is bringing to AI the discipline America has long applied to aviation, nuclear energy and defense: test it, verify it and hold it to a standard before it’s trusted with high-stakes decisions. That rigor is what earns public trust and lets innovation scale. Meeting that standard will take national labs, industry and universities working together, with computer scientists, engineers, ethicists and legal scholars at the same table. The University of Arizona welcomes the opportunity to partner in that work,” said Dr. David Ebert, Chief AI And Data Science Officer, University of Arizona.
+
+“AI systems can threaten national security without ever leaving the lab. As companies race to develop increasingly powerful AI systems (and use AI itself to accelerate that process), it is crucial to ensure that those building these systems are in control and publicly accountable. That requires, at a minimum, knowing what goes on inside frontier labs. But transparency alone offers little reassurance if the government lacks the authority to act on what it learns. Senator Kelly’s Independent AI Examiner Act takes a meaningful step forward by establishing ongoing, independent federal oversight of frontier AI development and empowering regulators to intervene when national security risks demand it. It reflects a principle that has long served our country well: American leadership in powerful technologies must go hand in hand with the ability to manage their risks and protect the public,” said Jonathan Iwry, Fellow, Wharton Accountable AI Lab, The Wharton School, University of Pennsylvania.
+
+“At Arizona State University, we see Artificial Intelligence as a powerful tool for advancing discovery and expanding human capabilities,” said President Crow, President, Arizona State University. “As AI continues to advance, it demands both innovation and a clear-eyed approach to managing risk. Senator Kelly’s legislation recognizes that responsible AI leadership requires a strong foundation of scientific evidence, independent assessment, and accountability and we support his work to ensure that the United States develops this critical capacity.”
+
+“The window is open to make meaningful progress on AI policy, and now is the time to act. Senator Kelly’s proposals are a step in the right direction to ensure that the governance frontier moves just as quickly as the capability frontier,” said Rob Reich Professor, Stanford University and Former Senior Advisor, US AI Safety Institute.
+
+“Frontier AI developers already use AI to build the next generation of AI, largely out of public view, and that work carries grave national security risks. Senator Kelly’s legislation gives the government a way to see it and act quickly if something goes wrong, with federal examiners on site and clear emergency authority. It’s a practical step, and I thank the Senator for his leadership,” said Caroline Jeanmaire, PhD Researcher in Public Policy, University of Oxford.
+
+“Americans have waited too long for Congress to act on AI. Senator Kelly’s package is an important step toward the strong federal law this technology demands. It lays a critical foundation the country has been missing, creates a shared way to measure AI risk, and promotes independent oversight and accountability when AI is used in our military. These are creative, practical ideas Congress can build on, and we look forward to working with Senator Kelly to turn this framework into lasting law,” said Isabel Sunderland, Federal AI Governance & Technology Policy Advocate at Public Citizen.
+
+Background:
+
+The rulebook: AI Risk Assessment and Safety Act
+
+The AI Risk Assessment and Safety Act would:
+
+- Direct NIST and DOE to develop a common federal framework for assessing dangerous AI capabilities and identifying appropriate safeguards.
+
+- Establish a joint AI Safety Council between NIST and DOE.
+
+- Create a risk assessment framework for AI models based on what they can do, with hazard levels and stronger safeguards for the more dangerous ones.
+
+Click here for the full text of the AI Risk Assessment and Safety Act, and here for a one-pager.
+
+The referee: Independent AI Examiner Act
+
+The Independent AI Examiner Act would:
+
+- Embed federal examiners directly inside companies responsible for developing the most advanced AI models.
+
+- Require companies to report national security incidents or security vulnerabilities within 24 hours.
+
+- Give examiners an emergency brake to pause the training or internal use of a model that poses an urgent national security threat. The Commerce Secretary must sign off within 72 hours, and any pause longer than 14 days needs a court’s approval.
+
+- Set daily civil penalties of up to the greater of $10 million or 1 percent of annual gross revenue for developers that knowingly obstruct examinations or provide false information.
+
+Click here for the full text of the Independent AI Examiner Act, and here for a one-pager.
+
+Accountability: Defense AI Accountability Act
+
+The Defense AI Accountability Act would:
+
+- Require the Department of Defense to approve an evidence-based safety case before using AI in defense missions.
+
+- Require AI developers to prove, with testing evidence, that a system is safe before DoD approves it for defense missions, and to report significant safety incidents within 72 hours.
+
+- Hold contractors that knowingly hide or misrepresent risks to civil and contractual penalties.
+
+Click here for the full text of the Defense AI Accountability Act, and here for a one-pager.
+
+The three bills expand on Kelly’s ongoing efforts to ensure AI works for all Americans.
+
+This month, Kelly published an op-ed in TIME Magazine redefining the AI race as one that has to benefit all Americans. Kelly recently introduced the Make AI Work for Americans Act, legislation to establish a dedicated federal trust fund to support American workers, jobseekers, and communities as AI reshapes the economy.
+
+Kelly has introduced legislation to strengthen U.S. national security from AI-related threats, such as the bipartisan Advanced AI Security Readiness Act to direct the NSA to protect America’s AI systems from theft or sabotage by foreign adversaries. Kelly has also worked to ensure AI is used responsibly in the military,introducing two bills this year to preserve human judgment and accountability as AI is integrated into the military, which were both included in the Senate’s National Defense Authorization Act for 2027.
+
+Kelly has pushed to support workers as AI reshapes the economy, introducing the AI DATA Act this year to improve our understanding of how AI is changing jobs, skills, and the workforce so policymakers and workers can prepare.
+
+Kelly has also worked to protect seniors from the risks of AI, introducing the bipartisan Aging with AI Act to research how AI tools impact older Americans, and the bipartisan Senior Chatbot Protection Act requiring companies to provide clear disclosures and end deceptive design practices for AI chatbots.
+
+  Print
+
+  Email
+
+  Share
+
+  Tweet
+
+ PrevPrevious Release
+
+ Next ReleaseNext

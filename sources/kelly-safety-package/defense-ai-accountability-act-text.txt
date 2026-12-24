@@ -1,0 +1,762 @@
+Proposal: kelly-safety-package
+Document: Defense AI Accountability Act text (PDF)
+Kind: text
+Source: https://www.kelly.senate.gov/wp-content/uploads/2026/12/Defense-AI-Accountability-Act.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+BAG26I17 5SL
+S.L.C.
+119TH CONGRESS
+2D SESSION
+S. ____
+To require evidence-based safety cases for artificial intelligence systems used
+in high-risk military missions, establish requirements for approval of
+specific operational uses, ensure disclosure of material hazards, and pro-
+vide accountability for undisclosed risks, and for other purposes.
+IN THE SENATE OF THE UNITED STATES
+____
+Mr. KELLY introduced the following bill; which was read twice and referred
+to the Committee on ____
+A BILL
+To require evidence-based safety cases for artificial intel-
+ligence systems used in high-risk military missions, es-
+tablish requirements for approval of specific operational
+uses, ensure disclosure of material hazards, and provide
+accountability for undisclosed risks, and for other pur-
+poses.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Defense AI Account-
+ability Act of 2026’’.
+
+[page 2]
+2
+BAG26I17 5SL
+S.L.C.
+SEC. 2. DEFINITIONS.
+In this Act:
+(1) ARTIFICIAL INTELLIGENCE.—The term ‘‘ar-
+tificial intelligence’’ has the meaning given that term
+in section 5002 of the National Artificial Intelligence
+Initiative Act of 2020 (15 U.S.C. 9401).
+(2) COVERED ARTIFICIAL INTELLIGENCE SYS-
+TEM.—
+(A) IN GENERAL.—The term ‘‘covered ar-
+tificial intelligence system’’ means a system or
+component that operates in whole, or in part,
+using artificial intelligence to perform or inform
+a function in a high-risk defense mission of the
+Department.
+(B) INCLUDED.—Such term includes a de-
+cision-support system and a system accessed
+through a covered agreement, including through
+a contractor, subcontractor, integrator, reseller,
+or cloud service provider.
+(3) COVERED CONTRACTOR.—
+(A) IN GENERAL.—The term ‘‘covered con-
+tractor’’ means a nongovernmental entity that
+is a party to a covered agreement and knows,
+or receives written notice, that its performance
+supports a high-risk defense mission.
+
+[page 3]
+3
+BAG26I17 5SL
+S.L.C.
+(B) INCLUDED.—Such term includes an
+entity that—
+(i) develops, substantially modifies, or
+integrates the covered artificial intelligence
+system;
+(ii) supplies the system or a compo-
+nent, including through a reseller; or
+(iii) hosts, maintains, or operates the
+covered artificial intelligence system or a
+service necessary for the system’s safe op-
+eration.
+(4) COVERED AGREEMENT.—The term ‘‘covered
+agreement’’ means a contract, subcontract, other
+transaction agreement, license, or other agreement
+through which the Department acquires or obtains
+access to a covered artificial intelligence system, in-
+cluding a commercial product or service.
+(5) DEPARTMENT.—The term ‘‘Department’’
+means the Department of Defense.
+(6) HAZARD.—The term ‘‘hazard’’ means a
+condition, behavior, limitation, or reasonably foresee-
+able interaction of a covered artificial intelligence
+system with its environment that could result in—
+(A) unintended death or bodily injury;
+
+[page 4]
+4
+BAG26I17 5SL
+S.L.C.
+(B) unintended substantial damage to
+property or critical infrastructure as defined by
+subsection (e) of the Critical Infrastructures
+Protection Act of 2001 (42 U.S.C. 5195c(e));
+(C) an unlawful use of force or violation of
+the law of armed conflict;
+(D) failure to comply with authorized oper-
+ational limits or to permit human intervention
+in a mission-critical function, where required; or
+(E) another serious adverse consequence to
+national security.
+(7) HIGH-RISK DEFENSE MISSION.—The term
+‘‘high-risk defense mission’’ means an activity in-
+volving—
+(A) the use of force;
+(B) nuclear command, control, or commu-
+nications;
+(C) offensive or defensive cyberspace oper-
+ations in which an erroneous output or action
+could
+cause
+significant
+operational
+con-
+sequences;
+(D) the operation or control of a physical
+system in which a failure could reasonably re-
+sult in death or serious bodily injury; or
+
+[page 5]
+5
+BAG26I17 5SL
+S.L.C.
+(E) another mission designated by the Sec-
+retary in which a failure of a covered artificial
+intelligence system could reasonably result in
+loss of life, an unlawful use of force, or other
+grave national security consequences.
+(8)
+MAJOR
+SYSTEM
+CHANGE.—The
+term
+‘‘major system change’’ means a change to a covered
+artificial intelligence system that could materially af-
+fect the validity of an approved safety case, includ-
+ing a change to—
+(A) an artificial intelligence model, train-
+ing process, or safeguard;
+(B) data sources, system interfaces, or per-
+missions to act; or
+(C) intended use, operational conditions, or
+an external service on which the system de-
+pends.
+(9) RESIDUAL RISK.—The term ‘‘residual risk’’
+means the risk remaining after safeguards and other
+mitigation measures have been applied.
+(10) SAFETY CASE.—The term ‘‘safety case’’
+means a structured, evidence-supported argument
+demonstrating that a covered artificial intelligence
+system is acceptably safe for a defined operational
+use, under identified conditions and limitations, and
+
+[page 6]
+6
+BAG26I17 5SL
+S.L.C.
+that residual risks have been identified, mitigated to
+an acceptable level, and documented.
+(11)
+SECRETARY.—The
+term
+‘‘Secretary’’
+means the Secretary of Defense.
+SEC. 3. SAFETY CASE REQUIREMENT FOR HIGH-RISK DE-
+FENSE ARTIFICIAL INTELLIGENCE.
+(a) REQUIREMENT.—The Secretary may not author-
+ize or continue the operational fielding or use of a covered
+artificial intelligence system for high-risk defense missions
+unless—
+(1) a safety case has been prepared for the mis-
+sion, meaning its intended operational use;
+(2) the safety case identifies the limitations,
+conditions, and safeguards necessary for safe oper-
+ation; and
+(3) the safety case has been reviewed and ap-
+proved, and its residual risks accepted in writing,
+under section 4.
+(b) CONTENTS.—A safety case required to be pre-
+pared under subsection (a) with respect to a covered artifi-
+cial intelligence system shall include—
+(1) a description of the mission, intended use,
+operational environment, and conditions under which
+the system is authorized to operate;
+
+[page 7]
+7
+BAG26I17 5SL
+S.L.C.
+(2) a clear explanation of why the available evi-
+dence supports the conclusion that the covered artifi-
+cial intelligence system is acceptably safe for such
+use;
+(3) identification and assessment of known and
+reasonably foreseeable hazards, including hazards
+arising from—
+(A) inaccurate, unreliable, or misleading
+outputs;
+(B) behavior outside the intended oper-
+ating conditions of the covered artificial intel-
+ligence system;
+(C) changes in the operational environment
+of the covered artificial intelligence system;
+(D) adversarial manipulation, cyber intru-
+sion, or compromised data used to train the
+covered artificial intelligence system;
+(E) interactions with other artificial intel-
+ligence systems, operators, or autonomous
+agents;
+(F) failures of human oversight, including
+automation bias or unreasonable reliance on
+system outputs; and
+(G) behaviors intentionally or covertly in-
+troduced during development of an artificial in-
+
+[page 8]
+8
+BAG26I17 5SL
+S.L.C.
+telligence system that changes when the system
+detects it is being tested or monitored;
+(4) documentation of known limitations and
+failure modes, including uncertainty, and conditions
+under which the covered artificial intelligence system
+should not be used;
+(5) relevant verification, validation, testing,
+evaluation, and evidence supporting the safety
+claims of a covered artificial intelligence system;
+(6) safeguards, restrictions on the use of the ar-
+tificial intelligence system, human oversight require-
+ments, and other measures designed to prevent or
+mitigate identified hazards;
+(7) evidence supporting the effectiveness of
+safeguards described in paragraph (6);
+(8) a hazard tracking record documenting iden-
+tified hazards, mitigation measures, and residual
+risks; and
+(9) identification of uses or operating conditions
+for which the available evidence is insufficient to es-
+tablish acceptable safety of the artificial intelligence
+system.
+(c) USE-SPECIFIC APPROVAL.—Approval of a safety
+case under this Act applies only to the uses, conditions,
+limitations, and system configuration identified in the
+
+[page 9]
+9
+BAG26I17 5SL
+S.L.C.
+safety case. General performance, benchmark results, or
+approval for another use may not by themselves establish
+that a covered artificial intelligence system is acceptably
+safe for a different use.
+(d) INSUFFICIENT EVIDENCE.—If the evidence sup-
+porting a safety case required by subsection (a) is insuffi-
+cient to demonstrate acceptable safety for a proposed
+operational use, the Secretary may not authorize that use
+under this Act.
+(e) EXISTING SYSTEM SAFETY REQUIREMENTS.—
+(1) IN GENERAL.—The Secretary shall establish
+requirements for safety cases under this section
+using the Department of Defense Standard Practice:
+System Safety (MIL–STD–882E), or successor
+standard, as appropriate.
+(2) PRIOR FIELDING.—The Secretary shall en-
+sure that the requirements established under para-
+graph (1) specify that prior fielding of a covered ar-
+tificial intelligence system does not replace the re-
+quirement for the preparation and approval of a
+safety case.
+(3) EVIDENCE OF REAL USE CASES.—The Sec-
+retary shall ensure that the requirements established
+under paragraph (1) specify that safety cases for
+covered artificial intelligence systems already in the
+
+[page 10]
+10
+BAG26I17 5SL
+S.L.C.
+field include evidence from real use cases, where pos-
+sible.
+(4) CONSIDERATION OF HAZARDS.—In estab-
+lishing requirements under paragraph (1), the Sec-
+retary shall account for hazards unique to artificial
+intelligence, including hazards arising from artificial
+intelligence systems that function as designed but
+produce unsafe results if used outside the conditions
+for which their performance has been established.
+(5) RULE OF CONSTRUCTION.—Nothing in this
+Act shall be construed to require duplicative testing
+or evaluation if existing testing, evaluation, valida-
+tion, and verification evidence is sufficient to sup-
+port a safety case under this section.
+(f) PROPORTIONALITY.—
+(1) DOCUMENTED
+SAFETY
+CRITERIA.—The
+Secretary shall establish documented safety criteria
+before any approval decision under section 4.
+(2) SCOPE, DETAIL, AND
+EVIDENTIARY
+RE-
+QUIREMENTS.—The scope, detail, and evidentiary re-
+quirements of a safety case required by this section
+shall be proportionate to the severity and likelihood
+of the potential consequences of a failure of the cov-
+ered artificial intelligence system.
+
+[page 11]
+11
+BAG26I17 5SL
+S.L.C.
+SEC. 4. REVIEW, APPROVAL, AND ACCEPTANCE OF RESID-
+UAL RISK.
+(a) REVIEW.—
+(1) IN GENERAL.—Before authorizing a covered
+artificial intelligence system for a high-risk defense
+mission, the Secretary shall ensure that the safety
+case required under section 3 is reviewed by quali-
+fied personnel independent of each covered con-
+tractor for the system and, to the extent practicable,
+independent of the office authorizing the fielding of
+the covered artificial intelligence system.
+(2) LEADER OF REVIEW.—Each review under
+paragraph (1) shall be led by an official of the De-
+partment designated by the Secretary who has no
+responsibility for the immediate delivery or use of
+the covered artificial intelligence system.
+(3) DISCLOSURE OF CONFLICTS OF INTEREST
+AND
+TECHNICAL
+OBJECTIONS.—Reviewers under
+this subsection shall disclose conflicts of interest and
+record unresolved technical objections.
+(b) USE OF EXISTING TESTING.—
+(1) IN GENERAL.—The review required under
+subsection (a) shall consider relevant developmental
+and operational testing, independent evaluations,
+red-teaming, modeling and simulation, and other evi-
+
+[page 12]
+12
+BAG26I17 5SL
+S.L.C.
+dence already produced under applicable require-
+ments of the Department.
+(2) ADDITIONAL TESTING.—Additional testing,
+evaluation, validation, and verification shall be re-
+quired for a review of a safety case under subsection
+(a) only to the extent necessary to address gaps in
+the evidence used to support the safety case.
+(c) OVERSIGHT AND TECHNICAL ASSISTANCE.—
+(1) IN GENERAL.—The Director of Operational
+Test and Evaluation acting pursuant to the authori-
+ties and responsibilities set forth in section 139 of
+title 10, United States Code, shall provide relevant
+oversight and technical assistance under this section.
+(2) COORDINATION.—The Chief Digital and Ar-
+tificial Intelligence Officer shall coordinate technical
+methods for the assessment of a safety case.
+(d) APPROVAL STANDARD.—A risk acceptance au-
+thority designated under subsection (e)(1) may approve a
+safety case required under section 3(a) for a covered artifi-
+cial intelligence system only upon determining in writing
+that—
+(1) the evidence adequately supports the safety
+claims for the proposed operational use;
+(2) hazards have been identified and evaluated;
+
+[page 13]
+13
+BAG26I17 5SL
+S.L.C.
+(3) necessary safeguards and operating restric-
+tions have been established;
+(4) the residual risks are acceptable in light of
+the intended mission and applicable law; and
+(5) the system will be operated only within the
+conditions and limitations established by the safety
+case.
+(e) RISK ACCEPTANCE.—
+(1) DESIGNATION.—For purposes of this sec-
+tion, the Secretary shall designate the appropriate
+risk acceptance authority or authorities based on the
+severity of the potential consequences of failure of a
+covered artificial intelligence system, consistent with
+existing system safety and acquisition requirements
+of the Department.
+(2) DOCUMENTATION.—
+(A) IN GENERAL.—Written approval shall
+identify the authorized configuration, use, re-
+quired safeguards and residual risks of a cov-
+ered artificial intelligence system.
+(B) UNRESOLVED
+REVIEW
+FINDINGS.—
+Such approval shall address unresolved review
+findings and specify the date or conditions for
+reassessment.
+
+[page 14]
+14
+BAG26I17 5SL
+S.L.C.
+(C)
+ACKNOWLEDGMENT
+OF
+RESTRIC-
+TIONS.—The commander responsible for field-
+ing a system for an approved use case shall ac-
+knowledge restrictions of the covered artificial
+intelligence system before use consistent with
+applicable Department guidance.
+(D) APPROVAL REGISTER.—The Secretary
+shall maintain a secure registry of approvals
+under this section that is accessible to author-
+ized operational personnel.
+(3) APPLICATION OF LAW.—Approval of a safe-
+ty case required under section 3 shall not relieve any
+commander or operator of responsibilities under ap-
+plicable law, including the law of armed conflict.
+(4) LIMITATION.—Acceptance of residual risk
+under this subsection shall not substitute for a de-
+termination that sufficient evidence supports the rel-
+evant safety case under section 3.
+(f)
+OPERATIONAL
+AVAILABILITY
+OF
+RESTRIC-
+TIONS.—The Secretary shall ensure that commanders and
+operators receive instructions identifying authorized uses
+for a covered artificial intelligence system.
+SEC. 5. CHANGES IN SYSTEM CAPABILITIES OR OPER-
+ATIONAL USE.
+(a) REVISED SAFETY CASE.—
+
+[page 15]
+15
+BAG26I17 5SL
+S.L.C.
+(1) IN
+GENERAL.—A covered artificial intel-
+ligence system may not be fielded or used following
+a major system change unless the safety case re-
+quired under section 3 has been updated to address
+the major system change and the revised safety case
+has been approved under section 4.
+(2) DETERMINATION
+OF
+MAJOR
+CHANGES.—
+For purposes of this Act, the Secretary shall deter-
+mine whether a proposed system change is major.
+(b) SCOPE OF REVIEW.—The Secretary shall estab-
+lish procedures for determining the extent of additional
+analysis, review, or testing necessary to support a revised
+safety case under subsection (a).
+(c) EXPEDITED REVIEW.—For urgent changes to a
+covered artificial intelligence system, the Secretary may
+authorize an expedited review based on the existing safety
+case tailored to the affected safety claims.
+(d) CONTINUOUS VALIDITY.—The Secretary shall
+monitor at a cadence determined by the Secretary whether
+changes in the covered artificial intelligence system, oper-
+ational environment, or available evidence materially affect
+the continued validity of an approved safety case.
+(e) SUSPENSION OR RESTRICTION.—If the Secretary
+determines that available evidence underlying an approved
+safety case no longer supports an approved safety case,
+
+[page 16]
+16
+BAG26I17 5SL
+S.L.C.
+the Secretary shall promptly suspend or restrict that use
+of the covered artificial intelligence system until the safety
+case has been reassessed and approved under section 4.
+If the Secretary deems the suspension or restriction of the
+use of the covered artificial intelligence system poses unac-
+ceptable risks of hazard, the Secretary shall designate offi-
+cials able to order immediate protective action and shall
+provide affected commands with timely notice.
+(f) CONTRACTOR CHANGE CONTROL.—A covered
+contractor shall obtain written Department authorization
+before applying a major system change to an operational
+system. Covered agreements shall require identification of
+the deployed version and notification of proposed changes.
+These duties apply to remotely hosted services and third-
+party changes within the contractor’s control. A contractor
+discovering an unauthorized change shall immediately no-
+tify the Department and support containment or restora-
+tion of an approved configuration.
+SEC. 6. DISCLOSURE OF HAZARDS AND INCIDENT REPORT-
+ING.
+(a) CONTINUING DUTY TO DISCLOSE.—A covered
+contractor shall promptly disclose to the Secretary any
+hazard, limitation, or failure mode affecting a covered arti-
+ficial intelligence system that—
+(1) is known to the covered contractor; or
+
+[page 17]
+17
+BAG26I17 5SL
+S.L.C.
+(2) would reasonably be identified through dili-
+gence required to support the safety case under sec-
+tion 3 and for its assigned role under this Act or its
+covered agreement.
+(b) SIGNIFICANT INCIDENTS.—A covered contractor
+shall notify the Secretary not later than 72 hours after
+discovering that a hazard has occurred in the operation
+of a covered artificial intelligence system.
+(c) NEWLY DISCOVERED HAZARDS.—A covered con-
+tractor shall disclose a newly identified material hazard
+affecting a fielded system not later than seven days after
+discovery, unless earlier reporting is required under sub-
+section (b).
+(d) MODEL THEFT OR EXFILTRATION.—A covered
+contractor shall notify the Secretary not later than 72
+hours after learning of any theft or exfiltration of the
+weights of an artificial intelligence model used in a covered
+artificial intelligence system, any loss of control of such
+a model, or the discovery of behavior intentionally or cov-
+ertly introduced into such a model, whether the incident
+occurs in the operation of the system or at the developer
+of the model. A notification of the same incident submitted
+under another provision of Federal law may satisfy this
+subsection.
+
+[page 18]
+18
+BAG26I17 5SL
+S.L.C.
+(e) REPORTING MECHANISM.—The Secretary shall
+establish a secure reporting channel for receiving and
+managing disclosures and incident reports under this sec-
+tion appropriate to the classification and sensitivity of the
+information to be disclosed.
+(f) PROTECTION OF INFORMATION.—The Secretary
+shall establish procedures to protect classified information,
+trade secrets, proprietary technical information, and other
+sensitive information contained in disclosures and reports
+under this section, consistent with applicable law.
+(g) NO PRESUMPTION OF FAULT.—The submission
+of a disclosure or report under this section shall not, by
+itself, constitute an admission of fault or establish civil
+liability.
+(h) GOOD-FAITH DISCLOSURE.—
+(1) IN GENERAL.—The Secretary may not take
+adverse contractual action against a covered con-
+tractor because it makes a timely and good faith dis-
+closure required by this Act. Prohibited retaliation
+includes contract termination or nonrenewal, with-
+holding payments otherwise due, or unfavorable
+past-performance evaluations.
+(2) RULE OF CONSTRUCTION.—Paragraph (1)
+shall not be construed to prohibit the Secretary from
+
+[page 19]
+19
+BAG26I17 5SL
+S.L.C.
+stopping unsafe use, enforcing contractual require-
+ments, or addressing underlying misconduct.
+SEC. 7. ACCOUNTABILITY FOR UNDISCLOSED HAZARDS.
+(a) PROHIBITED CONDUCT.—A covered contractor
+shall not knowingly—
+(1) conceal a hazard or limitation required to
+be disclosed under this Act;
+(2) omit information necessary to evaluate the
+validity of a safety case;
+(3) misrepresent the safety or capabilities of a
+covered artificial intelligence system in information
+submitted to the Department;
+(4) apply an unauthorized major system change
+or violate an operational restriction communicated
+under this Act; or
+(5) destroy, tamper with, or otherwise obstruct
+access to required evidence required to support a
+safety claim or major system change to a covered ar-
+tificial intelligence system.
+(b) CONTRACTUAL REMEDIES.—The Secretary shall
+ensure that covered agreements provide appropriate rem-
+edies for violations of this Act, including corrective action,
+suspension of affected performance, termination if war-
+ranted, and other remedies authorized by law.
+(c) LIABILITY FOR RESULTING HARM.—
+
+[page 20]
+20
+BAG26I17 5SL
+S.L.C.
+(1) IN GENERAL.—A covered contractor that
+fails to disclose a material hazard required to be dis-
+closed under this Act shall not be entitled to invoke
+a defense or immunity based solely on compliance
+with Federal Government specifications or approval
+of the covered artificial intelligence system.
+(2) APPLICATION.—Paragraph (1) shall apply
+only to a claim for harm proximately caused by the
+undisclosed hazard.
+(3) RULE OF CONSTRUCTION.—Nothing in this
+subsection shall be construed to establish liability
+without proof of the elements otherwise required for
+the underlying claim or to waive the sovereign im-
+munity of the United States.
+(d) INDEMNIFICATION.—The Secretary shall not
+enter into a covered agreement that provides indemnifica-
+tion for liability arising from the knowing or reckless con-
+cealment by a covered contractor of a hazard required to
+be disclosed under this Act.
+(e) RELATION TO EXISTING LAW.—
+(1) FEDERAL LAW.—Nothing in this Act shall
+limit liability arising under the False Claims Act (31
+U.S.C. 3729 et seq.) or other applicable Federal law.
+(2) FRAUD PRESUMPTION.—Nothing in this Act
+shall create a presumption of fraud solely because a
+
+[page 21]
+21
+BAG26I17 5SL
+S.L.C.
+covered artificial intelligence system experiences a
+failure or produces an erroneous output.
+(3) DEFENSES AND REMEDIES.—For hazards
+fully and accurately disclosed to the Department, the
+availability of defenses and remedies under existing
+law shall remain unchanged.
+SEC. 8. APPLICABILITY TO DEFENSE CONTRACTS AND
+OTHER AGREEMENTS.
+(a) IN GENERAL.—Notwithstanding any other provi-
+sion of law, the provisions of this Act apply to all covered
+agreements, including contracts and subcontracts for com-
+mercial products, commercial services, and commercially
+available off-the-shelf items, and the requirements of this
+Act may not be made inapplicable to such contracts or
+subcontracts by regulation.
+(b) CONTRACTUAL
+FLOW-DOWN.—The Secretary
+shall establish requirements to ensure that obligations re-
+lating to safety cases, hazard disclosures, incident report-
+ing, and access to supporting evidence are incorporated
+into covered agreements and applicable subcontracts.
+(c) THIRD-PARTY DEVELOPERS.—If a covered artifi-
+cial intelligence system is provided through an integrator,
+reseller, or other intermediary, the Secretary shall ensure
+that the Department obtains the information and assur-
+ances necessary to comply with this Act.
+
+[page 22]
+22
+BAG26I17 5SL
+S.L.C.
+(d) NO GENERAL DUPLICATION.—The Secretary
+shall implement this Act through existing acquisition, sys-
+tem safety, testing, and operational approval processes to
+the maximum extent practicable.
+SEC. 9. IMPLEMENTATION AND CONGRESSIONAL OVER-
+SIGHT.
+(a) IMPLEMENTING GUIDANCE.—Not later than 180
+days after the date of the enactment of this Act, the Sec-
+retary shall issue implementing guidance establishing—
+(1) minimum requirements for safety cases;
+(2) standards for evaluating the sufficiency of
+safety evidence;
+(3) procedures for reviewing and approving use-
+specific safety cases;
+(4) requirements for updating safety cases fol-
+lowing major system changes to the artificial intel-
+ligence system;
+(5) reporting procedures for hazards and safety
+incidents; and
+(6) requirements for incorporating the provi-
+sions of this Act into covered agreements.
+(b) AI-SPECIFIC SYSTEM SAFETY GUIDANCE.—Not
+later than one year after the date of the enactment of this
+Act, the Secretary shall issue guidance adapting the exist-
+ing system safety methodology of the Department to artifi-
+
+[page 23]
+23
+BAG26I17 5SL
+S.L.C.
+cial intelligence, including hazards arising from model be-
+havior, uncertainty, human-machine interaction, and oper-
+ation outside validated conditions.
+(c) EXISTING AGREEMENTS.—Not later than one
+year after the date of the enactment of this Act, the Sec-
+retary shall establish a plan to incorporate applicable re-
+quirements under this Act into existing covered agree-
+ments, consistent with applicable law.
+(d) COORDINATION WITH EXISTING SECURITY RE-
+QUIREMENTS.—The Secretary shall coordinate implemen-
+tation of this Act with the cybersecurity and physical secu-
+rity implementation framework required under section
+1513 of the National Defense Authorization Act for Fiscal
+Year 2026 (Public Law 119–60; 10 U.S.C. 2224 note) to
+avoid duplicative requirements.
+(e) REPORT TO CONGRESS.—
+(1) IN
+GENERAL.—Not later than one year
+after the date of the enactment of this Act, and an-
+nually thereafter for five years, the Secretary shall
+submit to the congressional defense committees (as
+defined in section 101(a) of title 10, United States
+Code) a report describing—
+(A) the number of covered artificial intel-
+ligence systems reviewed under this Act;
+
+[page 24]
+24
+BAG26I17 5SL
+S.L.C.
+(B) the number of safety cases approved,
+denied, or requiring additional review under
+section 4;
+(C) significant categories of hazards identi-
+fied;
+(D) safety incidents and corrective actions
+taken;
+(E) changes to approval and acquisition of
+a covered artificial intelligence system; and
+(F) any legislative or resource require-
+ments identified in implementing this Act.
+(2) CLASSIFIED ANNEX.—A report under para-
+graph (1) may include a classified annex.
+(f) EFFECTIVE DATE.—Sections 3 through 8 shall
+take effect on the date that is 1 year after the date of
+the enactment of this Act.
+SEC. 10. RULES OF CONSTRUCTION.
+Nothing in this Act shall be construed—
+(1) to replace or diminish existing testing, eval-
+uation, system safety, or weapons review require-
+ments of the Department;
+(2) to authorize the use of a covered artificial
+intelligence system otherwise prohibited by law;
+
+[page 25]
+25
+BAG26I17 5SL
+S.L.C.
+(3) to require approval of a covered artificial in-
+telligence system solely on the basis of a submitted
+safety case;
+(4) to establish a general licensing regime for
+development of a covered artificial intelligence sys-
+tem unrelated to high-risk defense missions of the
+Department; or
+(5) to limit the effective application of require-
+ments governing autonomous weapon systems, in-
+cluding requirements under Department of Defense
+Directive 3000.09 (relating to Autonomy in Weap-
+ons Systems), or a successor directive.

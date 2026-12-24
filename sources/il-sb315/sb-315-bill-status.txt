@@ -1,0 +1,397 @@
+Proposal: il-sb315
+Document: SB 315 bill status
+Kind: official
+Source: https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&SessionID=114
+Retrieved: 2026-12-23
+
+---
+
+Bill Status of SB0315
+
+- Home
+
+- Legislation
+
+- Bill Status
+
+ SB0315 - 104th General Assembly (2025-2026)
+
+-  Bill Status
+
+-  Full Text
+
+-  Votes
+
+-  Witness Slips
+
+-  Printer Friendly Version
+
+  Select Menu
+
+BUSINESS-TECH
+
+Last Action
+
+      7/06/2026 - Senate:  Public Act . . . . . . . . . 104-0538
+
+ Senate SponsorsSen. Mary Edly-Allen - Sue Rezin - Rachel Ventura - Darby A. Hills - Karina Villa, Bill Cunningham, Adriane L. Johnson, Ram Villivalam, Mike Simmons, Steve Stadelman, Mike Porfirio, Laura Fine, Lakesia Collins, Javier L. Cervantes, Meg Loughran Cappel, Mattie Hunter, Suzy Glowiak Hilton, Mark L. Walker, David Koehler, Elgie R. Sims, Jr., Chris Balkema, Graciela Guzmán, Sara Feigenholtz, Celina Villanueva, Laura Ellman, Paul Faraci, Donald P. DeWitte, Li Arellano, Jr., Sally J. Turner, John F. Curran, Erica Harriss and Cristina Castro
+
+House Sponsors(Rep. Daniel Didech - Emanuel "Chris" Welch - Tony M. McCombie - Norine K. Hammond - Jennifer Gong-Gershowitz, Dave Vella, La Shawn K. Ford, Carol Ammons, Robyn Gabel, Jeff Keicher, Maurice A. West, II, Bob Morgan, Edgar González, Jr., Abdelnasser Rashid, Mary Beth Canty, Nabeela Syed, Justin Cochran, Kimberly Du Buclet, Joyce Mason, Mary Gill, Angelica Guerrero-Cuellar, Hoan Huynh, Rita Mayfield, Yolonda Morris, Laura Faver Dias, Norma Hernandez, Anne Stava, Ann M. Williams, Stephanie A. Kifowit, Jawaharial Williams, Tracy Katz Muhl, Jay Hoffman, Theresa Mah, Natalie A. Manley, Diane Blair-Sherlock, Lisa Davis, Margaret A. DeLaRosa, Marcus C. Evans, Jr., Nicolle Grasse, Katie Stuart, Michelle Mussman, Janet Yang Rohr, Matt Hanson, Kevin John Olickal, Sharon Chung, Maura Hirschauer, Suzanne M. Ness, Debbie Meyers-Martin, Margaret Croke, Lilian Jiménez, Barbara Hernandez, Dagmara Avelar, Anna Moeller, Martha Deuter, Rick Ryan, Gregg Johnson, Michael Crawford, Camille Y. Lilly and Jehan Gordon-Booth)
+
+Statutes Amended In Order of Appearance
+
+815 ILCS 123/15-1-1
+
+Synopsis As Introduced
+
+Amends the Predatory Loan Prevention Act. Makes technical changes in a Section concerning the short title.
+
+Senate Floor Amendment No. 1
+
+Deletes reference to:
+
+815 ILCS 123/15-1-1
+
+Adds reference to:
+
+New Act
+
+5 ILCS 140/7.5
+
+740 ILCS 174/15
+
+Replaces everything after the enacting clause. Creates the Artificial Intelligence Safety Measures Act. Defines terms. Requires large frontier developers to create, implement, publish, and annually update a frontier AI framework addressing catastrophic-risk assessment, mitigations, governance, cybersecurity, third-party evaluations, and internal-use risks. Requires transparency reports before deployment of new or substantially modified frontier models and mandates annual independent third-party audits. Establishes reporting requirements for critical safety incidents and assessments of internal-use catastrophic risk. Authorizes the Illinois Emergency Management Agency and Office of Homeland Security, in consultation with the Attorney General, to administer reporting systems, issue rules, and compile annual reports. Provides whistleblower protections for covered employees and prohibits retaliation. Establishes civil penalties for violations. Amends the Freedom of Information Act to exempt certain information related to the Act from disclosure. Amends the Whistleblower Act to prohibit retaliation for good-faith disclosures of violations of the Artificial Intelligence Safety Measures Act. Contains severability provisions. Effective January 1, 2027.
+
+Senate Floor Amendment No. 2
+
+Deletes reference to:
+
+815 ILCS 123/15-1-1
+
+Adds reference to:
+
+New Act
+
+5 ILCS 140/7.5
+
+740 ILCS 174/15
+
+Replaces everything after the enacting clause. Creates the Artificial Intelligence Safety Measures Act. Defines terms. Requires large frontier developers to create, implement, publish, and annually update a frontier AI framework addressing catastrophic-risk assessment, mitigations, cybersecurity, internal governance, third-party evaluations, and risks from internal use of frontier models. Requires transparency reports before deploying new or substantially modified frontier models and requires summaries of catastrophic-risk assessments. Mandates annual independent third-party audits and establishes access, reporting, retention, and publication requirements for audit results. Requires frontier developers to report critical safety incidents and requires large frontier developers to submit periodic summaries of internal-use risk assessments. Directs the Illinois Emergency Management Agency and Office of Homeland Security, in consultation with the Attorney General, to administer reporting mechanisms, issue guidance, and prepare annual reports. Establishes interoperability with certain regulatory regimes. Requires large frontier developers to file disclosure statements and pay fees. Provides whistleblower protections and internal reporting processes for covered employees. Establishes civil penalties for violations and clarifies that no private right of action is created. Amends the Freedom of Information Act to exempt specified information related to the Act from disclosure. Amends the Whistleblower Act to prohibit retaliation for good-faith disclosures of violations of the Artificial Intelligence Safety Measures Act. Contains home rule limitations and severability provisions. Effective January 1, 2027.
+
+Senate Floor Amendment No. 3
+Removes a provision providing that a home rule unit may not regulate disclosures related to the use of artificial intelligence in commercial communications with consumers.
+
+Senate Floor Amendment No. 4
+Deletes specified provisions in the definition of "frontier developer".
+
+Actions
+
+ Date Chamber Action
+
+  1/23/2025   Senate   Chief Sponsor Changed to Sen. Mary Edly-Allen
+
+  1/24/2025   Senate   Filed with Secretary by Sen. Don Harmon
+
+  1/24/2025   Senate   First Reading
+
+  1/24/2025   Senate   Referred to Assignments
+
+  3/12/2025   Senate   Assigned to Executive
+
+  3/19/2025   Senate   Do Pass Executive; 011-000-000
+
+  3/19/2025   Senate   Placed on Calendar Order of 2nd Reading March 20, 2025
+
+  3/20/2025   Senate   Second Reading
+
+  3/20/2025   Senate   Placed on Calendar Order of 3rd Reading April 1, 2025
+
+  4/11/2025   Senate   Rule 3-9(a) / Re-referred to Assignments
+
+  5/07/2026   Senate   Rule 2-10 Third Reading Deadline Established As May 15, 2026
+
+  5/07/2026   Senate   Approved for Consideration Assignments
+
+  5/07/2026   Senate   Placed on Calendar Order of 3rd Reading May 12, 2026
+
+  5/11/2026   Senate   Senate Floor Amendment No. 1 Filed with Secretary by Sen. Mary Edly-Allen
+
+  5/11/2026   Senate   Senate Floor Amendment No. 1 Referred to Assignments
+
+  5/12/2026   Senate   Senate Floor Amendment No. 1 Assignments Refers to Executive
+
+  5/12/2026   Senate   Chief Sponsor Changed to Sen. Mary Edly-Allen
+
+  5/13/2026   Senate   Added as Co-Sponsor Sen. Adriane L. Johnson
+
+  5/13/2026   Senate   Added as Co-Sponsor Sen. Karina Villa
+
+  5/13/2026   Senate   Added as Co-Sponsor Sen. Ram Villivalam
+
+  5/13/2026   Senate   Added as Co-Sponsor Sen. Mike Simmons
+
+  5/13/2026   Senate   Senate Floor Amendment No. 1 Recommend Do Adopt Executive; 013-000-000
+
+  5/14/2026   Senate   Added as Co-Sponsor Sen. Steve Stadelman
+
+  5/15/2026   Senate   Added as Co-Sponsor Sen. Mike Porfirio
+
+  5/15/2026   Senate   Rule 2-10 Third Reading Deadline Established As May 22, 2026
+
+  5/19/2026   Senate   Senate Floor Amendment No. 2 Filed with Secretary by Sen. Mary Edly-Allen
+
+  5/19/2026   Senate   Senate Floor Amendment No. 2 Referred to Assignments
+
+  5/19/2026   Senate   Added as Co-Sponsor Sen. Laura Fine
+
+  5/20/2026   Senate   Senate Floor Amendment No. 2 Assignments Refers to Executive
+
+  5/20/2026   Senate   Senate Floor Amendment No. 3 Filed with Secretary by Sen. Mary Edly-Allen
+
+  5/20/2026   Senate   Senate Floor Amendment No. 3 Referred to Assignments
+
+  5/20/2026   Senate   Added as Chief Co-Sponsor Sen. Sue Rezin
+
+  5/20/2026   Senate   Senate Floor Amendment No. 2 Recommend Do Adopt Executive; 013-000-000
+
+  5/21/2026   Senate   Senate Floor Amendment No. 4 Filed with Secretary by Sen. Mary Edly-Allen
+
+  5/21/2026   Senate   Senate Floor Amendment No. 4 Referred to Assignments
+
+  5/21/2026   Senate   Senate Floor Amendment No. 3 Be Approved for Consideration Assignments
+
+  5/21/2026   Senate   Senate Floor Amendment No. 4 Be Approved for Consideration Assignments
+
+  5/21/2026   Senate   Recalled to Second Reading
+
+  5/21/2026   Senate   Senate Floor Amendment No. 1 Adopted; Edly-Allen
+
+  5/21/2026   Senate   Senate Floor Amendment No. 2 Adopted; Edly-Allen
+
+  5/21/2026   Senate   Senate Floor Amendment No. 3 Adopted; Edly-Allen
+
+  5/21/2026   Senate   Senate Floor Amendment No. 4 Adopted; Edly-Allen
+
+  5/21/2026   Senate   Placed on Calendar Order of 3rd Reading
+
+  5/21/2026   Senate   Third Reading - Passed; 052-005-000
+
+  5/21/2026   House   Arrived in House
+
+  5/21/2026   House   Chief House Sponsor Rep. Emanuel "Chris" Welch
+
+  5/21/2026   Senate   Added as Co-Sponsor Sen. Lakesia Collins
+
+  5/21/2026   Senate   Added as Co-Sponsor Sen. Javier L. Cervantes
+
+  5/21/2026   Senate   Added as Co-Sponsor Sen. Meg Loughran Cappel
+
+  5/21/2026   Senate   Added as Co-Sponsor Sen. Mattie Hunter
+
+  5/21/2026   Senate   Added as Co-Sponsor Sen. Suzy Glowiak Hilton
+
+  5/21/2026   House   First Reading
+
+  5/21/2026   House   Referred to Rules Committee
+
+  5/21/2026   House   Alternate Chief Sponsor Changed to Rep. Daniel Didech
+
+  5/21/2026   House   Assigned to Executive Committee
+
+  5/21/2026   House   Committee/Final Action Deadline Extended-9(b) May 31, 2026
+
+  5/25/2026   Senate   Added as Co-Sponsor Sen. Mark L. Walker
+
+  5/25/2026   House   Moved to Suspend Rule 21 Rep. Elizabeth "Lisa" Hernandez
+
+  5/25/2026   House   Suspend Rule 21 - Prevailed 066-029-000
+
+  5/26/2026   House   Do Pass / Short Debate Executive Committee; 012-000-000
+
+  5/26/2026   House   Placed on Calendar 2nd Reading - Short Debate
+
+  5/26/2026   House   Second Reading - Short Debate
+
+  5/26/2026   House   Held on Calendar Order of Second Reading - Short Debate
+
+  5/27/2026   House   Added Alternate Chief Co-Sponsor Rep. Emanuel "Chris" Welch
+
+  5/27/2026   House   Added Alternate Chief Co-Sponsor Rep. Tony M. McCombie
+
+  5/27/2026   House   Added Alternate Chief Co-Sponsor Rep. Norine K. Hammond
+
+  5/27/2026   House   Added Alternate Chief Co-Sponsor Rep. Jennifer Gong-Gershowitz
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Dave Vella
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. La Shawn K. Ford
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Carol Ammons
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Robyn Gabel
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Jeff Keicher
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Maurice A. West, II
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Bob Morgan
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Edgar González, Jr.
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Abdelnasser Rashid
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Mary Beth Canty
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Nabeela Syed
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Justin Cochran
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Kimberly Du Buclet
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Joyce Mason
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Mary Gill
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Angelica Guerrero-Cuellar
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Hoan Huynh
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Rita Mayfield
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Yolonda Morris
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Laura Faver Dias
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Norma Hernandez
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Anne Stava
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Ann M. Williams
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Stephanie A. Kifowit
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Jawaharial Williams
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Tracy Katz Muhl
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Jay Hoffman
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Theresa Mah
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Natalie A. Manley
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Diane Blair-Sherlock
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Lisa Davis
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Margaret A. DeLaRosa
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Marcus C. Evans, Jr.
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Nicolle Grasse
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Katie Stuart
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Michelle Mussman
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Janet Yang Rohr
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Matt Hanson
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Kevin John Olickal
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Sharon Chung
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Maura Hirschauer
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Suzanne M. Ness
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Debbie Meyers-Martin
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Margaret Croke
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Lilian Jiménez
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Barbara Hernandez
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Dagmara Avelar
+
+  5/27/2026   House   Placed on Calendar Order of 3rd Reading - Short Debate
+
+  5/27/2026   House   Chair Rules Standard Debate
+
+  5/27/2026   House   Third Reading - Short Debate - Passed 110-000-000
+
+  5/27/2026   House   Motion Filed to Reconsider Vote Rep. Daniel Didech
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Anna Moeller
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Martha Deuter
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Rick Ryan
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Gregg Johnson
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Michael Crawford
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Camille Y. Lilly
+
+  5/27/2026   House   Added Alternate Co-Sponsor Rep. Jehan Gordon-Booth
+
+  5/27/2026   Senate   Added as Chief Co-Sponsor Sen. John F. Curran
+
+  5/27/2026   Senate   Added as Chief Co-Sponsor Sen. Bill Cunningham
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. David Koehler
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Elgie R. Sims, Jr.
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Chris Balkema
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Graciela Guzmán
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Sara Feigenholtz
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Celina Villanueva
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Darby A. Hills
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Laura Ellman
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Rachel Ventura
+
+  5/28/2026   Senate   Added as Co-Sponsor Sen. Paul Faraci
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. Bill Cunningham
+
+  5/29/2026   House   Motion to Reconsider Vote - Withdrawn Rep. Daniel Didech
+
+  5/29/2026   Senate   Passed Both Houses
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. Donald P. DeWitte
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. Li Arellano, Jr.
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. Sally J. Turner
+
+  5/29/2026   Senate   Added as Chief Co-Sponsor Sen. Rachel Ventura
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. John F. Curran
+
+  5/29/2026   Senate   Added as Chief Co-Sponsor Sen. Darby A. Hills
+
+  5/29/2026   Senate   Added as Chief Co-Sponsor Sen. Karina Villa
+
+  5/29/2026   Senate   Added as Co-Sponsor Sen. Bill Cunningham
+
+  5/30/2026   Senate   Added as Co-Sponsor Sen. Erica Harriss
+
+  5/30/2026   Senate   Added as Co-Sponsor Sen. Cristina Castro
+
+  6/26/2026   Senate   Sent to the Governor
+
+  7/06/2026   Senate   Governor Approved
+
+  7/06/2026   Senate   Effective Date January 1, 2027
+
+  7/06/2026   Senate   Public Act . . . . . . . . . 104-0538

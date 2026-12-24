@@ -3312,7 +3312,7 @@ export const proposals: Proposal[] = [
       },
       {
         label: "Gottheimer press release",
-        url: "https://gottheimer.house.gov/posts/release-gottheimer-introduces-bipartisan-federal-legislation-to-make-ai-development-safer-and-more-transparent",
+        url: "https://gottheimer.house.gov/media/press-releases/release-gottheimer-introduces-bipartisan-federal-legislation-to-make-ai-development-safer-and-more-transparent",
         kind: "official",
       },
     ],
@@ -3654,7 +3654,7 @@ export const proposals: Proposal[] = [
       },
       {
         label: "Gottheimer–Moolenaar press release",
-        url: "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        url: "https://gottheimer.house.gov/media/press-releases/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
         kind: "official",
       },
     ],

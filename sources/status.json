@@ -1,0 +1,608 @@
+{
+ "anthropic-aaif https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf": {
+  "result": "saved locally",
+  "file": "local/anthropic-aaif/full-advanced-ai-framework.txt",
+  "sha": "bccc0b8c0312a6bb",
+  "retrieved": "2026-12-23"
+ },
+ "anthropic-aaif https://www.anthropic.com/policy-on-the-ai-exponential/aaif": {
+  "result": "saved locally",
+  "file": "local/anthropic-aaif/framework-summary-page.txt",
+  "sha": "c67246767ab417c5",
+  "retrieved": "2026-12-23"
+ },
+ "anthropic-draft https://www.anthropic.com/policy-on-the-ai-exponential/aaif": {
+  "result": "saved locally",
+  "file": "local/anthropic-draft/anthropics-advanced-ai-framework-which-the-draft-reflects.txt",
+  "sha": "c67246767ab417c5",
+  "retrieved": "2026-12-23"
+ },
+ "anthropic-draft https://www.semafor.com/article/10/20/2026/anthropics-leaked-ai-bill-sparks-backlash": {
+  "result": "link only"
+ },
+ "anthropic-draft https://www.thestar.com.my/tech/tech-news/2026/10/17/anthropic-quietly-pitches-its-own-ai-safety-bill-to-lawmakers-politico-reports": {
+  "result": "link only"
+ },
+ "ari-blueprint https://ari.us/americans-for-responsible-innovation-releases-framework-for-federal-ai-governance/": {
+  "result": "saved locally",
+  "file": "local/ari-blueprint/ari-press-release.txt",
+  "sha": "24a4a6bb1aa6c689",
+  "retrieved": "2026-12-23"
+ },
+ "ari-blueprint https://ari.us/wp-content/uploads/2026/08/26.08.06-Frontier-AI-Framework-FINAL.pdf": {
+  "result": "saved locally",
+  "file": "local/ari-blueprint/full-blueprint.txt",
+  "sha": "84dd2817c0706733",
+  "retrieved": "2026-12-23"
+ },
+ "banks-kim-visibility https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/": {
+  "result": "saved",
+  "file": "banks-kim-visibility/banks-press-release.txt",
+  "sha": "9d7c262c938acb6f",
+  "retrieved": "2026-12-23"
+ },
+ "banks-kim-visibility https://www.govinfo.gov/content/pkg/BILLS-119s5953is/pdf/BILLS-119s5953is.pdf": {
+  "result": "saved",
+  "file": "banks-kim-visibility/bill-text-s-5953-introduced.txt",
+  "sha": "2d816d804360be11",
+  "retrieved": "2026-12-23"
+ },
+ "blackburn https://www.blackburn.senate.gov/2026/3/technology/blackburn-releases-discussion-draft-of-national-policy-framework-for-artificial-intelligence/3b3b6458-b6c7-478b-9859-374949586765": {
+  "result": "saved",
+  "file": "blackburn/blackburn-press-release.txt",
+  "sha": "da42fac593bfd71c",
+  "retrieved": "2026-12-23"
+ },
+ "blackburn https://www.blackburn.senate.gov/services/files/15AAEA28-5403-480D-8720-5E4C2D6F2A9A": {
+  "result": "saved",
+  "file": "blackburn/discussion-draft-text.txt",
+  "sha": "4a6b6ef32fe36eed",
+  "retrieved": "2026-12-23"
+ },
+ "blackburn https://www.blackburn.senate.gov/services/files/FBF38798-2235-4550-B49B-14F7C7A0C7A6": {
+  "result": "saved",
+  "file": "blackburn/section-by-section-summary.txt",
+  "sha": "4245894a119036e5",
+  "retrieved": "2026-12-23"
+ },
+ "bores-dividend https://gizmodo.com/house-candidate-unveils-plan-to-pay-americans-who-face-ai-job-displacement-2000748609": {
+  "result": "link only"
+ },
+ "bores-dividend https://www.alexbores.nyc/files/Bores-Dividend_Policy.pdf": {
+  "result": "saved locally",
+  "file": "local/bores-dividend/ai-dividend-policy-document.txt",
+  "sha": "4c06cf7b4b37d2ad",
+  "retrieved": "2026-12-23"
+ },
+ "ca-ab1 https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1": {
+  "result": "saved",
+  "file": "ca-ab1/bill-text-as-introduced.txt",
+  "sha": "4853af9862922b22",
+  "retrieved": "2026-12-23"
+ },
+ "ca-ab1 https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks": {
+  "result": "saved",
+  "file": "ca-ab1/attorney-general-bonta-release-on-the-ai-bills-he-sponsors.txt",
+  "sha": "dc429f0826b8affc",
+  "retrieved": "2026-12-23"
+ },
+ "ca-govops-plan https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf": {
+  "result": "saved",
+  "file": "ca-govops-plan/govops-report-ai-safety-in-2026-and-beyond.txt",
+  "sha": "a8b89471e47cb01e",
+  "retrieved": "2026-12-23"
+ },
+ "ca-newsom-eo https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/": {
+  "result": "saved",
+  "file": "ca-newsom-eo/governors-press-release.txt",
+  "sha": "508bac3ceb20eb72",
+  "retrieved": "2026-12-23"
+ },
+ "ca-newsom-eo https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf": {
+  "result": "saved",
+  "file": "ca-newsom-eo/signed-executive-order-n-9-26.txt",
+  "sha": "e85d3e6c4ec361e0",
+  "retrieved": "2026-12-23"
+ },
+ "ca-sb27 https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27": {
+  "result": "saved",
+  "file": "ca-sb27/bill-text-as-introduced.txt",
+  "sha": "a764873bb63d47d8",
+  "retrieved": "2026-12-23"
+ },
+ "ca-sb27 https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks": {
+  "result": "saved",
+  "file": "ca-sb27/attorney-general-bonta-release-on-the-ai-bills-he-sponsors.txt",
+  "sha": "dc429f0826b8affc",
+  "retrieved": "2026-12-23"
+ },
+ "ca-sb27 https://paloaltoonline.com/technology/2026/12/07/menlo-park-lawmaker-announces-bill-to-slow-development-of-self-improving-ai": {
+  "result": "link only"
+ },
+ "ca-sb53 https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53": {
+  "result": "saved",
+  "file": "ca-sb53/chaptered-bill-text.txt",
+  "sha": "dae999d2d814adc4",
+  "retrieved": "2026-12-23"
+ },
+ "ca-sb53 https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/": {
+  "result": "saved",
+  "file": "ca-sb53/governors-signing-release.txt",
+  "sha": "f82efecccd98ba92",
+  "retrieved": "2026-12-23"
+ },
+ "cantwell https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/": {
+  "result": "saved",
+  "file": "cantwell/commerce-committee-press-release.txt",
+  "sha": "722d519c1f9d9696",
+  "retrieved": "2026-12-23"
+ },
+ "cantwell https://www.commerce.senate.gov/wp-content/uploads/2026/10/AI-Safety-Principles-10.5-v2.pdf": {
+  "result": "saved",
+  "file": "cantwell/principles-for-safe-and-secure-american-ai.txt",
+  "sha": "fb8b0b579fe2cd7c",
+  "retrieved": "2026-12-23"
+ },
+ "casar-ai-tax https://casar.house.gov/media/press-releases/news-casar-leads-introduction-new-bill-protect-workers-threat-ai-mass": {
+  "result": "saved",
+  "file": "casar-ai-tax/casar-press-release.txt",
+  "sha": "22f8131de80093fd",
+  "retrieved": "2026-12-23"
+ },
+ "casar-ai-tax https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/html/BILLS-119hr10044ih.htm": {
+  "result": "saved",
+  "file": "casar-ai-tax/bill-text-h-r-10044-introduced.txt",
+  "sha": "cce3efc1094740d1",
+  "retrieved": "2026-12-23"
+ },
+ "cht-roadmap https://www.datocms-assets.com/160835/1777905205-cht_report_theairoadmap.pdf": {
+  "result": "saved locally",
+  "file": "local/cht-roadmap/full-report.txt",
+  "sha": "fbe466145afbea3f",
+  "retrieved": "2026-12-23"
+ },
+ "cht-roadmap https://www.humanetech.com/ai-roadmap": {
+  "result": "saved locally",
+  "file": "local/cht-roadmap/report-page.txt",
+  "sha": "dfd467d8990c414b",
+  "retrieved": "2026-12-23"
+ },
+ "frontier-act https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight": {
+  "result": "saved",
+  "file": "frontier-act/obernolte-trahan-press-release-july-2026.txt",
+  "sha": "046b299919a24565",
+  "retrieved": "2026-12-23"
+ },
+ "frontier-act https://trahan.house.gov/uploadedfiles/frontier_2.0.pdf": {
+  "result": "saved",
+  "file": "frontier-act/frontier-act-2-0-discussion-draft-dec-16-2026.txt",
+  "sha": "1999791d3d6371a1",
+  "retrieved": "2026-12-23"
+ },
+ "frontier-act https://trahan.house.gov/uploadedfiles/frontier_act_2.0_section-by-section_12.16.2026.pdf": {
+  "result": "saved",
+  "file": "frontier-act/frontier-act-2-0-section-by-section.txt",
+  "sha": "f9f997aae2fb2dbb",
+  "retrieved": "2026-12-23"
+ },
+ "frontier-act https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm": {
+  "result": "saved",
+  "file": "frontier-act/bill-text-h-r-9925-introduced.txt",
+  "sha": "f086b5a4af06c35b",
+  "retrieved": "2026-12-23"
+ },
+ "gaaia https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3783": {
+  "result": "saved",
+  "file": "gaaia/trahan-press-release.txt",
+  "sha": "bea2f2ca7750d360",
+  "retrieved": "2026-12-23"
+ },
+ "gaaia https://trahan.house.gov/uploadedfiles/gaaia_discussion_draft_section-by-section.pdf": {
+  "result": "saved",
+  "file": "gaaia/section-by-section.txt",
+  "sha": "9e65afd7b77169ab",
+  "retrieved": "2026-12-23"
+ },
+ "gaaia https://trahan.house.gov/uploadedfiles/the_great_american_ai_act_discussion_draft.pdf": {
+  "result": "saved",
+  "file": "gaaia/discussion-draft-text.txt",
+  "sha": "f55ba00c911f9ca8",
+  "retrieved": "2026-12-23"
+ },
+ "gallego https://www.gallego.senate.gov/news/press-releases/gallego-unveils-sweeping-economic-agenda-to-restore-americas-middle-class/": {
+  "result": "saved",
+  "file": "gallego/gallego-press-release.txt",
+  "sha": "a42bfe63beb7069d",
+  "retrieved": "2026-12-23"
+ },
+ "gallego https://www.gallego.senate.gov/wp-content/uploads/2026/10/Ruben-Gallegos-Middle-Class-Jobs-Plan.pdf": {
+  "result": "saved",
+  "file": "gallego/middle-class-jobs-plan.txt",
+  "sha": "aeeb07c6d82c8593",
+  "retrieved": "2026-12-23"
+ },
+ "hawley-murphy https://www.hawley.senate.gov/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act/": {
+  "result": "saved",
+  "file": "hawley-murphy/hawley-press-release-oct-1-2026.txt",
+  "sha": "07d15efca76b04f2",
+  "retrieved": "2026-12-23"
+ },
+ "hawley-murphy https://www.nextgov.com/artificial-intelligence/2026/10/ai-firms-should-be-held-liable-their-models-actions-lawmakers-say/416374/": {
+  "result": "link only"
+ },
+ "il-sb315 https://ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf": {
+  "result": "saved",
+  "file": "il-sb315/public-act-104-0538.txt",
+  "sha": "f41a01204cc04861",
+  "retrieved": "2026-12-23"
+ },
+ "il-sb315 https://www.ilga.gov/Legislation/BillStatus?GAID=18&DocNum=315&DocTypeID=SB&SessionID=114": {
+  "result": "saved",
+  "file": "il-sb315/sb-315-bill-status.txt",
+  "sha": "8435190c2fb08810",
+  "retrieved": "2026-12-23"
+ },
+ "jayapal-charter https://jayapal.house.gov/2026/10/01/jayapal-introduces-legislative-framework-establishing-national-charter-system-to-rein-in-ai/": {
+  "result": "saved",
+  "file": "jayapal-charter/jayapal-press-release.txt",
+  "sha": "a1783d5b6cbe8d9a",
+  "retrieved": "2026-12-23"
+ },
+ "jayapal-charter https://jayapal.house.gov/wp-content/uploads/2026/10/FINAL-National-AI-Charter-Act-Framework.pdf": {
+  "result": "saved",
+  "file": "jayapal-charter/national-ai-charter-act-framework.txt",
+  "sha": "6a4d87cc12f404cc",
+  "retrieved": "2026-12-23"
+ },
+ "kelly https://www.kelly.senate.gov/newsroom/press-releases/kelly-releases-ai-for-america-a-roadmap-to-make-ai-work-for-all-americans-not-just-big-companies/": {
+  "result": "saved",
+  "file": "kelly/kelly-press-release.txt",
+  "sha": "9e429b2d356deb8b",
+  "retrieved": "2026-12-23"
+ },
+ "kelly https://www.kelly.senate.gov/wp-content/uploads/2025/09/KELLY-AI-FOR-AMERICA.pdf": {
+  "result": "saved",
+  "file": "kelly/ai-for-america-roadmap.txt",
+  "sha": "e6015a8e4a75f543",
+  "retrieved": "2026-12-23"
+ },
+ "kelly-safety-package https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/": {
+  "result": "saved",
+  "file": "kelly-safety-package/kelly-press-release.txt",
+  "sha": "54ed7e91cfac90d1",
+  "retrieved": "2026-12-23"
+ },
+ "kelly-safety-package https://www.kelly.senate.gov/wp-content/uploads/2026/12/AI-Risk-Assessment-and-Safety-Act.pdf": {
+  "result": "saved",
+  "file": "kelly-safety-package/ai-risk-assessment-and-safety-act-text.txt",
+  "sha": "d883fc8769348075",
+  "retrieved": "2026-12-23"
+ },
+ "kelly-safety-package https://www.kelly.senate.gov/wp-content/uploads/2026/12/Defense-AI-Accountability-Act.pdf": {
+  "result": "saved",
+  "file": "kelly-safety-package/defense-ai-accountability-act-text.txt",
+  "sha": "774293bf611e1946",
+  "retrieved": "2026-12-23"
+ },
+ "kelly-safety-package https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf": {
+  "result": "saved",
+  "file": "kelly-safety-package/independent-ai-examiner-act-text.txt",
+  "sha": "8600d067cdbbeb7e",
+  "retrieved": "2026-12-23"
+ },
+ "khanna https://www.thenation.com/article/society/ro-khanna-ai-democracy-blueprint/": {
+  "result": "link only"
+ },
+ "khanna-dc-rights https://khanna.house.gov/media/press-releases/release-rep-khanna-introduces-data-center-bill-rights": {
+  "result": "saved",
+  "file": "khanna-dc-rights/khanna-press-release.txt",
+  "sha": "e2520b51cbbb62f0",
+  "retrieved": "2026-12-23"
+ },
+ "khanna-dc-rights https://www.govinfo.gov/content/pkg/BILLS-119hres1471ih/html/BILLS-119hres1471ih.htm": {
+  "result": "saved",
+  "file": "khanna-dc-rights/resolution-text-h-res-1471-introduced.txt",
+  "sha": "0be88ec26c27fbae",
+  "retrieved": "2026-12-23"
+ },
+ "lieu-kill-switch https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can": {
+  "result": "saved",
+  "file": "lieu-kill-switch/lieu-moran-press-release.txt",
+  "sha": "79ad2b5011e92ac0",
+  "retrieved": "2026-12-23"
+ },
+ "lieu-kill-switch https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm": {
+  "result": "saved",
+  "file": "lieu-kill-switch/bill-text-h-r-9917-introduced.txt",
+  "sha": "dcbd7289e2c7d882",
+  "retrieved": "2026-12-23"
+ },
+ "msft-safety-plan https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/": {
+  "result": "saved locally",
+  "file": "local/msft-safety-plan/brad-smith-ai-safety-cant-wait-microsoft-on-the-issues.txt",
+  "sha": "b22ae97bf7c59cdf",
+  "retrieved": "2026-12-23"
+ },
+ "msft-safety-plan https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-AI-Safety-Cant-Wait.pdf": {
+  "result": "saved locally",
+  "file": "local/msft-safety-plan/microsoft-white-paper.txt",
+  "sha": "1ad148701f4a9bf4",
+  "retrieved": "2026-12-23"
+ },
+ "ny-raise https://legislation.nysenate.gov/pdf/bills/2025/S8828": {
+  "result": "saved",
+  "file": "ny-raise/chapter-amendment-signed-mar-27-2026-s8828.txt",
+  "sha": "44925621f96b7769",
+  "retrieved": "2026-12-23"
+ },
+ "ny-raise https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models": {
+  "result": "saved",
+  "file": "ny-raise/governor-hochuls-signing-release.txt",
+  "sha": "677ee147d0531a3e",
+  "retrieved": "2026-12-23"
+ },
+ "ny-raise https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B": {
+  "result": "saved",
+  "file": "ny-raise/raise-act-as-signed-s6953b-ch-699-of-2025.txt",
+  "sha": "7a4a0c0241735def",
+  "retrieved": "2026-12-23"
+ },
+ "openai-blueprint https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf": {
+  "result": "saved locally",
+  "file": "local/openai-blueprint/full-blueprint.txt",
+  "sha": "d417238ef1cc70e2",
+  "retrieved": "2026-12-23"
+ },
+ "openai-blueprint https://openai.com/index/frontier-safety-blueprint/": {
+  "result": "saved locally",
+  "file": "local/openai-blueprint/openai-announcement.txt",
+  "sha": "39bff87a3fa9d722",
+  "retrieved": "2026-12-23"
+ },
+ "openai-industrial https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf": {
+  "result": "saved locally",
+  "file": "local/openai-industrial/full-document.txt",
+  "sha": "b4d7b76c318d9475",
+  "retrieved": "2026-12-23"
+ },
+ "openai-industrial https://openai.com/index/industrial-policy-for-the-intelligence-age/": {
+  "result": "saved locally",
+  "file": "local/openai-industrial/openai-announcement.txt",
+  "sha": "c53439e247fb803d",
+  "retrieved": "2026-12-23"
+ },
+ "openai-lehane https://openai.com/index/advancing-ai-safety-through-state-and-federal-action/": {
+  "result": "saved locally",
+  "file": "local/openai-lehane/later-lehane-post-on-the-same-theme-openai-jul-15-2026.txt",
+  "sha": "4e1650556048585a",
+  "retrieved": "2026-12-23"
+ },
+ "openai-lehane https://www.edtechinnovationhub.com/news/openais-chris-lehane-chief-global-affairs-officer-calls-for-unified-national-ai-safety-standards": {
+  "result": "link only"
+ },
+ "pa-shapiro-eo https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/eo/2026-05.pdf": {
+  "result": "saved",
+  "file": "pa-shapiro-eo/signed-executive-order-2026-05.txt",
+  "sha": "82a93f581f83f86e",
+  "retrieved": "2026-12-23"
+ },
+ "pa-shapiro-eo https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-signs-executive-order-on-data-center-developmen": {
+  "result": "saved",
+  "file": "pa-shapiro-eo/governors-press-release.txt",
+  "sha": "306ed49fe3269386",
+  "retrieved": "2026-12-23"
+ },
+ "rsi-safety-act https://gottheimer.house.gov/media/press-releases/release-gottheimer-introduces-bipartisan-federal-legislation-to-make-ai-development-safer-and-more-transparent": {
+  "result": "saved",
+  "file": "rsi-safety-act/gottheimer-press-release.txt",
+  "sha": "3609f72e0d49c1fe",
+  "retrieved": "2026-12-23"
+ },
+ "rsi-safety-act https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/html/BILLS-119hr11157ih.htm": {
+  "result": "saved",
+  "file": "rsi-safety-act/bill-text-h-r-11157-introduced.txt",
+  "sha": "afb24bb552fec5b1",
+  "retrieved": "2026-12-23"
+ },
+ "safe-ai-act https://beyer.house.gov/UploadedFiles/SAFE_AI_Act_Outline.pdf": {
+  "result": "saved",
+  "file": "safe-ai-act/outline-nov-19-2026.txt",
+  "sha": "c0eb7fdeaba81095",
+  "retrieved": "2026-12-23"
+ },
+ "safe-ai-act https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+  "result": "saved",
+  "file": "safe-ai-act/discussion-draft-text.txt",
+  "sha": "72c1372b02953f30",
+  "retrieved": "2026-12-23"
+ },
+ "safe-ai-act https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation": {
+  "result": "saved",
+  "file": "safe-ai-act/press-release-on-the-draft-text-dec-2-2026.txt",
+  "sha": "f41b8c059ca55e7f",
+  "retrieved": "2026-12-23"
+ },
+ "sanders https://www.sanders.senate.gov/press-releases/news-sanders-releases-report-on-big-tech-oligarchs-war-against-workers-warns-ai-could-eliminate-nearly-100-million-u-s-jobs/": {
+  "result": "saved",
+  "file": "sanders/press-release-on-the-report.txt",
+  "sha": "0562982b81ab5e41",
+  "retrieved": "2026-12-23"
+ },
+ "sanders https://www.sanders.senate.gov/wp-content/uploads/10.6.2025-The-Big-Tech-Oligarchs-War-Against-Workers.pdf": {
+  "result": "saved",
+  "file": "sanders/report-the-big-tech-oligarchs-war-against-workers.txt",
+  "sha": "117a2a90e029d0e1",
+  "retrieved": "2026-12-23"
+ },
+ "sanders https://www.sanders.senate.gov/wp-content/uploads/AI-Data-Center-Moratorium.-FINAL-Text.pdf": {
+  "result": "saved",
+  "file": "sanders/ai-data-center-moratorium-act-text.txt",
+  "sha": "d864968390d1c1ae",
+  "retrieved": "2026-12-23"
+ },
+ "sanders-casar-asi-ban https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm": {
+  "result": "saved",
+  "file": "sanders-casar-asi-ban/bill-text-h-r-10538-introduced.txt",
+  "sha": "19d4454852f84b40",
+  "retrieved": "2026-12-23"
+ },
+ "sanders-casar-asi-ban https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm": {
+  "result": "saved",
+  "file": "sanders-casar-asi-ban/bill-text-s-5493-introduced.txt",
+  "sha": "8b261e2bf15e9d50",
+  "retrieved": "2026-12-23"
+ },
+ "sanders-casar-asi-ban https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/": {
+  "result": "saved",
+  "file": "sanders-casar-asi-ban/sanders-casar-press-release.txt",
+  "sha": "0e2800bd6f44ca91",
+  "retrieved": "2026-12-23"
+ },
+ "si-force-memo https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/": {
+  "result": "link only"
+ },
+ "si-force-memo https://www.pbs.org/newshour/politics/trump-names-national-intelligence-director-jay-clayton-to-lead-a-new-federal-ai-task-force": {
+  "result": "link only"
+ },
+ "si-force-memo https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf": {
+  "result": "saved",
+  "file": "si-force-memo/memorandum-to-heads-of-federal-agencies.txt",
+  "sha": "4e01adaed6e17335",
+  "retrieved": "2026-12-23"
+ },
+ "thune-klobuchar https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/": {
+  "result": "link only"
+ },
+ "thune-klobuchar https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill": {
+  "result": "link only"
+ },
+ "thune-klobuchar https://www.thestar.com.my/tech/tech-news/2026/09/12/us-senate-negotiators-consider-requiring-ai-firms-to-mitigate-known-major-risks": {
+  "result": "link only"
+ },
+ "trace-act https://gottheimer.house.gov/media/press-releases/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
+  "result": "saved",
+  "file": "trace-act/gottheimer-moolenaar-press-release.txt",
+  "sha": "31fb3108761ed000",
+  "retrieved": "2026-12-23"
+ },
+ "trace-act https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm": {
+  "result": "saved",
+  "file": "trace-act/bill-text-h-r-11301-introduced.txt",
+  "sha": "11d8697997defdea",
+  "retrieved": "2026-12-23"
+ },
+ "trahan-claim https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3861": {
+  "result": "saved",
+  "file": "trahan-claim/press-release-on-the-discussion-draft-oct-7-2026.txt",
+  "sha": "1ee2a19cad93cfb9",
+  "retrieved": "2026-12-23"
+ },
+ "trahan-claim https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878": {
+  "result": "saved",
+  "file": "trahan-claim/press-release-on-bicameral-introduction-dec-9-2026.txt",
+  "sha": "c5acc1b714cc47c4",
+  "retrieved": "2026-12-23"
+ },
+ "trahan-claim https://trahan.house.gov/uploadedfiles/claim_act_final.pdf": {
+  "result": "saved",
+  "file": "trahan-claim/discussion-draft-text.txt",
+  "sha": "f28925e3b2884414",
+  "retrieved": "2026-12-23"
+ },
+ "tx-abbott-audit https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit": {
+  "result": "saved",
+  "file": "tx-abbott-audit/governors-press-release.txt",
+  "sha": "07b23f505a96ebaa",
+  "retrieved": "2026-12-23"
+ },
+ "tx-abbott-audit https://gov.texas.gov/uploads/files/press/Thomas_Gleeson_Pablo_Vegas_Data_Centers_Directive_Letter_to_PUCT_ERCOT_August_2026_.pdf": {
+  "result": "saved",
+  "file": "tx-abbott-audit/directive-letter-to-puct-and-ercot.txt",
+  "sha": "a5de2e3793a8f71e",
+  "retrieved": "2026-12-23"
+ },
+ "warner https://www.warner.senate.gov/newsroom/press-releases/warner-rolls-out-comprehensive-ai-legislative-agenda-focused-on-responsible-innovation-workers-and-national-security/": {
+  "result": "saved",
+  "file": "warner/press-release-rolling-out-the-agenda-jul-21-2026.txt",
+  "sha": "a9199d63ff5d9367",
+  "retrieved": "2026-12-23"
+ },
+ "warner https://www.warner.senate.gov/wp-content/uploads/2026/07/AI-AGENT-v260721.pdf": {
+  "result": "saved",
+  "file": "warner/ai-agent-act-bill-text.txt",
+  "sha": "b7187fa5e2dd81df",
+  "retrieved": "2026-12-23"
+ },
+ "warner https://www.warner.senate.gov/wp-content/uploads/2026/07/FINAL-AI-Framework-Booklet.pdf": {
+  "result": "saved",
+  "file": "warner/a-framework-for-americas-ai-future-agenda-booklet.txt",
+  "sha": "e6a8306111e00ef5",
+  "retrieved": "2026-12-23"
+ },
+ "warner https://www.warner.senate.gov/wp-content/uploads/2026/07/SAFE-AI-Act.pdf": {
+  "result": "saved",
+  "file": "warner/safe-ai-act-bill-text.txt",
+  "sha": "a423bddcfb162774",
+  "retrieved": "2026-12-23"
+ },
+ "warner-s5576 https://www.govinfo.gov/content/pkg/BILLS-119s5576is/html/BILLS-119s5576is.htm": {
+  "result": "saved",
+  "file": "warner-s5576/bill-text-s-5576-introduced.txt",
+  "sha": "9bbb851d8b7dccd3",
+  "retrieved": "2026-12-23"
+ },
+ "wh-ai-eo https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf": {
+  "result": "saved",
+  "file": "wh-ai-eo/federal-register-91-fr-34565.txt",
+  "sha": "ed3e95dfe5010322",
+  "retrieved": "2026-12-23"
+ },
+ "wh-ai-eo https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-promotes-advanced-artificial-intelligence-innovation-and-security/": {
+  "result": "saved",
+  "file": "wh-ai-eo/white-house-fact-sheet.txt",
+  "sha": "633040ff4e46834f",
+  "retrieved": "2026-12-23"
+ },
+ "wh-ai-eo https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/": {
+  "result": "saved",
+  "file": "wh-ai-eo/executive-order-text.txt",
+  "sha": "bb863d04d9a7fb40",
+  "retrieved": "2026-12-23"
+ },
+ "wh-framework https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/": {
+  "result": "saved",
+  "file": "wh-framework/white-house-announcement.txt",
+  "sha": "8d75e2e7ab2c2b81",
+  "retrieved": "2026-12-23"
+ },
+ "wh-framework https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf": {
+  "result": "saved",
+  "file": "wh-framework/legislative-recommendations.txt",
+  "sha": "ab20a52ee8415fc6",
+  "retrieved": "2026-12-23"
+ },
+ "wh-si-accord https://en.wikisource.org/wiki/White_House_Accord_on_Super_Intelligence": {
+  "result": "saved",
+  "file": "wh-si-accord/accord-text-wikisource-transcription-no-white-house-copy-found.txt",
+  "sha": "3960c7601093b7fb",
+  "retrieved": "2026-12-23"
+ },
+ "wh-si-accord https://www.govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20321.pdf": {
+  "result": "saved",
+  "file": "wh-si-accord/executive-order-14434-federal-register.txt",
+  "sha": "c3f21c1c85d3307d",
+  "retrieved": "2026-12-23"
+ },
+ "wh-si-accord https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/": {
+  "result": "saved",
+  "file": "wh-si-accord/white-house-fact-sheet.txt",
+  "sha": "537b3139b3634f61",
+  "retrieved": "2026-12-23"
+ },
+ "wh-si-accord https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/": {
+  "result": "saved",
+  "file": "wh-si-accord/executive-order-14434-text.txt",
+  "sha": "0a3f6d3ad04da66d",
+  "retrieved": "2026-12-23"
+ }
+}

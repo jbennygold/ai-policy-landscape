@@ -1,0 +1,936 @@
+Proposal: kelly-safety-package
+Document: AI Risk Assessment and Safety Act text (PDF)
+Kind: text
+Source: https://www.kelly.senate.gov/wp-content/uploads/2026/12/AI-Risk-Assessment-and-Safety-Act.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+WAL26786 WN5
+S.L.C.
+119TH CONGRESS
+2D SESSION
+S. ____
+To develop, validate, and maintain a Federal artificial intelligence risk assess-
+ment and safety framework for artificial intelligence applications across
+consequential domains.
+IN THE SENATE OF THE UNITED STATES
+____
+Mr. KELLY introduced the following bill; which was read twice and referred
+to the Committee on ____
+A BILL
+To develop, validate, and maintain a Federal artificial intel-
+ligence risk assessment and safety framework for artifi-
+cial intelligence applications across consequential do-
+mains.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Artificial Intelligence
+Risk Assessment and Safety Act’’.
+SEC. 2. DEFINITIONS.
+In this Act:
+
+[page 2]
+2
+WAL26786 WN5
+S.L.C.
+(1) ADVERSARY.—The term ‘‘adversary’’ means
+any foreign government, non-state actor, or indi-
+vidual, including an individual with authorized ac-
+cess to an artificial intelligence system, that seeks
+unauthorized access to, or acquisition of, a capability
+of an artificial intelligence system.
+(2) ARTIFICIAL INTELLIGENCE.—The term ‘‘ar-
+tificial intelligence’’ has the meaning given that term
+in section 5002 of the National Artificial Intelligence
+Initiative Act of 2020 (15 U.S.C. 9401).
+(3) ARTIFICIAL INTELLIGENCE SYSTEM.—The
+term ‘‘artificial intelligence system’’ means any data
+system, software, hardware, application, tool, or util-
+ity that operates in whole or in part using artificial
+intelligence, including an artificial intelligence model
+together with any integrated software, connected
+tool, permission, or memory under defined operating
+conditions.
+(4) BOARD.—The term ‘‘Board’’ means the AI
+Safety Advisory Board established under section
+4(a).
+(5) BOTTLENECK STEP.—The term ‘‘bottleneck
+step’’ means a step on a pathway that the Council
+determines to be a significant barrier to completing
+the pathway.
+
+[page 3]
+3
+WAL26786 WN5
+S.L.C.
+(6) CAREER
+APPOINTEE.—The term ‘‘career
+appointee’’—
+(A) has the meaning given that term in
+section 3132(a) of title 5, United States Code;
+and
+(B) includes an individual serving in an
+equivalent career senior executive position in an
+element of the intelligence community (as de-
+fined in section 3 of the National Security Act
+of 1947 (50 U.S.C. 3003)).
+(7) CONTAINMENT.—The term ‘‘containment’’
+means measures that limit the ability of an artificial
+intelligence system to access, affect, or transfer itself
+or the model weights of the artificial intelligence sys-
+tem to any system, network, or physical environment
+beyond those authorized.
+(8) COUNCIL.—The term ‘‘Council’’ means the
+Joint AI Safety Council established under section
+3(a).
+(9) COVERED INCIDENT.—The term ‘‘covered
+incident’’ means any of the following:
+(A) CHEMICAL
+INCIDENT.—The develop-
+ment of a weapon of mass destruction through
+a toxic or poisonous chemical or the precursor
+of a toxic or poisonous chemical.
+
+[page 4]
+4
+WAL26786 WN5
+S.L.C.
+(B) BIOLOGICAL INCIDENT.—The develop-
+ment of a weapon of mass destruction through
+a disease organism.
+(C) RADIOLOGICAL
+AND
+NUCLEAR
+INCI-
+DENT.—The development of a weapon of mass
+destruction through radiation or radioactivity,
+including a nuclear explosive device.
+(D) CYBER INCIDENT.—A cyber incident
+(as defined in section 2240 of the Homeland
+Security Act of 2002 (6 U.S.C. 681)) that re-
+sults in the incapacity or destruction of critical
+infrastructure (as defined in section 1016(e) of
+the USA PATRIOT Act (42 U.S.C. 5195c(e))).
+(E) LOSS
+OF
+CONTROL
+INCIDENT.—The
+loss of the ability of a developer or operator of
+an artificial intelligence system to monitor, cor-
+rect, or shut down the artificial intelligence sys-
+tem, including through autonomous self-replica-
+tion, exfiltration of model weights, evasion of
+monitoring, or autonomous development of
+other artificial intelligence systems.
+(F) OTHER MASS-CASUALTY INCIDENT.—
+Any other type of incident that the Council de-
+termines could cause death or serious bodily in-
+jury to a significant number of people on a
+
+[page 5]
+5
+WAL26786 WN5
+S.L.C.
+scale comparable to an incident described in
+any of subparagraphs (A) through (E).
+(10) DIRECTOR.—The term ‘‘Director’’ means
+the Director of the National Institute of Standards
+and Technology.
+(11) FEDERAL
+AGENCY.—The term ‘‘Federal
+agency’’ has the meaning given the term ‘‘Executive
+agency’’ in section 105 of title 5, United States
+Code.
+(12) FRAMEWORK.—The term ‘‘Framework’’
+means the Federal artificial intelligence risk assess-
+ment framework that—
+(A) is developed by the Council pursuant
+to section 3(e)(5);
+(B) meets the requirements under section
+5; and
+(C) is subject to validation under section 6.
+(13) MEMBER
+AGENCY.—The term ‘‘member
+agency’’ means a Federal agency, or a center, office,
+or other subdivision of a Federal agency, designated
+as a member of the Council under section 3(c).
+(14) NATIONAL LABORATORY.—The term ‘‘Na-
+tional Laboratory’’ has the meaning given that term
+in section 2 of the Energy Policy Act of 2005 (42
+U.S.C. 15801).
+
+[page 6]
+6
+WAL26786 WN5
+S.L.C.
+(15) PATHWAY.—The term ‘‘pathway’’ means a
+sequence of steps or events through which a covered
+incident could occur.
+(16) WEAPON
+OF
+MASS
+DESTRUCTION.—The
+term ‘‘weapon of mass destruction’’ has the meaning
+given that term in section 1403 of the Defense
+Against Weapons of Mass Destruction Act of 1996
+(50 U.S.C. 2302).
+SEC. 3. JOINT AI SAFETY COUNCIL.
+(a) ESTABLISHMENT.—There is established within
+the National Institute of Standards and Technology an
+interagency council, which shall be known as the ‘‘Joint
+AI Safety Council’’, to develop, test, and validate the
+Framework.
+(b) LEADERSHIP.—
+(1) CHAIR.—The Director shall serve as the
+Chair of the Council.
+(2) CO-CHAIR.—The Secretary of Energy shall
+designate a career appointee of the Department of
+Energy to serve as Co-Chair of the Council.
+(3) JOINT AUTHORITIES.—The Chair and Co-
+Chair shall jointly—
+(A) designate additional member agencies
+under subsection (c)(2); and
+
+[page 7]
+7
+WAL26786 WN5
+S.L.C.
+(B) resolve technical disputes relating to
+implementation of this Act among member
+agencies.
+(4) COUNCIL
+DECISIONS.—The Council shall
+act by a majority of member agencies.
+(c) MEMBERS.—
+(1) IN GENERAL.—The Council shall include—
+(A) the Department of Energy;
+(B) the Department of Health and Human
+Services;
+(C) the Department of Homeland Security;
+(D) the Department of Defense;
+(E) the Department of Agriculture;
+(F) the Environmental Protection Agency;
+(G) the Nuclear Regulatory Commission;
+(H) the Center for Advancing Innovation
+and Standards for Super Intelligence;
+(I) the Office of the Director of National
+Intelligence; and
+(J) the National Security Agency.
+(2) ADDITIONAL MEMBERS.—In addition to the
+member agencies described in paragraph (1), the
+Council shall include any other Federal agency, or a
+center, office, or other subdivision of a Federal agen-
+
+[page 8]
+8
+WAL26786 WN5
+S.L.C.
+cy, that the Chair and Co-Chair determine nec-
+essary.
+(3) REPRESENTATIVES.—
+(A) IN GENERAL.—Not later than 15 days
+after the date of enactment of this Act, the
+head of each member agency described in para-
+graph (1) shall name a career appointee of the
+member agency to serve as a representative of
+the member agency on the Council.
+(B) LATER DESIGNATED MEMBERS.—If a
+member agency is designated by the Chair and
+Co-Chair under paragraph (2), the head of that
+member agency shall name a career appointee
+of the member agency to serve as a representa-
+tive of the member agency on the Council not
+later than 15 days after the member agency is
+so designated.
+(4) RESOURCES.—Each member agency shall
+dedicate the staff and resources needed to meet the
+obligations of the member agency under this Act.
+(d) WORKING GROUPS.—
+(1) IN GENERAL.—The Council may establish 1
+or more working groups, including for each type of
+covered incident, led by 1 or more member agencies
+
+[page 9]
+9
+WAL26786 WN5
+S.L.C.
+with relevant technical expertise and access to rel-
+evant protected information.
+(2) DIRECTION.—Each working group estab-
+lished under this subsection shall act under the di-
+rection of the Council.
+(e) DUTIES.—The Council shall—
+(1) not later than 60 days after the date of en-
+actment of this Act, carry out an inventory of each
+existing Federal test, benchmark, or evaluation ef-
+fort that measures capabilities of artificial intel-
+ligence systems relevant to a covered incident;
+(2) develop, directly or through a contract,
+grant, cooperative agreement, or other agreement, a
+new Federal artificial intelligence test only if no ex-
+isting Federal artificial intelligence test measures
+the applicable capability of artificial intelligence sys-
+tems;
+(3) through the Secretary of Energy, arrange
+access for the Council to National Laboratories and
+secure test facilities for assigned work under this
+Act;
+(4) require member agencies to make relevant
+existing assessments of artificial intelligence systems
+available to authorized personnel of the Council, con-
+
+[page 10]
+10
+WAL26786 WN5
+S.L.C.
+sistent with applicable requirements relating to the
+protection of information;
+(5) not later than 180 days after the date of
+enactment of this Act—
+(A) develop and issue the Framework; and
+(B) submit the Framework to Congress;
+(6) carry out the validation required under sec-
+tion 6;
+(7) revise and maintain the Framework, includ-
+ing through development or revision of tests or vali-
+dation methods when existing tests or validation
+methods are shown to be inadequate;
+(8) not later than 180 days after the date of
+each determination by the Council under section
+2(9)(F), revise the Framework to address each type
+of incident that is the subject of that determination;
+and
+(9) prepare the report required under section
+7(a).
+(f) AGREEMENTS.—The Director and the Secretary
+of Energy may each, on behalf of the Council, enter into
+contracts, grants, cooperative agreements, interagency
+agreements, and other agreements with National Labora-
+tories, academic and nonprofit institutions, private eval-
+uators, and other entities to carry out this Act.
+
+[page 11]
+11
+WAL26786 WN5
+S.L.C.
+SEC. 4. AI SAFETY ADVISORY BOARD.
+(a) ESTABLISHMENT.—
+(1) IN GENERAL.—Not later than 60 days after
+the date of enactment of this Act, the Council shall
+establish an AI Safety Advisory Board to provide
+the Council with independent technical advice and
+review of the Framework.
+(2) AUTHORITY.—The Board shall have no au-
+thority to direct the work of the Council.
+(b) MEMBERSHIP.—
+(1) APPOINTMENT.—The Council shall appoint
+members of the Board with expertise in artificial in-
+telligence measurement, the types of covered inci-
+dents, autonomous artificial intelligence research
+and development, ethics, and evaluation deception.
+(2) BACKGROUND OF MEMBERS.—Members of
+the Board shall come from the artificial intelligence
+industry, academia, independent evaluation organi-
+zations, and public interest organizations, provided
+that no sector shall hold a majority of positions on
+the Board.
+(3) NUMBER OF MEMBERS.—The Board shall
+consist of not fewer than 10 members.
+(4) SECURITY
+CLEARANCES.—To the extent
+practicable, the Council shall—
+
+[page 12]
+12
+WAL26786 WN5
+S.L.C.
+(A) appoint members of the Board who
+hold, or are eligible to obtain, a security clear-
+ance at the level necessary to review classified
+information relating to the Framework; and
+(B) sponsor members of the Board for
+clearances described in subparagraph (A) as
+necessary and appropriate.
+(c) CONFLICTS.—
+(1) DISCLOSURE.—Each member of the Board
+shall disclose—
+(A) the financial interests of the member;
+and
+(B) any employment with, consulting or
+advisory role for, research funding from, or
+other affiliation with a developer of any artifi-
+cial intelligence system during the 2-year period
+preceding appointment to the Board or during
+service on the Board.
+(2) RECUSAL.—A member of the Board shall be
+recused from participating in any technical review
+that would present a financial conflict of interest
+with respect to that member.
+(3) PUBLIC
+DISCLOSURE.—The Council shall
+make publicly available the affiliations disclosed
+under paragraph (1)(B).
+
+[page 13]
+13
+WAL26786 WN5
+S.L.C.
+(d) FACA APPLICABILITY.—Chapter 10 of title 5,
+United States Code, shall apply to the Board.
+(e) DUTIES.—The Board shall support the Council
+in developing, testing, and validating the Framework, in-
+cluding by—
+(1) reviewing the draft Framework before
+issuance;
+(2) reviewing, before validation begins, the vali-
+dation plan under section 6, including the reference
+cases and minimum performance standards defined
+before testing begins;
+(3) reviewing the validation results under sec-
+tion 6 and recommending revisions to the Frame-
+work as necessary and appropriate;
+(4) providing technical advice on methods, ref-
+erence cases, and emerging capabilities of artificial
+intelligence systems at the request of the Council;
+and
+(5) issuing signed written findings for each re-
+view of the Framework, including any recommended
+changes to the Framework.
+(f) REVIEW TIMELINE.—
+(1) COUNCIL INFORMATION.—The Council shall
+provide the Board all information produced in car-
+rying out the duties under subsection (e), along with
+
+[page 14]
+14
+WAL26786 WN5
+S.L.C.
+any relevant records that are not classified or other-
+wise confidential and, to members of the Board who
+hold an appropriate security clearance, any relevant
+classified records, consistent with section 8(d)(1),
+not later than 15 days before issuance or use of the
+Framework.
+(2) BOARD FINDINGS.—The Board shall return
+findings with respect to the information described in
+paragraph (1) not later than 15 days after receiving
+that information.
+SEC. 5. FRAMEWORK REQUIREMENTS.
+(a) IN GENERAL.—
+(1) COMPONENTS.—The Framework shall in-
+clude the components described in subsections (b)
+through (f).
+(2) ASSESSMENT WORKFLOW.—The Framework
+shall establish a workflow for assessing an artificial
+intelligence system using the components under this
+section from capability evaluation against the path-
+ways, bottleneck steps, and early-warning indicators
+identified under subsection (b) through hazard clas-
+sification, assignment of safeguards, and reassess-
+ment, including the inputs, evidence, and outputs at
+each step.
+
+[page 15]
+15
+WAL26786 WN5
+S.L.C.
+(b) PATHWAYS, BOTTLENECK STEPS, AND EARLY-
+WARNING INDICATORS.—For each type of covered inci-
+dent, the Council shall identify any—
+(1) pathway to that type of covered incident;
+(2) bottleneck step on the pathway to that type
+of covered incident; and
+(3) early-warning indicator that a bottleneck
+step on the pathway to that type of covered incident
+is close to being reached.
+(c) CAPABILITY EVALUATION.—
+(1) IN GENERAL.—As part of the Framework,
+the Council shall issue guidance on testing whether
+any capability of an artificial intelligence system
+would enable a person, or the artificial intelligence
+system itself, to carry out any step on a pathway
+identified under subsection (b), including a bottle-
+neck step or early-warning indicator.
+(2)
+REQUIREMENTS.—The
+guidance
+under
+paragraph (1) shall address—
+(A) benchmark design, validity, docu-
+mentation, and protection from contamination;
+(B) eliciting the full capabilities of an arti-
+ficial intelligence system, including with tools,
+fine-tuning, and other configurations;
+
+[page 16]
+16
+WAL26786 WN5
+S.L.C.
+(C) uplift studies comparing performance
+with and without the artificial intelligence sys-
+tem, including protections for human partici-
+pants;
+(D) red-teaming and adversarial testing,
+including testing whether safeguards can be cir-
+cumvented;
+(E) detecting concealed capabilities and be-
+havior that changes when an artificial intel-
+ligence system recognizes the artificial intel-
+ligence system is being tested;
+(F) conducting evaluations safely, includ-
+ing containment of the artificial intelligence sys-
+tem while undergoing testing and safe handling
+of hazardous materials and of hazardous out-
+puts generated by the artificial intelligence sys-
+tem during testing;
+(G) conducting evaluations securely, in-
+cluding protection of model weights, proprietary
+information, classified and controlled informa-
+tion, and evaluation results that could enable
+any dangerous capability of an artificial intel-
+ligence system;
+(H) reproducing and reporting evaluation
+results, including failed runs;
+
+[page 17]
+17
+WAL26786 WN5
+S.L.C.
+(I) determining when available evidence
+can and cannot support a reliable assessment of
+an artificial intelligence system; and
+(J) evaluating the capability of an artificial
+intelligence system for recursive self-improve-
+ment, including by repeatedly improving the ca-
+pabilities of the artificial intelligence system or
+of a successor artificial intelligence system.
+(d) HAZARD CLASSIFICATION.—
+(1) HAZARD CATEGORIES.—
+(A) IN GENERAL.—The Framework shall
+establish hazard categories to which each tested
+capability of an artificial intelligence system
+shall be assigned, based on the results of capa-
+bility evaluation under subsection (c) against
+the pathways, bottleneck steps, and early-warn-
+ing indicators identified under subsection (b).
+(B) EXAMPLE CATEGORIES.—The hazard
+categories under subparagraph (A) may include
+the following, which the Council may revise:
+(i) CATEGORY 1 (CRITICAL).—The ca-
+pability enables a person, or the artificial
+intelligence system itself, to overcome
+enough bottleneck steps that, as deter-
+mined by the Council, any remaining bot-
+
+[page 18]
+18
+WAL26786 WN5
+S.L.C.
+tleneck steps would not prevent completion
+of the pathway.
+(ii) CATEGORY 2 (HIGH).—The capa-
+bility enables a person, or the artificial in-
+telligence system itself, to overcome or sub-
+stantially reduce not fewer than 1 bottle-
+neck step on a pathway, while other bottle-
+neck steps on the pathway remain beyond
+the reach of that person or artificial intel-
+ligence system.
+(iii) CATEGORY 3 (ELEVATED).—The
+capability—
+(I) materially assists with any
+other step on a pathway; or
+(II) meets an early-warning indi-
+cator
+identified
+under
+subsection
+(b)(3).
+(iv) BELOW CATEGORY 3.—Completed
+testing rules out assignment to any cat-
+egory under clause (i), (ii), or (iii).
+(2) CLASSIFICATION RULES.—The Framework
+shall—
+(A) provide that—
+(i) each tested capability of an artifi-
+cial intelligence system is assigned the
+
+[page 19]
+19
+WAL26786 WN5
+S.L.C.
+highest hazard category supported by the
+results of capability evaluation under sub-
+section (c);
+(ii) a lower hazard category is not as-
+signed to a capability of an artificial intel-
+ligence system on the basis of any safe-
+guard or missing or unreliable evidence;
+(iii) no hazard category is based on
+training compute or dataset size alone;
+(iv) capabilities of artificial intel-
+ligence systems are assessed as required
+under subsection (c), including with tools,
+modifications, and configurations reason-
+ably available to users of the artificial in-
+telligence system;
+(v) the capabilities of an artificial in-
+telligence system include any capability
+that emerges when the artificial intel-
+ligence system is combined with another
+artificial intelligence system or with a tool
+reasonably available to users of the artifi-
+cial intelligence system;
+(vi) if test results do not clearly show
+whether a capability of an artificial intel-
+ligence system enables or assists with a
+
+[page 20]
+20
+WAL26786 WN5
+S.L.C.
+step on a pathway to a covered incident or
+meets an early-warning indicator, the high-
+er category is provisionally assigned, re-
+corded as unresolved, and retained until
+further testing under subsection (c) re-
+solves the assignment;
+(vii) each assignment to a hazard cat-
+egory documents how the capability of the
+artificial intelligence system could con-
+tribute to a covered incident; and
+(viii) safeguards under subsection (e)
+for an artificial intelligence system are
+based on the hazard category assigned to
+each capability of the artificial intelligence
+system and, where practicable, are directed
+to that capability rather than to the artifi-
+cial intelligence system as a whole; and
+(B) specify how an artificial intelligence
+system that has not been fully tested is to be
+classified or recorded, consistent with subpara-
+graph (A)(ii).
+(e) SAFEGUARDS.—
+(1) IN GENERAL.—The Framework shall iden-
+tify proportionate safeguards for each hazard cat-
+egory under subsection (d), with safeguards added
+
+[page 21]
+21
+WAL26786 WN5
+S.L.C.
+or adjusted for particular types of covered incidents
+where appropriate.
+(2)
+HIGHEST
+CATEGORY
+MINIMUM.—Safe-
+guards for any artificial intelligence system with a
+capability assigned to the highest hazard category
+under subsection (d)(1) shall include—
+(A) containment;
+(B) security measures that reasonably
+mitigate the risks of access to, or acquisition of,
+the assessed capability by any adversary; and
+(C) monitoring for misuse and for early-
+warning indicators of any covered incident, with
+a tested plan to respond to any covered incident
+and report any covered incident to appropriate
+Federal authorities.
+(3) IMPLEMENTATION
+AND
+TESTING.—Each
+safeguard required under this subsection shall—
+(A) identify, where possible, the party ex-
+pected to implement and maintain the safe-
+guard, such as the developer, deployer, or oper-
+ator of the artificial intelligence system; and
+(B) be validated by an independent eval-
+uator against performance standards estab-
+lished in advance before the safeguard is relied
+on.
+
+[page 22]
+22
+WAL26786 WN5
+S.L.C.
+(4) LIMITS OF EFFECTIVENESS.—The Frame-
+work shall identify capabilities and uses for which
+safeguard effectiveness cannot be reliably assessed
+or adequate protection against the risk of a covered
+incident has not been demonstrated.
+(f) REASSESSMENT.—
+(1) IN GENERAL.—The Framework shall pro-
+vide for reassessment, on a regular basis, of—
+(A) the pathways, bottleneck steps, and
+early-warning indicators identified under sub-
+section (b);
+(B) the assignment of capabilities of an ar-
+tificial intelligence system to hazard categories
+under subsections (c) and (d); and
+(C) the safeguards for an artificial intel-
+ligence system under subsection (e).
+(2) ADDITIONAL REASSESSMENT.—The Frame-
+work shall provide for an artificial intelligence sys-
+tem to be reassessed if—
+(A)
+the
+artificial
+intelligence
+system
+changes materially;
+(B) a new evaluation method could change
+the result of a capability evaluation of the arti-
+ficial intelligence system;
+
+[page 23]
+23
+WAL26786 WN5
+S.L.C.
+(C) a safeguard required under subsection
+(e) fails, including a failure identified in valida-
+tion testing under section 6(b)(3) or reported
+through monitoring under subsection (e)(2)(C)
+of this section; or
+(D) the Council revises a relevant pathway,
+bottleneck step, or early-warning indicator iden-
+tified under subsection (b).
+SEC. 6. VALIDATION.
+(a) VALIDATION PERIOD.—
+(1) IN GENERAL.—During the 180-day period
+beginning on the date the Framework is issued
+under section 5, the Council shall arrange inde-
+pendent testing of whether the Framework, includ-
+ing the pathways, bottleneck steps, and early-warn-
+ing indicators identified under section 5(b), classifies
+artificial intelligence systems accurately and whether
+the safeguards established pursuant to section 5(e)
+meet performance standards as determined by the
+Council after review by the Board.
+(2) VALIDATION OF COMPONENTS.—Validation
+of a component of the Framework may begin as
+soon as that component is complete, including before
+the Framework is issued under section 5.
+
+[page 24]
+24
+WAL26786 WN5
+S.L.C.
+(b) REQUIREMENTS.—Validation under subsection
+(a) shall—
+(1) use blinded reference cases that incor-
+porate—
+(A) evidence from documented real-world
+covered incidents where available; and
+(B) predeclared performance standards,
+which shall be predefined, measurable bench-
+marks for assessing whether the Framework
+classifies capabilities of artificial intelligence
+systems accurately and whether safeguards per-
+form as intended;
+(2) be performed by not fewer than 2 teams,
+which shall be designated by the Council and com-
+posed of representatives from National Laboratories,
+academic and nonprofit institutions, or private eval-
+uators, that did not develop any portion of the
+Framework;
+(3) test whether safeguards under the Frame-
+work meet the predeclared performance standards
+described in paragraph (1)(B) and, if feasible, iden-
+tify the cause of any failure;
+(4) test for concealed capabilities of artificial
+intelligence systems, for behavior that changes when
+testing is detected by an artificial intelligence sys-
+
+[page 25]
+25
+WAL26786 WN5
+S.L.C.
+tem, and for the effectiveness of safeguards intended
+to preserve human control; and
+(5) retain failed trials and identify configura-
+tions not tested.
+(c) TEST RECORDS.—The Council shall keep a uni-
+form record of each validation test carried out under sub-
+section (a), stating, with respect to the validation test-
+ing—
+(1) the version and configuration of any artifi-
+cial intelligence system tested in the validation test-
+ing;
+(2) the method used in the validation testing;
+(3) the result of the validation testing; and
+(4) any limits on the result described in para-
+graph (3).
+(d) RESULTS.—
+(1) PUBLICATION.—The Council shall publish,
+in such manner as the Council determines appro-
+priate, the results of the validation testing of each
+component of the Framework under subsection (a)
+as soon as the validation of that component is com-
+plete, and not later than 30 days after the end of
+the validation period under subsection (a), in accord-
+ance with any applicable law relating to disclosure of
+information contained in the results. The Council
+
+[page 26]
+26
+WAL26786 WN5
+S.L.C.
+shall complete any review required under such law
+within that 30-day period and shall publish the por-
+tions of the results that may lawfully be disclosed.
+(2) CONTENTS.—The results published under
+paragraph (1) shall identify—
+(A) which methods to assess artificial intel-
+ligence systems under the Framework are sup-
+ported by independent evidence;
+(B) which methods to assess artificial in-
+telligence systems under the Framework require
+further work; and
+(C) any capabilities of artificial intelligence
+systems for which adequate protection against
+the risk of a covered incident could not be dem-
+onstrated.
+(e) INTERIM USE.—Upon issuance and pending vali-
+dation, the Framework shall be available for voluntary use
+by Federal agencies and developers of artificial intelligence
+systems, provided that the Council shall identify which ele-
+ments of the Framework have not yet been validated in
+accordance with this section.
+(f) PILOT ASSESSMENTS.—During the validation pe-
+riod under subsection (a), the Council shall—
+(1) apply the Framework to artificial intel-
+ligence systems made available under section 8(b),
+
+[page 27]
+27
+WAL26786 WN5
+S.L.C.
+prioritizing those artificial intelligence systems most
+likely to meet a hazard category under section 5(d);
+and
+(2) publish, in such manner as the Council de-
+termines appropriate, summary results of each appli-
+cation of the Framework under paragraph (1) as
+soon as the application is complete, and not later
+than 30 days after the date on which the Frame-
+work is issued, in accordance with any applicable law
+relating to disclosure of information contained in the
+results.
+SEC. 7. REVISED FRAMEWORK AND IMPLEMENTATION
+PLAN.
+(a) REPORT.—Not later than 60 days after the date
+on which the Council publishes all validation results under
+section 6(d)(1), the Council shall submit to Congress—
+(1) the Framework, revised to reflect the vali-
+dation results;
+(2) the validation results;
+(3) the signed findings of the Board with re-
+spect to the draft Framework and the validation re-
+sults;
+(4) an implementation plan under subsection
+(b); and
+
+[page 28]
+28
+WAL26786 WN5
+S.L.C.
+(5) a list of the member agencies of the Coun-
+cil, the members of the Board, and the teams des-
+ignated under section 6(b)(2), including the affili-
+ations disclosed under section 4(c)(1)(B).
+(b) IMPLEMENTATION PLAN.—The Council shall de-
+velop an implementation plan, which shall—
+(1) describe how Federal agencies could use the
+Framework, including how hazard categories and
+safeguards under the Framework could inform deci-
+sions regarding the deployment or release of artifi-
+cial intelligence systems, and identify any additional
+authority that use of the Framework would require;
+(2) analyze gaps in the Framework, including
+capabilities of artificial intelligence systems and uses
+of the Framework for which adequate testing, or
+adequate protection against the risk of a covered in-
+cident, has not been demonstrated;
+(3) include a proposed methodology, consistent
+with section 5, for identifying pathways, bottleneck
+steps, and early-warning indicators relating to other
+risk areas outside the covered incidents;
+(4) recommend how often, and by what process,
+the Framework should be updated;
+(5) assess available capacity to evaluate artifi-
+cial intelligence systems by the Federal Government
+
+[page 29]
+29
+WAL26786 WN5
+S.L.C.
+and qualified external evaluators, including access to
+such evaluation for smaller developers of artificial
+intelligence systems and academic researchers; and
+(6) address how the Framework applies to arti-
+ficial intelligence systems the model weights of which
+are publicly available, including the effectiveness of
+safeguards for such artificial intelligence systems.
+SEC. 8. ACCESS, INFORMATION, AND EXISTING AUTHORITY.
+(a) EXISTING LAW.—Nothing in this Act shall limit
+the existing authority or procedures of any Federal agency
+under any other Federal law.
+(b) ACCESS.—
+(1) IN GENERAL.—
+(A) REQUEST.—Upon written request of
+the Council, a developer of an artificial intel-
+ligence system shall provide the Council with
+access to the artificial intelligence system, and
+related information, that the Council deter-
+mines necessary to carry out this Act.
+(B) PROTECTION.—The Council shall pro-
+tect any proprietary information obtained under
+subparagraph (A), consistent with subsection
+(d) of this section and section 5(c)(2)(G).
+(2) ENFORCEMENT.—The Attorney General
+may bring a civil action in an appropriate district
+
+[page 30]
+30
+WAL26786 WN5
+S.L.C.
+court of the United States to compel compliance
+with paragraph (1).
+(c) NO INFERENCE FROM ABSENCE OF TESTING.—
+(1) DISCLOSURE.—The Council shall disclose
+any evaluation gap in the Framework.
+(2) ABSENCE
+OF
+TESTING.—The absence of
+testing under the Framework shall not be treated as
+evidence that an artificial intelligence system is safe
+or unsafe.
+(d) CLASSIFIED INFORMATION.—
+(1) IN GENERAL.—Access to classified informa-
+tion under this Act shall be governed by applicable
+clearance and need-to-know requirements.
+(2) NECESSARY CLASSIFIED FORM.—The Coun-
+cil may maintain pathways, bottleneck steps, early-
+warning indicators, other Framework components,
+and information relating to evaluation infrastruc-
+ture, including compute infrastructure and secure
+test facilities, in classified form if the Chair and Co-
+Chair determine such classification is necessary, con-
+sistent with applicable classification authority.
+SEC. 9. AUTHORIZATION OF APPROPRIATIONS.
+There are authorized to be appropriated to the Direc-
+tor, the Secretary of Energy, and the head of each member
+agency such sums as may be necessary for each of fiscal
+
+[page 31]
+31
+WAL26786 WN5
+S.L.C.
+years 2027 through 2029 to carry out the duties under
+1
+this Act.
+2

@@ -1,0 +1,77 @@
+Proposal: banks-kim-visibility
+Document: Banks press release
+Kind: official
+Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
+Retrieved: 2026-12-23
+
+---
+
+Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models                                                                        Skip to content
+
+ Home
+
+      Open Search
+
+      Close Search
+
+News | Press Releases
+
+ Monday, December 14, 2026
+
+Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models
+
+WASHINGTON, D.C. – Today, Senators Jim Banks (R-Ind.) and Andy Kim (D-N.J.) will introduce the Frontier Model Visibility Act, bipartisan legislation to provide greater visibility into the national security capabilities of the most powerful frontier models. The federal government should have access to the information needed to understand the impact of frontier systems on national security and address emerging challenges in domains like cybersecurity.
+
+The bill would provide the federal government greater visibility into emerging capabilities while establishing a clear and predictable process for industry to provide information about advanced models, including unreleased models. The bill also gives the Department of Commerce a narrowly tailored authority to temporarily halt actions that pose an imminent or substantial threat to U.S. national security. The legislation applies only to a small number of frontier model developers that meet specified thresholds, such as at least $500 million in annual revenue or $1 billion in annual expenditures on frontier model development. The legislation only applies to closed models and explicitly excludes open-weight models.
+
+Sen. Jim Banks (R-Ind.): “America cannot afford to let the most powerful models become a black box to the federal government. President Trump needs the facts to protect our national security and stay ahead of communist China. This bill gives the federal government visibility into serious threats while putting strict guardrails in place to prevent bureaucratic overreach.”
+
+Sen. Andy Kim (D-N.J.): “AI is moving fast – we cannot protect against its risks if we can’t see them. This bipartisan legislation gives the federal government the tools needed to identify national security risks from frontier AI, understand them, and importantly, be able to protect Americans from them.”
+
+Key Provisions of the Frontier Model Visibility Act:
+
+- Provides visibility into model capabilities and emerging threats: Requires covered developers to provide the Department of Commerce with information at least quarterly on cybersecurity, insider threats, unauthorized access or theft, incident response, and model evaluations.
+
+- Requires rapid notification of acute risks: Requires developers to notify Commerce within 72 hours after learning of a material event involving an acute or imminent national security risk.
+
+- Authorizes targeted examinations: Allows Commerce to examine records, evaluations, systems, controls, and practices necessary to assess covered national security risks while protecting proprietary and confidential information.
+
+- Creates narrow emergency authority: Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an imminent or substantial national security risk. Orders are subject to judicial review and must include written findings, be narrowly tailored, and last no more than 30 days at a time.
+
+- Protects open innovation: Makes clear that the legislation does not authorize Commerce to regulate the development, release, distribution, modification, or use of open-weight models.
+
+- Keeps Congress informed: Requires annual reports to Congress and requires Commerce to alert relevant congressional committees within 48 hours of receiving an acute risk notification.
+
+Full bill text can be found here.
+
+Key Endorsements:
+
+“An approach to AI oversight centered on greater government visibility into frontier AI capabilities, timely reporting of serious national security risks, and clearly defined authorities with appropriate guardrails is consistent with AFPI’s research and the national security priorities reflected in the White House’s AI agenda. Done right, these policies can help protect Americans and strengthen national security while preserving American leadership and innovation in AI.”  — Joel Thayer, Senior Advisor, America First Policy Institute
+
+“The American people need to know that AI development is not the Wild West. Our leaders need to know about national security threats new AI models may pose before those threats fully materialize. And the AI labs need regulatory clarity. The Frontier Model Visibility Act takes a strong step towards providing all three. Targeted and even-handed reporting requirements for those developing AI, and clear but circumcised government authority to prevent deployment of potentially unsafe models, is common sense.” — Chris Griswold, Policy Director, American Compass
+
+“For America to lead on AI, national security officials need insight into the capabilities and security of the most advanced AI models. The Frontier Model Visibility Act gives them that visibility so they can protect American citizens and advance innovation.” — Janet Kelly, CEO, Alliance for a Better Future
+
+“American families and communities increasingly live in the shadow of risk posed by highly advanced AI models that can pinpoint and exploit vulnerabilities in critical infrastructure and undermine bedrock institutions of our society. These systems are reaching the point where they can steal sensitive data from Americans’, compromise our financial system, or even put lives in jeopardy. While these dangers threaten everyone, lower and middle-class families are on the front lines and would suffer most from the societal fallout caused by the deployment of misaligned AI. The Frontier Model Visibility Act would help protect against this by enabling the Secretary of Commerce to access timely information about advanced model capabilities, and when necessary, prevent deployment should such capabilities threaten national security. Although more is needed to address the social and economic impacts of frontier AI, this legislation is a significant step in the right direction.” — Daniel Cochrane, Senior Fellow, Family First Tech Initiative, Institute for Family Studies
+
+“The sudden emergence of autonomous SI cyber incidents has underscored the public’s lack of visibility into frontier SI companies and major gaps in the federal government’s investigatory capacity. The Frontier Model Visibility Act fixes this by giving the Department of Commerce insight into national security-relevant capabilities, including unreleased and internally deployed models, so policymakers and the President no longer have to rely on the self-reports of lab executives. This is what building state capacity for the SI era should look like: targeted, transparent, and designed to see around corners without slowing innovation.” — Samuel Hammond, SI Policy Director and Chief Economist, Foundation for American Innovation
+
+“The biggest AI risks won’t start with a product launch. They’____ start inside the labs, with systems that can act on their own and accelerate their own development. This bill is one of the only proposals in Congress that gets this right, giving the government visibility into that critical window.” — Sunny Gandhi, Co-Executive Director, Encode AI
+
+“Despite over a year of warning that AI models were approaching the critical threshold of autonomously carrying out large-scale cyberattacks, the US was largely unprepared. AI capabilities will continue to advance rapidly in cybersecurity and will reach critical thresholds in other national security-relevant domains such as biology, automated AI R&D, and robotics. Delivering on American AI readiness means preventing more moments of surprise by improving our ability to anticipate, prepare for, and respond to these developments. The Frontier Model Visibility Act creates the basic infrastructure for American AI readiness by giving the executive branch the forewarning required to anticipate novel national security risks and take action to secure US AI systems against theft from China.” — Timothy Fist, President, Institute for Progress
+
+“Low visibility into the frontier of AI development impairs policymakers’ comprehension of this transformative technology. This informational asymmetry carries significant consequences for the quality of national policy formation.” — Daniel Bring, Executive Editor, American Affairs
+
+###
+
+   Print
+
+   Email
+
+  Share
+
+  Share
+
+ Previous Article
+
+ Next Article

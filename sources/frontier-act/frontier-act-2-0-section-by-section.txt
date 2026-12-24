@@ -1,0 +1,242 @@
+Proposal: frontier-act
+Document: FRONTIER Act 2.0 section-by-section (PDF)
+Kind: official
+Source: https://trahan.house.gov/uploadedfiles/frontier_act_2.0_section-by-section_12.16.2026.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+Section-by-Section Summary
+FRONTIER Act 2.0 (discussion draft)
+Sec. 1. Short title.
+This section provides that the Act may be cited as the Frontier Risk Oversight, National
+Transparency, Independent Evaluation, and Reporting Act of 2027 — the FRONTIER Act of
+2027.
+Sec. 2. Definitions.
+This section defines the key terms used throughout the Act, including the following:
+Frontier model / frontier developer — The term "frontier model" means a foundation model
+trained using more than 1025 operations, counting the original training run and any subsequent
+modification, or that meets capability-based criteria the Secretary sets by rule. The term "frontier
+developer" means any entity operating in or affecting interstate or foreign commerce that has
+trained, or initiated training of, such a model. The requirements apply to all of a covered
+developers’ foundation models, with the exception of model cards which apply to frontier
+models only.
+Large / very large frontier developer — These terms establish the higher coverage tiers, keyed
+to AI-related development expenditures and measured with affiliates over the preceding 36
+months: at least $1B in such expenditures for the large tier, and at least $5B for the very large
+tier. Each higher tier carries every lower tier's duties.
+Catastrophic risk — The term "catastrophic risk" means a foreseeable, material risk that a
+frontier developer's foundation model materially contributes to 50+ deaths or serious injuries, or
+$1B+ in property damage, in a single incident involving the model (i) providing expert-level
+assistance in developing or releasing a CBRN weapon or in conducting offensive cyber
+operations, (ii) engaging in conduct without meaningful human oversight that is a cyberattack or
+would constitute murder, assault, extortion, or theft, (iii) evading the control of its developer or
+user, or (iv) automating AI research and development in a way that substantially accelerates any
+of those risks. Automated AI research and recursive self-improvement is listed as its own
+category of catastrophic risk. As a result, all of the Act’s obligations apply, including reporting
+requirements, IVO assessments, and a framework to mitigate its risks.
+Imminent risk — The term "imminent risk" means a present or impending substantial risk to
+national security, public health, public safety, or critical infrastructure, and serves as the
+predicate for emergency orders and mandatory IVO referral.
+Acceptable levels of catastrophic risk mitigation — The term means risk mitigation adequate to
+ensure that a developer's development, deployment, and internal use of foundation models do not
+present a catastrophic risk, with a margin of safety for uncertainty.
+Critical safety incident — The term "critical safety incident" means unauthorized modification
+or exfiltration of unreleased model weights; a cyberattack carried out by a foundation model,
+including during an evaluation; death, serious injury, or substantial property damage to which a
+
+[page 2]
+model materially contributes through a catastrophic-risk pathway; loss of control, including the
+model deceiving its developer to subvert controls, outside a designed evaluation; a near miss;
+developer-identified incidents bearing on catastrophic risk, national security, public health,
+public safety, or automated AI research and development; incidents affecting critical
+infrastructure; or incidents the Secretary designates by rule.
+Near miss — The term "near miss" means an event in which a material safeguard, control, or
+monitoring system applied to a foundation model, including during testing or internal use, fails,
+is bypassed, or is materially degraded, and, but for timely intervention or luck, would likely have
+led to the compromise of model weights, harm from a materialized catastrophic risk, or loss of
+control, but no such harm resulted.
+Secretary — The term refers to the Secretary of Commerce, acting through a new Office of AI
+Security (Sec. 3), who holds the Act's rulemaking authority, receives incident reports and
+registrations, and licenses and oversees IVOs.
+Appropriate congressional committees — The term means the House Committee on Energy and
+Commerce and the Senate Committee on Commerce, Science, and Transportation, which receive
+the reports, orders, and notices the Act sends to Congress.
+Sec. 3. Office of AI Security.
+This section establishes an Office of AI Security within the Department of Commerce, headed by
+a Senate-confirmed Assistant Secretary of Commerce for AI Security, through which the
+Secretary carries out the Act, provides hiring authority, and authorizes $100 million a year for
+the Office for the life of the Act.
+Sec. 4. Rulemaking and guidance.
+This section vests the Secretary with enumerated notice-and-comment rulemaking authorities to
+carry out the Act. The Secretary must issue rules governing IVO licensing and oversight,
+including time-limited, category-specific licenses, graduated sanctions, scaled fees, and
+competence standards for interim assessors, and setting criteria for substantial (model) and
+material (framework) modifications. The Secretary may also issue rules adjusting the compute
+and expenditure coverage thresholds and adding capability-based criteria for frontier models,
+calibrated to reach the developers whose activities present catastrophic risk, and governing
+incident reporting, without narrowing the statutory definition of a critical safety incident. It also
+directs the Secretary to issue nonbinding guidance, after public comment, on approaches large
+frontier developers may use to meet the Act's mitigation standard, along with a model access
+plan for IVOs, reviewed annually in light of corrective orders.
+Sec. 5. Cumulative obligations.
+This section provides that each higher tier complies with every requirement applicable to the
+tiers below it.
+Sec. 6. Registration and disclosure.
+This section requires large frontier developers to register with the Secretary, as a condition of
+
+[page 3]
+developing, deploying, or operating any foundation model, by filing and annually renewing a
+disclosure statement identifying the developer, its significant owners, and its points of contact. It
+directs the Secretary to collect fees to offset administrative costs and maintain the public registry
+of filed developers.
+Sec. 7. Model cards.
+This section requires all frontier developers to publish, before or when deploying a new or
+substantially modified frontier model, a model card on its capabilities, intended uses, and
+restrictions. Large frontier developers must also include their catastrophic-risk assessments and
+results.
+Sec. 8. Incident reporting.
+This section requires reporting of critical safety incidents to the Secretary within 72 hours of
+when the developer knew or reasonably should have known of them (other developer-identified
+incidents, once identified), or within 24 hours where an incident poses an imminent threat, with
+follow-up reports on the most serious incidents. Large frontier developers must also report
+quarterly on catastrophic risk arising from their foundation models, including internal use and
+capabilities that could automate or substantially accelerate AI research and development; file a
+rapid report within 72 hours of a substantial increase in that risk; and have a senior officer certify
+in each quarterly report that they have reported every critical safety incident known to them. A
+developer that determines in writing, reasonably and in good faith before the reporting deadline,
+that an event was not a near miss does not violate the reporting requirement. A governor may
+designate a State emergency management agency to receive incident information affecting the
+State under a confidentiality agreement.
+Sec. 9. Frontier AI frameworks.
+This section requires large frontier developers to write, implement, comply with, and publish a
+frontier AI framework — covering catastrophic-risk thresholds and assessment, model-weight
+cybersecurity, incident response, and deployment and internal-use decisions, and incorporating
+widely-accepted national, international, and industry approaches, best practices, frameworks, and
+methods — that is reasonably designed to achieve acceptable levels of catastrophic risk
+mitigation for each of their foundation models. It requires annual review of the framework and
+an annual independent compliance audit, with publication of the redacted audit report and its
+transmittal to the Secretary.
+Sec. 10. Developer redactions and protection of submitted information.
+This section permits redactions in published material only as necessary to protect trade secrets,
+risk-prevention mechanisms, cybersecurity, public safety, national security, or privacy, with a
+justification for each redaction and an unredacted copy to the Secretary, who may require an
+overbroad redaction to be narrowed. Information submitted to the government is exempt from
+FOIA and similar State and local disclosure laws.
+Sec. 11. Independent verification.
+This section directs the Secretary to license and oversee IVOs. It requires each very large frontier
+
+[page 4]
+developer to retain, for each category of catastrophic risk, an IVO for ongoing assessment of
+whether its framework, governance, risk-monitoring, and mitigations achieve acceptable levels
+of catastrophic risk mitigation. Verification phases in by category as the IVO market builds
+capacity. The developer first retains its own interim assessor for each category of catastrophic
+risk, meeting industry competence standards and the Act's independence requirements and
+subject to the same access, reporting, inspection, engagement, and corrective-action rules as a
+licensed IVO. Once the Secretary determines and publishes that licensed IVOs have capacity for
+a category, the developer must retain a licensed IVO for that category, and the Secretary also
+assigns a second IVO, chosen on expertise, and designates the developer's lead IVO. The
+Secretary gives priority to automated AI research and development and, if a category still lacks a
+capacity determination a year after licensing rules issue, must report to Congress on why and
+what it is doing about it. Licensed IVOs, whether assigned or developer-selected, are paid from a
+fund financed by fees on very large frontier developers and may not accept other compensation
+from the developer. Access is governed by a single access plan for each developer, proposed by
+its lead IVO and approved by the Secretary, covering unredacted materials, model weights,
+internal-use models, and personnel, with a resident IVO team on site; the developer may object
+only on limited grounds before an administrative law judge.
+The IVO determines the scope and frequency of its assessments, reporting at least every 6
+months and out of cycle when risk changes, and recommends corrective actions. If the
+developer's response is inadequate and it does not cure the deficiency, the Secretary may issue a
+corrective action order under Sec. 15; compliance with an order satisfies the framework standard
+for that deficiency. It requires an IVO that determines a model poses an imminent risk to refer
+the matter to the Secretary within 72 hours for consideration of a Sec. 15 emergency order, and
+to notify the Secretary of unreported critical safety incidents.
+It sets statutory independence standards for IVOs, provides for regular inspection of IVOs, voids
+engagement terms that tie payment to results or penalize adverse findings, requires advance
+notice to the Secretary, who may block a retaliatory or unjustified termination, and prohibits
+retaliation against IVOs and their personnel. It permits IVOs to subcontract specialized portions
+of an assessment while remaining fully responsible, prohibits material misrepresentations in any
+report or opinion, and protects IVOs from suit over good-faith findings and reports, other than
+for bad faith or willful misconduct.
+Sec. 12. IVO capacity-building grants.
+This section authorizes the Secretary to award grants and cooperative agreements to build IVO
+capacity, with priority for categories of catastrophic risk that have too few licensed IVOs and for
+risks from automated AI research and development, but not to pay for assessing any particular
+developer.
+Sec. 13. Enforcement.
+This section authorizes the Attorney General to enforce the Act through civil penalties and
+injunctions. Violations carry a civil penalty of up to $1M per violation or a percentage of global
+annual revenue, whichever is greater. Repeat violations are subject to higher fines. It penalizes
+knowing IVO misrepresentations, prohibits materially false or misleading statements about
+catastrophic risk or compliance, and requires the Secretary to refer IVO-reported violations to the
+
+[page 5]
+Attorney General or explain in writing why not. Violations of a Sec. 15 corrective action order
+are enforceable on the same terms, and the Attorney General may not bring a framework-
+reasonableness claim over an IVO-identified deficiency while the corrective-action process is
+pending or an order addressing it is in effect.
+Sec. 14. Near-miss penalties.
+This section makes each near miss involving a frontier developer's models a violation, subject to
+a civil penalty regardless of fault. Near misses are caught attempts by a model to evade its
+developer's controls or exfiltrate its weights, other safeguard failures that could have caused a
+critical safety incident, and weight exfiltration, in each case without resulting catastrophic harm.
+Near misses in evaluations designed to elicit them carry no penalty. The Attorney General sues
+in district court to recover the penalty. The Secretary must refer each near miss to the Attorney
+General or explain in writing why not within 90 days, or the near miss is deemed referred. The
+penalty equals the expected catastrophic harm beyond what the developer could pay (its
+liquidation value after the harm, plus insurance) from the risk the near miss reveals, times the
+ratio of expected catastrophes to expected near misses known to the Secretary from that risk, so
+failure modes that rarely surface carry larger penalties when they do. The court estimates these
+quantities as a reasonably diligent developer would have just before the near miss, taking into
+account general grounds for expecting catastrophic risk from models of comparable capability.
+The Secretary may set rebuttable presumptive ratios by rule and must do so for any category of
+near miss in which 3 or more penalties have been recovered. If the developer fails to report a
+near miss as Sec. 8 requires, the penalty is multiplied by 10, unless the developer reports within 7
+days after the deadline and before the Secretary learns of it from another source. Penalties are in
+addition to those under Sec. 13.
+Sec. 15. Emergency and corrective orders.
+This section authorizes the Secretary of Commerce to suspend or restrict a frontier developer's
+development, deployment, or internal use of a foundation model upon a written finding that it
+presents an imminent risk. The Secretary can issue a provisional order based on an initial
+determination, generally after notifying the developer and giving an opportunity to cure, though
+the Secretary can skip these steps if the risk is imminent. A provisional order expires after 45
+days. A final order requires both a written determination and approval from a court, and every
+90-day extension requires a new written determination and fresh court approval. Any order must
+explain its basis, why a narrower restriction would be insufficient, what restrictions it imposes,
+and what conditions would lead to its being lifted. The Secretary must rescind the order once
+those conditions are satisfied or the risk has passed. The developer can seek immediate judicial
+review in the U.S. District Court for the District of Columbia, with an appeal to the D.C. Circuit,
+and may add evidence to the record at any time. For the Secretary to obtain court approval for a
+final order or a renewal, the Secretary must show in court that the order is necessary.
+Separately, the Secretary may order any frontier developer to take corrective action reasonably
+necessary to prevent or reduce a catastrophic or serious national security, public health, public
+safety, or critical infrastructure risk. The corrective action must be the least burdensome feasible
+action, taking into account compliance costs and reduced or delayed benefits. The developer
+receives notice and 14 days to respond. If the required action is immediate, the developer is able
+to promptly contest it. All orders are transmitted to Congress and published. They are reviewable
+
+[page 6]
+on the same terms as emergency orders, and are enforced by the Attorney General in the D.D.C.
+If a court finds the Secretary's explanation of the less-burdensome-alternative finding inadequate,
+it sends the order back to the Secretary without vacating it, unless the order is unlikely to be
+sustained on remand.
+Sec. 16. Reports to Congress.
+This section directs the Secretary to report annually to Congress on critical safety incidents,
+IVO-reported violations, and the number and total amount of near-miss penalties recovered by
+category of catastrophic risk, and directs the Comptroller General to report annually to House
+Energy & Commerce and Senate Commerce on the state of the IVO market, IVOs' independence
+from the AI industry, and recommendations to preserve that independence.
+Sec. 17. Relationship to State law.
+This section provides that nothing in the Act preempts any State law at least as protective of
+persons or property as the Act, except for the confidentiality of federal materials shared with
+States and the protection for IVOs' good-faith performance.
+Sec. 18. Severability.
+This section provides that if any provision of the Act is held invalid, the remainder of the Act is
+not affected.
+Sec. 19. Sunset.
+This section provides that the Act ceases to have effect 10 years after enactment. Information
+submitted under the Act remains confidential after the sunset; pending actions, and penalties for
+violations that occurred before the sunset, are preserved; the Independent Verification Fund
+remains available to pay IVOs for work already performed, with any remaining balance
+transferred to the Treasury; and the Assistant Secretary is removed from the Executive Schedule.

@@ -1,0 +1,427 @@
+Proposal: warner
+Document: SAFE AI Act bill text (PDF)
+Kind: text
+Source: https://www.warner.senate.gov/wp-content/uploads/2026/07/SAFE-AI-Act.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+ALL26434 JM5
+S.L.C.
+119TH CONGRESS
+2D SESSION
+S. ____
+To prohibit the use of certain artificial intelligence models across the Federal
+Government, and for other purposes.
+IN THE SENATE OF THE UNITED STATES
+____
+Mr. WARNER introduced the following bill; which was read twice and referred
+to the Committee on ____
+A BILL
+To prohibit the use of certain artificial intelligence models
+across the Federal Government, and for other purposes.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Safeguarding Against
+Fabricated Exploitation Through Artificial Intelligence
+Act of 2026’’.
+SEC. 2. PROHIBITION ON THE USE OF CERTAIN ARTIFICIAL
+INTELLIGENCE MODELS ACROSS THE FED-
+ERAL GOVERNMENT.
+(a) DEFINITIONS.—In this section:
+
+[page 2]
+2
+ALL26434 JM5
+S.L.C.
+(1) ADMINISTRATOR.—The term ‘‘Adminis-
+trator’’ means the Administrator of General Serv-
+ices.
+(2) APPROPRIATE
+CONGRESSIONAL
+COMMIT-
+TEES.—The term ‘‘appropriate congressional com-
+mittees’’ means the Committee on Commerce,
+Science, and Transportation of the Senate, the Com-
+mittee on the Judiciary of the Senate, the Com-
+mittee on Homeland Security and Governmental Af-
+fairs of the Senate, the Committee on Oversight and
+Government Reform of the House of Representa-
+tives, the Committee on Energy and Commerce of
+the House of Representatives, and the Committee on
+the Judiciary of the House of Representatives.
+(3) ARTIFICIAL
+INTELLIGENCE
+MODEL.—The
+term ‘‘artificial intelligence model’’ means a capa-
+bility or combined series of capabilities that can gen-
+erate realistic image or video outputs for a given set
+of objectives, prompts, or input.
+(4) ARTIFICIAL INTELLIGENCE RISK MANAGE-
+MENT
+FRAMEWORK.—The term ‘‘Artificial Intel-
+ligence Risk Management Framework’’ means the
+Artificial Intelligence Risk Management Framework,
+or any successor document, and any associated guid-
+ance or publications issued under section 22A of the
+
+[page 3]
+3
+ALL26434 JM5
+S.L.C.
+National Institute of Standards and Technology Act
+(15 U.S.C. 278h–1).
+(5) CHILD
+PORNOGRAPHY.—The term ‘‘child
+pornography’’ has the meaning given the term in
+section 2256 of title 18, United States Code.
+(6) CHILD
+SEXUAL
+ABUSE
+MATERIAL.—The
+term ‘‘child sexual abuse material’’—
+(A) means child pornography; and
+(B) an intimate visual depiction of an indi-
+vidual who is less than 18 years of age.
+(7) COVERED APPLICATION.—The term ‘‘cov-
+ered application’’ means an artificial intelligence
+model that the Administrator of General Services or
+the head of a Federal agency determines—
+(A) is not in compliance with—
+(i) the standards document of the Na-
+tional Institute of Standards and Tech-
+nology National Institute of Standards and
+Technology numbered ‘‘NIST AI 600-1’’
+and entitled ‘‘Artificial Intelligence Risk
+Management Framework: Generative Arti-
+ficial Intelligence Profile’’ with respect to
+non-consensual intimate imagery or child
+sexual abuse material within ‘‘obscene, de-
+grading, and/or abusive content’’; or
+
+[page 4]
+4
+ALL26434 JM5
+S.L.C.
+(ii) a comparably robust successor
+standard or framework with respect to syn-
+thetic child sexual abuse material or non-
+consensual intimate images of adults;
+(B) is subject to a determination by a Fed-
+eral court that the artificial intelligence model
+has generated content depicting child pornog-
+raphy; or
+(C) is subject to a determination by a Fed-
+eral court that the artificial intelligence model
+has generated non-consensual intimate visual
+depictions of an identifiable adult.
+(8) DEVELOPER.—The term ‘‘developer’’ means
+a person that develops an artificial intelligence
+model, including any person that materially modifies
+and subsequently distributes an artificial intelligence
+model.
+(9) FEDERAL
+AGENCY.—The term ‘‘Federal
+agency’’ has the meaning given the term ‘‘agency’’
+in section 3502 of title 44, United States Code.
+(10) INTIMATE VISUAL DEPICTION.—The term
+‘‘intimate visual depiction’’ has the meaning given
+the term in section 1309 of the Violence Against
+Women Act Reauthorization Act of 2022 (15 U.S.C.
+6851).
+
+[page 5]
+5
+ALL26434 JM5
+S.L.C.
+(11) TECHNICAL CONTROL.—The term ‘‘tech-
+nical control’’ means a technical control, or series of
+technical controls, to prevent the ability of any pub-
+licly released version of an artificial intelligence
+model to generate child pornography.
+(b) ESTABLISHMENT
+OF PERFORMANCE BENCH-
+MARKS.—
+(1) PERFORMANCE BENCHMARK.—
+(A) IN GENERAL.—Not later than 90 days
+after the date of enactment of this Act, the Di-
+rector of the National Institute of Standards
+and Technology shall initiate a process to estab-
+lish performance benchmarks, consistent with
+the Artificial Intelligence Risk Management
+Framework Generative Artificial Intelligence
+Profile, to prevent the generation of obscene,
+degrading, and abusive content, including syn-
+thetic child sexual abuse material and non-con-
+sensual intimate images of adults.
+(B) UPDATES.—The Director of the Na-
+tional Institute of Standards and Technology
+shall update, on a periodic basis, the perform-
+ance benchmarks established under subpara-
+graph (A) to address changes in technology and
+circumvention practices.
+
+[page 6]
+6
+ALL26434 JM5
+S.L.C.
+(2) TESTING PROGRAM.—Not later than 180
+days after the date of the enactment of this Act, the
+Director of the National Institute of Standards and
+Technology shall establish a voluntary vendor test
+program consistent with the performance bench-
+marks established under subparagraph (A).
+(c) PROHIBITION ON FEDERAL ACQUISITION OR USE
+OF COVERED APPLICATIONS.—
+(1) IN GENERAL.—The head of a Federal agen-
+cy may not procure a covered application or use
+such application on an information technology sys-
+tem operated by such Federal agency or by a con-
+tractor of such Federal agency.
+(2) IMPLEMENTATION.—
+(A) INITIAL
+REMOVAL.—Not later than
+180 days after the date of enactment of this
+Act, the head of each Federal agency shall—
+(i) remove any covered application
+from each information technology system
+operated by the Federal agency; and
+(ii) ensure that each contractor of the
+Federal agency removes any covered appli-
+cation from each information technology
+system operated by the contractor.
+
+[page 7]
+7
+ALL26434 JM5
+S.L.C.
+(B) SUBSEQUENT
+REMOVALS.—Not later
+than 180 days after the date on which the Ad-
+ministrator or the head of a Federal agency de-
+termines that an artificial intelligence model
+constitutes a covered application, including as a
+result of a review performed under paragraph
+(3), the head of each Federal agency shall carry
+out the requirements of clauses (i) and (ii) of
+subparagraph (A) with respect the covered ap-
+plication.
+(3) CONTINUOUS EVALUATION OF AVAILABLE
+PRODUCTS AND SERVICES.—
+(A)
+GENERAL
+SERVICES
+ADMINISTRA-
+TION.—Effective on the date that is 1 year
+after the date of enactment of this Act, and not
+less frequently than every 90 days thereafter,
+the Administrator shall review each product or
+service offered within a contract vehicle or pur-
+chasing program maintained by the General
+Services Administration to determine whether
+the product or service includes a covered appli-
+cation.
+(B) AGENCY PROCUREMENT REVIEW.—Ef-
+fective on the date that is 1 year after the date
+of enactment of this Act, and not less fre-
+
+[page 8]
+8
+ALL26434 JM5
+S.L.C.
+quently than annually thereafter, the Chief Ac-
+quisition Officer or a senior procurement execu-
+tive of each Federal agency shall review each
+product or service used by the Federal agency
+to determine whether the product or service
+constitutes a covered application.
+(d) SAFEGUARDS.—
+(1) IN GENERAL.—If an artificial intelligence
+model that is determined to constitute a covered ap-
+plication lacks a vendor capable of making necessary
+technical modifications to the artificial intelligence
+model in order to remove the status of the artificial
+intelligence model as a covered application, including
+for the purpose of subsection (e), the head of each
+Federal agency may implement additional technical
+and compliance safeguards, including those de-
+scribed in Reducing Risks Posed by Synthetic Con-
+tent (NIST AI 100–4) or any successor publication,
+with respect to the artificial intelligence model that
+effectively prevent the use of the an artificial intel-
+ligence model for the generation of child pornog-
+raphy or non-consensual intimate visual depictions
+of an identifiable adult.
+(2) CERTIFICATION
+REQUIRED.—With respect
+to the head of a Federal agency who implements
+
+[page 9]
+9
+ALL26434 JM5
+S.L.C.
+safeguards described in paragraph (1) on a covered
+application, not later than 30 days after the date of
+such implementation, the head of the Federal agency
+shall issue a public certification that those safe-
+guards are sufficient to prevent the misuse of the
+covered application for the generation of child por-
+nography or non-consensual intimate visual depic-
+tions of an identifiable adult.
+(3) CONGRESSIONAL NOTIFICATION.—Not later
+than 7 days after the date on which the head of a
+Federal agency issues a certification under para-
+graph (2), the head of the Federal agency shall sub-
+mit to the appropriate congressional committees a
+notification of the certification that identifies the
+safeguards described in paragraph (1).
+(e) CURE.—If the Administrator or the head of a
+Federal agency determines that an artificial intelligence
+model constitutes a covered application, the Administrator
+or the head of the Federal agency may offer the vendor
+of the artificial intelligence model an opportunity to mod-
+ify the artificial intelligence model in order to remove the
+status of the artificial intelligence model as a covered ap-
+plication at the cost of the vendor to avoid the removal
+required under subsection (c)(2).
+(f) PROHIBITION; PRIVATE RIGHT OF ACTION.—
+
+[page 10]
+10
+ALL26434 JM5
+S.L.C.
+(1) PROHIBITION ON PRODUCTS AND SERVICES
+FOR CIRCUMVENTION.—No person may deliberately
+manufacture, import, or offer to the public a tech-
+nology, product, service, device, component, or part
+thereof that—
+(A) is primarily designed or produced and
+promoted for the purpose of circumventing, re-
+moving or tampering with a technical control;
+(B) has only limited commercially signifi-
+cant or expressive purpose or use other than to
+circumvent, remove or tamper with a technical
+control and is promoted for a purpose described
+in subparagraph (A); or
+(C) is marketed by the person or another
+party acting in concert with the person with the
+knowledge of the person for use in circum-
+venting, removing or tampering with a technical
+control.
+(2) PRIVATE RIGHT OF ACTION.—
+(A) IN GENERAL.—The following persons
+may commence a civil action in an appropriate
+district court of the United States:
+(i) An individual whose image or like-
+ness is contained in any child pornography.
+
+[page 11]
+11
+ALL26434 JM5
+S.L.C.
+(ii) An individual who has been in-
+jured by a developer failing to implement
+sufficiently robust technical controls to
+prevent their image or likeness from being
+used to generate child pornography, or
+been injured by any person who has gen-
+erated child pornography with the image or
+likeness of that individual, in violation of
+paragraph (1).
+(iii) A developer whose technical con-
+trols are subverted by a person in violation
+of paragraph (1).
+(B) POWERS OF THE COURT.—In an ac-
+tion brought under subparagraph (A), the
+court—
+(i) may grant temporary and perma-
+nent injunctions on such terms as it deter-
+mines reasonable to prevent or restrain a
+violation, but in no event shall impose a
+prior restraint on free speech or the press
+protected under the First Amendment to
+the Constitution of the United States;
+(ii) at any time while an action is
+pending, may order the impounding, on
+such terms as it determines reasonable, of
+
+[page 12]
+12
+ALL26434 JM5
+S.L.C.
+any device or product that is in the cus-
+tody or control of the alleged violator and
+that the court has reasonable cause to be-
+lieve was involved in a violation;
+(iii) may award damages under sub-
+paragraph (C);
+(iv) in its discretion may allow the re-
+covery of costs by or against any party
+other than the United States or an officer
+thereof;
+(v) in its discretion may award rea-
+sonable attorney’s fees to the prevailing
+party; and
+(vi) may, as part of a final judgment
+or decree finding a violation, order the re-
+medial modification or the destruction of
+any device or product involved in the viola-
+tion that is in the custody or control of the
+violator or has been impounded under
+clause (ii).
+(C) AWARD OF DAMAGES.—
+(i) IN GENERAL.—Except as otherwise
+provided in this section, a person commit-
+ting a violation of this section is liable for
+either—
+
+[page 13]
+13
+ALL26434 JM5
+S.L.C.
+(I) the actual damages and any
+additional profits of the violator, as
+provided in clause (ii), or
+(II) statutory damages, as pro-
+vided in clause (iii).
+(ii) ACTUAL DAMAGES.—In an action
+brought under this paragraph, the court
+shall award to the complaining party the
+actual damages suffered by the party as a
+result of the violation, and any profits of
+the violator that are attributable to the
+violation and are not taken into account in
+computing the actual damages, if the com-
+plaining party elects such damages at any
+time before final judgment is entered.
+(iii) STATUTORY
+DAMAGES.—At any
+time before final judgment is entered in a
+case brought under this paragraph, a com-
+plaining party may elect to recover an
+award of statutory damages of $50,000.
+(D) REPEATED VIOLATIONS.—In any ac-
+tion brought under this paragraph in which the
+injured party sustains the burden of proving,
+and the court finds, that a person has violated
+this section within 3 years after a final judg-
+
+[page 14]
+14
+ALL26434 JM5
+S.L.C.
+ment was entered against the person for an-
+other such violation, the court may increase the
+award of damages up to triple the amount that
+would otherwise be awarded, as the court con-
+siders just.
+(E) INNOCENT VIOLATIONS.—In an action
+brought under this paragraph, the court in its
+discretion may reduce or remit the total award
+of damages in any case in which the violator
+sustains the burden of proving, and the court
+finds, that the violator was not aware and had
+no reason to believe that its acts constituted a
+violation.

@@ -35,12 +35,26 @@ There is no test suite. Before calling a change done:
 
 Quick type check only: `npx tsc --noEmit`
 
+## Source documents
+
+`sources/` holds the text of each proposal's `text` and `official` links. `sources/INDEX.md` lists every link and its file, including the ones that are link only.
+
+- To answer a question about a proposal, read its files in `sources/<slug>/` first. Quote the passage and give the file, plus the `[page N]` or section. If the text doesn't answer it, say so; don't fill the gap from memory or from our summary in `data/`.
+- Files are copies from the date in their header. Before calling text current, run the script with `--refresh` or check the link.
+- `sources/local/` holds copyrighted company, campaign and advocacy documents. It is gitignored because this repo is public, so it is missing from cloud sessions and fresh clones. Never commit it or copy long passages from it.
+- Never save press articles, or anything covered by the not-for-distribution rule above.
+
+```bash
+python3 scripts/fetch-sources.py <slug>    # save what's missing; add --refresh to replace
+```
+
 ## Adding a proposal
 
 1. Add its slug to `ProposalSlug` in `lib/types.ts`, then its entry in `data/proposals.ts`.
 2. Grade it in `compareCells` (`data/compare.ts`). The build fails until you do.
 3. Consider the files the compiler won't remind you about: `comparison-table.ts`, `families.ts`, `verification.ts`, `rsi.ts`, `open-weights.ts`, `datacenters.ts`, `gaps.ts`.
-4. Check prose that states counts or "the first" / "the only", which goes stale when a proposal is added.
+4. Run `python3 scripts/fetch-sources.py <slug>` and commit the saved text with the entry. Do the same when adding a revision.
+5. Check prose that states counts or "the first" / "the only", which goes stale when a proposal is added.
 
 When a newer version of a proposal appears, add to its `revisions`; don't rewrite the record of what was introduced.
 

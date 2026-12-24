@@ -1,0 +1,1125 @@
+Proposal: banks-kim-visibility
+Document: Bill text (S. 5953, introduced, PDF)
+Kind: text
+Source: https://www.govinfo.gov/content/pkg/BILLS-119s5953is/pdf/BILLS-119s5953is.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+II
+119TH CONGRESS
+2D SESSION
+S. 5953
+To require frontier model developers to provide information to the Secretary
+of Commerce about national security capabilities and emerging threats,
+and for other purposes.
+IN THE SENATE OF THE UNITED STATES
+DECEMBER 14, 2026
+Mr. BANKS (for himself and Mr. KIM) introduced the following bill; which was
+read twice and referred to the Committee on Commerce, Science, and
+Transportation
+A BILL
+To require frontier model developers to provide information
+to the Secretary of Commerce about national security
+capabilities and emerging threats, and for other pur-
+poses.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Frontier Model Visi-
+bility Act’’.
+SEC. 2. DEFINITIONS.
+In this Act:
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00001
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 2]
+2
+•S 5953 IS
+(1) COVERED
+ACT
+OR
+PRACTICE.—The term
+‘‘covered act or practice’’, with respect to a covered
+developer, includes—
+(A) initiating or continuing the training or
+development of a model in a manner that cre-
+ates an imminent or substantial covered na-
+tional security risk;
+(B) internally or externally deploying a
+model in a manner that creates an imminent or
+substantial covered national security risk; and
+(C) providing or allowing access to models,
+non-public model weights, or other sensitive
+technical assets in a manner that creates an im-
+minent or substantial covered national security
+risk.
+(2) COVERED DEVELOPER.—The term ‘‘covered
+developer’’ means a person subject to the jurisdiction
+of the United States that—
+(A) develops or trains 1 or more models
+that, pursuant to regulations issued under sec-
+tion 3(b)(3), the Secretary determines to be at
+or near the frontier of performance or present
+a covered national security risk; and
+(B)(i) had annual gross revenues of not
+less than $500,000,000 during the preceding
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00002
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 3]
+3
+•S 5953 IS
+fiscal year, along with all parent companies,
+subsidiaries, affiliates, and other entities under
+common control;
+(ii) incurred not less than $1,000,000,000
+in expenditures during the preceding fiscal year
+for the development, training, substantial modi-
+fication, or evaluation of models, along with all
+parent companies, subsidiaries, affiliates, and
+other entities under common control; or
+(iii) has been designated by the Secretary
+pursuant to section 7(b).
+(3) COVERED NATIONAL SECURITY RISK.—
+(A) IN GENERAL.—The term ‘‘covered na-
+tional security risk’’ means a risk arising from
+the development, release, or internal deployment
+or use of a model that, if realized, would mate-
+rially affect the national security or cybersecu-
+rity of the United States or create a substantial
+risk of death or serious bodily injury to persons
+in the United States.
+(B) INCLUDED RISKS.—The term ‘‘covered
+national security risk’’ includes a risk relating
+to—
+(i) unauthorized access to, acquisition
+of, exfiltration of, compromise of, or mis-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00003
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 4]
+4
+•S 5953 IS
+use of model weights, training data, de-
+ployment environments, or other sensitive
+technical assets;
+(ii) cybersecurity, insider threats, per-
+sonnel security, access controls, or incident
+response;
+(iii) autonomous capabilities or the
+use of models to accelerate the research
+and development of models, if such capa-
+bility creates a risk described in subpara-
+graph (A); or
+(iv) internal deployment or use of
+models developed, owned, controlled, or op-
+erated by a covered developer, if such de-
+ployment or use creates a risk described in
+subparagraph (A).
+(C) EXCLUSIONS.—The term ‘‘covered na-
+tional security risk’’ does not include a risk
+arising solely or principally from—
+(i) generalized or diffuse economic,
+environmental,
+social,
+political,
+reputational, consumer protection, or labor
+market effects;
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00004
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 5]
+5
+•S 5953 IS
+(ii) generalized concerns regarding the
+content, viewpoint, or communicative ef-
+fects of speech or expressive activity; or
+(iii) any other conduct that does not
+present a risk described in subparagraph
+(A) or (B).
+(4) CRITICAL
+INFRASTRUCTURE.—The term
+‘‘critical infrastructure’’ has the meaning given that
+term in section 2 of the Homeland Security Act of
+2002 (6 U.S.C. 101).
+(5) FOREIGN PERSON.—The term ‘‘foreign per-
+son’’ has the meaning given that term in section
+1742 of the Export Control Reform Act of 2018 (50
+U.S.C. 4801).
+(6) INTERNAL DEPLOYMENT.—The term ‘‘in-
+ternal deployment’’ means the use of a model by a
+covered developer, or by an affiliate, contractor, sub-
+contractor, or agent of such developer, for internal
+purposes, including testing, regardless of whether
+the model is made available to the public or to exter-
+nal partners.
+(7) MODEL.—The term ‘‘model’’ means a ma-
+chine-based system described in section 5002(3) of
+division E of the William M. (Mac) Thornberry Na-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00005
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 6]
+6
+•S 5953 IS
+tional Defense Authorization Act for Fiscal Year
+2021 (15 U.S.C. 9401(3)).
+(8) MODEL
+WEIGHTS.—The term ‘‘model
+weights’’ means the numerical parameters of a
+model that determine the outputs of the model in re-
+sponse to inputs.
+(9) SECRETARY.—The term ‘‘Secretary’’ means
+the Secretary of Commerce.
+(10) SECTOR
+RISK
+MANAGEMENT
+AGENCY.—
+The term ‘‘Sector Risk Management Agency’’ has
+the meaning given that term in section 2200 of the
+Homeland Security Act of 2002 (6 U.S.C. 650).
+(11) SENSITIVE TECHNICAL ASSET.—The term
+‘‘sensitive technical asset’’ means any model weights,
+training data, training and inference code, evalua-
+tion result, or deployment environment of a model,
+the unauthorized disclosure or compromise of which
+could reasonably be expected to create a covered na-
+tional security risk.
+SEC. 3. INFORMATION REQUIREMENTS.
+(a) IN GENERAL.—Each covered developer shall—
+(1) not less frequently than quarterly and upon
+request, submit to the Secretary information reason-
+ably necessary to assess covered national security
+risks; and
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00006
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 7]
+7
+•S 5953 IS
+(2) provide acute risk notifications as described
+in subsection (d).
+(b) SUBMISSION REQUIREMENTS.—Not later than
+180 days after the date of enactment of this Act, the Sec-
+retary shall issue—
+(1) regulations and accompanying guidance to
+industry stakeholders relating to the implementation
+of the requirements under subsection (a), including
+by specifying processes, procedures, timelines, for-
+mats, and illustrative categories of information;
+(2) regulations for determining whether a per-
+son qualifies as a covered developer under section
+2(2), including procedures for notifying the Sec-
+retary under subsection (f) of this section; and
+(3) regulations for determining whether a model
+is at or near the frontier of performance or presents
+a covered national security risk, including through
+regularly
+updated
+computational
+or
+capability
+metrics.
+(c) CATEGORIES OF INFORMATION.—The regulations
+and guidance required under subsection (b)(1) shall, at
+minimum, address the submission of information relating
+to—
+(1) cybersecurity, insider threats, personnel se-
+curity, access control, incident response, and other
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00007
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 8]
+8
+•S 5953 IS
+practices to safeguard model weights, training data,
+deployment environments, and other sensitive tech-
+nical assets;
+(2) known or reasonably suspected unauthor-
+ized access, acquisition, exfiltration, compromise,
+misuse, or attempted compromise of model weights,
+models, or other sensitive technical assets; and
+(3) risk management approaches and model
+evaluations used to assess, identify, or mitigate cov-
+ered national security risks.
+(d) ACUTE RISK NOTIFICATION.—
+(1) IN
+GENERAL.—The regulations issued
+under subsection (b)(1) shall require a covered de-
+veloper to notify the Secretary as soon as is prac-
+ticable but not later than 72 hours after the covered
+developer knows or has reasonable basis to believe
+that a material event involving a covered national se-
+curity risk has occurred, is ongoing, is reasonably
+likely to occur imminently, or is reasonably likely to
+require prompt action or response to prevent or ad-
+dress the covered national security risk.
+(2) ACUTE RISK CATEGORIES.—The regulations
+issued under subsection (b)(1) shall provide illus-
+trative examples of the material events involving a
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00008
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 9]
+9
+•S 5953 IS
+covered national security risk described in paragraph
+(1) of this subsection, including events involving—
+(A) theft or compromise of model weights;
+(B) insider threats that result in, or pose
+substantial risk of, unauthorized access to, or
+exfiltration of, model weights or other sensitive
+technical assets;
+(C) unauthorized access to model weights
+or any other sensitive technical asset by a for-
+eign person;
+(D) conduct by a model in which the model
+circumvents, evades, or attempts to disable
+safeguards, monitoring, or controls imposed by
+the covered developer, in a manner that creates
+or could reasonably be expected to create a cov-
+ered national security risk; and
+(E) the use of models to materially accel-
+erate research and development, including any
+instance in which a model is responsible for
+modifying training code, training data, model
+weights, or other parameters with limited prior
+review, approval, or human oversight in a man-
+ner that creates or could reasonably be expected
+to create a covered national security risk.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00009
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 10]
+10
+•S 5953 IS
+(3) UPDATES.—The regulations issued under
+subsection (b)(1) shall require a covered developer to
+provide supplemental updates as new or corrected
+information becomes available, including if informa-
+tion in a prior notification or supplemental update
+submitted under this subsection is materially inac-
+curate or incomplete.
+(e) GUIDANCE AND CLARIFICATION.—
+(1) IN
+GENERAL.—Not later than 180 days
+after the date of enactment of this Act, the Sec-
+retary shall issue guidance to assist covered devel-
+opers in complying with this section, including guid-
+ance to specify the form, manner, and frequency of
+reporting.
+(2) CONTENTS.—The guidance issued under
+paragraph (1) shall, to the maximum extent prac-
+ticable, provide clear reporting procedures, offer il-
+lustrative examples of reportable information and
+acute risks, reduce unnecessary or duplicative re-
+porting, encourage timely and good-faith reporting
+of covered national security risks, and account for
+protections around proprietary or confidential infor-
+mation.
+(3) DATA MINIMIZATION AND PROTECTION.—
+The guidance issued under paragraph (1) shall es-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00010
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 11]
+11
+•S 5953 IS
+tablish procedures to ensure that information sub-
+mitted under this section—
+(A) is limited to information reasonably
+relevant to carrying out this Act;
+(B) may be used and shared only to the
+extent reasonably relevant to carry out this Act
+or as otherwise authorized by law;
+(C) is subject to appropriate safeguards
+against unauthorized access, use, or disclosure;
+(D) is retained only for as long as reason-
+ably relevant to carry out the purposes of this
+Act, consistent with applicable Federal records
+retention requirements; and
+(E) is securely disposed of when retention
+of the information is no longer reasonably rel-
+evant to carry out the purposes of this Act.
+(4) COORDINATION AND AVOIDANCE OF DUPLI-
+CATIVE
+REPORTING.—The Secretary shall consult
+with other Federal agencies, as the Secretary deter-
+mines appropriate, to identify opportunities to re-
+duce unnecessary or duplicative reporting burdens
+under this Act.
+(5) UPDATES.—The Secretary may update the
+guidance issued under paragraph (1) as appropriate.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00011
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 12]
+12
+•S 5953 IS
+(f) NOTIFICATION OF COVERAGE.—Any person that
+satisfies the criteria described in section 2(2)(A) and ei-
+ther clause (i) or (ii) of section 2(2)(B) shall notify the
+Secretary upon determining that those criteria are satis-
+fied.
+(g) RULE OF CONSTRUCTION.—Nothing in this sec-
+tion shall be construed to limit the authority of the Sec-
+retary under any other provision of law.
+SEC. 4. EXAMINATIONS AND INFORMATION PROTECTION.
+(a) IN GENERAL.—The Secretary shall conduct ex-
+aminations of covered developers as necessary to assess
+covered national security risks.
+(b) POWERS.—In conducting an examination under
+subsection (a), the Secretary—
+(1) shall make a thorough examination of the
+relevant affairs of the covered developer relating to
+covered national security risks, including by requir-
+ing the production of relevant records, requiring or
+reviewing relevant evaluations, reviewing systems,
+controls, and practices, and obtaining information
+from officers, employees, contractors, agents, affili-
+ates, or other relevant personnel; and
+(2) may acquire information concerning affili-
+ates, contractors, subcontractors, or other third par-
+ties, but only to the extent that information is rel-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00012
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 13]
+13
+•S 5953 IS
+evant to assessing covered national security risks re-
+lating to the covered developer.
+(c) RELEVANCE AND MINIMIZATION OF REQUESTED
+INFORMATION.—Information requested or obtained under
+this section shall be limited to information reasonably re-
+lated to assessing covered national security risks relating
+to the models or activities of a covered developer.
+(d) EXAMINER ACCESS.—
+(1) IN GENERAL.—
+(A) PERMITTED ACCESS.—For a covered
+developer whose models or activities are deter-
+mined by the Secretary, in a written determina-
+tion briefly describing the basis for such deter-
+mination, to present a substantial or imminent
+covered national security risk, the Secretary
+may assign 1 or more officers or employees of
+the Department of Commerce, and may retain
+independent technical experts, auditors, or con-
+tractors subject to appropriate confidentiality
+and conflict-of-interest protections, to have peri-
+odic or continuing access to records, personnel,
+facilities, systems, controls, and practices rel-
+evant to assessing covered national security
+risks.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00013
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 14]
+14
+•S 5953 IS
+(B) PERIOD OF ACCESS.—The Secretary
+may authorize access under subparagraph (A)
+for a period of not more than 180 days and
+may renew such authorization for additional pe-
+riods of not more than 180 days based on an
+updated written determination.
+(2) SECURITY
+CLEARANCES.—The Secretary
+shall ensure that each officer, employee, and re-
+tained contractor who conducts an examination or
+receives access under this section holds an appro-
+priate security clearance, adheres to appropriate in-
+formation-handling requirements, and is subject to
+appropriate conflict-of-interest protections.
+(e) EXAMINATION PROCEDURES AND REPORTS.—
+(1)
+EXAMINATION
+ENGAGEMENT.—In
+con-
+ducting an examination of a covered developer under
+this section, the Secretary may issue written re-
+quests, receive technical briefings, conduct interviews
+with relevant personnel, review relevant evaluations,
+records, and documents, review or conduct observa-
+tions or testing of relevant systems, controls, and
+practices, and conduct entrance and exit meetings
+with appropriate officers, employees, contractors,
+agents, or other representatives of the covered devel-
+oper.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00014
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 15]
+15
+•S 5953 IS
+(2) EXAMINATION REPORT.—
+(A) REPORT.—After completing an exam-
+ination of a covered developer under this sec-
+tion, the Secretary may prepare a written ex-
+amination report describing the scope of the ex-
+amination, the material findings of the Sec-
+retary, covered national security risks identi-
+fied, remedial measures proposed or taken by
+the covered developer, and recommendations of
+the Secretary.
+(B) OPPORTUNITY
+FOR
+CORRECTIONS.—
+Prior to completing a written examination re-
+port under subparagraph (A) with respect to a
+covered developer, the Secretary shall, as appro-
+priate, provide the covered developer the oppor-
+tunity to submit factual corrections or clari-
+fying information.
+(f) GUIDANCE AND CLARIFICATION.—
+(1) IN
+GENERAL.—Not later than 180 days
+after the date of enactment of this Act, the Sec-
+retary shall issue guidance to provide clarity to cov-
+ered developers with respect to examinations con-
+ducted under this section.
+(2) CONTENTS.—The guidance issued under
+paragraph (1) shall describe the procedures, ex-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00015
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 16]
+16
+•S 5953 IS
+pected timelines, forms of engagement, and illus-
+trative categories of information that may be re-
+quested or reviewed during an examination, promote
+predictability, reduce unnecessary or duplicative re-
+quests, account for protections around proprietary,
+confidential, sensitive, or classified information, and
+support timely and good-faith cooperation by covered
+developers.
+(3) UPDATES.—The Secretary may update the
+guidance issued under paragraph (1) as appropriate.
+(g) INFORMATION PROTECTION.—Information sub-
+mitted to or obtained by the Secretary under this Act shall
+be exempt from disclosure under section 552 of title 5,
+United States Code, and shall be protected from unauthor-
+ized disclosure. The Secretary may share such information
+with Congress or with appropriate Federal departments
+and agencies for national security, cybersecurity, law en-
+forcement, intelligence, or regulatory purposes, subject to
+appropriate protections against unauthorized disclosure.
+(h) RULE OF CONSTRUCTION.—Nothing in this sec-
+tion shall be construed to change or limit the authority
+of the Secretary under any other provision of law.
+SEC. 5. WHISTLEBLOWER PROTECTIONS.
+(a) IN GENERAL.—
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00016
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 17]
+17
+•S 5953 IS
+(1) PROHIBITION ON RETALIATION.—No cov-
+ered developer may retaliate, directly or indirectly,
+against a current or former employee or contractor
+of the covered developer for providing the Secretary
+information the individual reasonably believes evi-
+dences a covered national security risk or a violation
+of this Act, including a regulation or order issued
+under this Act, for consulting legal counsel regard-
+ing such information, or for assisting in an examina-
+tion or investigation relating to such information.
+(2) PROTECTION
+OF
+TRADE
+SECRETS.—For
+purposes of paragraphs (1)(A)(ii) and (2) of section
+1833(b) of title 18, United States Code, a report by
+an individual described in paragraph (1) of this sub-
+section to the Secretary of a reasonably suspected
+covered national security risk shall be treated as a
+report of a suspected violation of law.
+(b) ENFORCEMENT.—
+(1) IN GENERAL.—An individual alleging a vio-
+lation of subsection (a)(1) may bring a civil action
+under the procedures and remedies described in sub-
+paragraphs (B) and (C) of section 21F(h)(1) of the
+Securities Exchange Act of 1934 (15 U.S.C. 78u–
+6(h)(1)), as if the individual were a whistleblower
+under that section and the alleged violation were a
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00017
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 18]
+18
+•S 5953 IS
+violation of 21F(h)(1)(A) of the Securities Exchange
+Act of 1934 (15 U.S.C. 78u–6(h)(1)(A)).
+(2) PROTECTED
+ACTIVITIES.—No agreement,
+policy, or condition of employment may restrict any
+activity protected by this section, waive any right or
+remedy under this section, or require arbitration of
+a dispute arising under this section.
+SEC. 6. TEMPORARY CEASE-AND-DESIST ORDERS.
+(a) IN GENERAL.—If the Secretary determines that
+a covered developer has engaged, is engaging, or is about
+to engage in a covered act or practice that creates an im-
+minent or substantial covered national security risk, and
+that such act or practice is likely to cause substantial
+harm to the national security, cybersecurity, or public
+safety of the United States, the Secretary may issue a
+temporary order requiring the covered developer to cease
+and desist from the covered act or practice or take affirm-
+ative action to prevent or address such harm.
+(b) WRITTEN FINDINGS.—A temporary order issued
+under this section shall include written findings describing
+the imminent or substantial covered national security risk
+identified by the Secretary, the factual basis for the deter-
+mination by the Secretary, the actions required by the
+order, and why those actions are appropriate for miti-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00018
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 19]
+19
+•S 5953 IS
+gating the imminent or substantial covered national secu-
+rity risk.
+(c) EFFECTIVE PERIOD.—
+(1) TEMPORARY
+ORDER.—A temporary order
+issued under this section shall take effect upon serv-
+ice and, unless set aside, limited, or suspended by a
+court under subsection (e), shall remain in effect for
+not more than 30 days.
+(2) RENEWAL.—
+(A) IN
+GENERAL.—Subject to subpara-
+graph (B), the Secretary may renew the tem-
+porary order issued under this section for addi-
+tional periods of not more than 30 days if the
+Secretary determines, based on updated written
+findings, that renewal is necessary to prevent or
+address the imminent or substantial covered na-
+tional security risk identified in the order.
+(B) EFFECTIVE PERIOD.—
+(i) AUTHORITY TO BRING CIVIL AC-
+TION.—To extend the effective period of a
+temporary order issued under this section
+beyond 120 days, the Secretary may bring
+a civil action in the United States District
+Court for the District of Columbia seeking
+a preliminary or permanent injunction
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00019
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 20]
+20
+•S 5953 IS
+against the covered act or practice that is
+the subject of the temporary order.
+(ii)
+REQUIREMENT.—A
+temporary
+order issued under this section, including
+all renewals of that temporary order under
+subparagraph (A), shall not remain in ef-
+fect for more than 120 days unless the
+Secretary, before the end of that period,
+files a civil action under clause (i) of this
+subparagraph and the request for injunc-
+tive relief under that civil action remains
+pending.
+(d) LIMITATIONS.—A temporary order issued under
+this section—
+(1) shall be limited to actions necessary to pre-
+vent or mitigate the imminent or substantial covered
+national security risk identified by the Secretary;
+and
+(2) shall be reasonably tailored in scope, dura-
+tion, and effect to the covered national security risk
+identified by the Secretary.
+(e) JUDICIAL REVIEW.—
+(1) TEMPORARY ORDER.—
+(A) IN GENERAL.—At any time while a
+temporary order issued under this section is in
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00020
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 21]
+21
+•S 5953 IS
+effect, the covered developer may apply to the
+United States District Court for the District of
+Columbia for an injunction setting aside, lim-
+iting, or suspending the enforcement, operation,
+or effectiveness of such order.
+(B) CONSIDERATION
+AND
+RELIEF.—The
+court shall consider an application under sub-
+paragraph (A) on an expedited basis and shall
+grant appropriate relief if the court determines
+that the temporary order under this section is
+not supported by the written findings required
+under subsection (b) or does not comply with
+the limitations under subsection (d).
+(2) RENEWAL.—A renewal of a temporary
+order under subsection (c)(2) may be challenged by
+judicial review as described in paragraph (1) of this
+subsection.
+(f) RULES OF CONSTRUCTION.—Nothing in this sec-
+tion shall be construed to authorize the Secretary to—
+(1) require a license or permit before devel-
+oping, training, deploying, or operating a model;
+(2) issue a temporary order based solely or
+principally on generalized concerns arising from the
+content or viewpoint of speech or expressive activity;
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00021
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 22]
+22
+•S 5953 IS
+(3) issue a temporary order based solely or
+principally on generalized or diffuse economic, envi-
+ronmental, social, political, reputational, consumer
+protection, or labor market effects, or on any other
+matter that does not constitute an imminent or sub-
+stantial covered national security risk; or
+(4) require a covered developer to cease devel-
+oping, training, or deploying models generally, ex-
+cept to the extent reasonably related to ceasing, lim-
+iting, or remedying any specific act or practice that
+creates an identified covered national security risk.
+SEC. 7. ENFORCEMENT.
+(a) IN GENERAL.—To carry out and enforce this Act,
+the Secretary may issue regulations, orders, and guidance,
+and require the production of omitted records, reports, or
+other materials required under this Act. The Secretary
+may also request that the Attorney General bring a civil
+action to enforce any requirement, regulation, or order
+under this Act and to obtain appropriate injunctive or
+other equitable relief.
+(b) UPDATING COVERED DEVELOPERS.—
+(1) DESIGNATION.—
+(A) IN GENERAL.—The Secretary may des-
+ignate a person not described in clause (i) or
+(ii) of section 2(2)(B) as a covered developer if
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00022
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 23]
+23
+•S 5953 IS
+the person satisfies section 2(2)(A) and devel-
+ops or trains 1 or more models with comparable
+capabilities or risks to those of a person de-
+scribed in clause (i) or (ii) of section 2(2)(B).
+(B) WRITTEN
+NOTICE.—The Secretary
+shall provide to the person to which the des-
+ignation made under subparagraph (A) pertains
+written notice explaining the basis for the des-
+ignation and may establish technical thresholds
+by regulation to guide designations under sub-
+paragraph (A).
+(2) JUDICIAL REVIEW.—
+(A) IN
+GENERAL.—A person designated
+under paragraph (1) may seek review in the
+United States District Court for the District of
+Columbia in accordance with chapter 7 of title
+5, United States Code, including on the
+grounds that a model does not have comparable
+capabilities or risks to those of a person de-
+scribed in clause (i) or (ii) of section 2(2)(B).
+(B) DESIGNATIONS TO BE SET ASIDE.—
+The court shall set aside a designation under
+paragraph (1) if the determination of the Sec-
+retary of comparability under paragraph (1) is
+not supported by substantial evidence.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00023
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 24]
+24
+•S 5953 IS
+(c) CIVIL PENALTIES.—
+(1) IN GENERAL.—The Secretary may impose a
+civil penalty against any person that violates this
+Act or a regulation or order issued under this Act,
+including by knowingly failing to submit required in-
+formation, failing to permit an examination or ac-
+cess authorized under this Act, obstructing such ex-
+amination or access, or submitting or causing the
+submission of materially false or misleading informa-
+tion. For each violation, a civil penalty imposed
+under this subsection may not exceed $5,000,000,
+except that, in the case of a knowing and willful vio-
+lation, the civil penalty may not exceed the greater
+of $5,000,000 or 1 percent of the aggregate expendi-
+tures incurred by the person for the development,
+training, substantial modification, or evaluation of
+models during the 12-month period preceding the
+date on which the violation occurred. Each day of a
+continuing violation shall constitute a separate viola-
+tion.
+(2) FACTORS
+INFORMING
+PENALTIES.—The
+Secretary may by regulation provide standards for
+establishing levels of civil penalty under this sub-
+section based upon factors such as the seriousness of
+the violation and the culpability of the violator and
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00024
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 25]
+25
+•S 5953 IS
+such mitigating factors as the record of the violator
+of cooperation with the Government in disclosing the
+violation.
+SEC. 8. COORDINATION AND INFORMATION SHARING.
+(a) CONSULTATION.—The Secretary may consult
+with Federal departments and agencies, State or local gov-
+ernments, or other persons as the Secretary determines
+appropriate to carry out this Act. The Secretary may
+share information submitted to or obtained by the Sec-
+retary under this Act with Federal departments and agen-
+cies, and contractors retained to carry out this Act, to the
+extent the Secretary determines reasonably necessary or
+appropriate for national security, cybersecurity, or public
+safety purposes, and subject to the protections under sec-
+tion 4(g).
+(b) INFORMATION SHARING WITH CRITICAL INFRA-
+STRUCTURE SECTORS.—The Secretary may, in consulta-
+tion with relevant Federal agencies, share summaries of
+relevant findings, risks, and recommended protective
+measures with financial institutions, health care organiza-
+tions, and other entities operating in critical infrastructure
+sectors, as the Secretary determines appropriate, subject
+to the protections under section 4(g). The Secretary shall,
+in coordination with relevant Sector Risk Management
+Agencies, regulators, and covered developers, facilitate
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00025
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 26]
+26
+•S 5953 IS
+timely notification of owners and operators of critical in-
+frastructure materially affected by orders under section 6,
+including through existing communication channels or
+intermediaries, to the extent the Secretary determines
+practicable and consistent with national security.
+(c) IMPLEMENTATION.—The Secretary may request
+the President to direct 1 or more functions under this Act
+to be carried out by another agency, if appropriate.
+SEC. 9. REPORTS TO CONGRESS.
+(a) ANNUAL REPORT.—Not later than 1 year after
+the date of enactment of this Act, and annually thereafter
+for 5 years, the Secretary shall submit to Congress a re-
+port assessing covered national security risks, including
+significant trends, emerging risks, and policy rec-
+ommendations. Each report shall be submitted in unclassi-
+fied form, but may include a classified annex.
+(b) ACUTE RISK NOTIFICATION.—
+(1) IN
+GENERAL.—Not later than 48 hours
+after receiving a notification under section 3(d)(1),
+the Secretary shall notify the chair and ranking
+member of—
+(A) the Committee on Commerce, Science,
+and Transportation, the Committee on Armed
+Services, the Select Committee on Intelligence,
+the Committee on Foreign Relations, the Com-
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00026
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 27]
+27
+•S 5953 IS
+mittee on Banking, Housing, and Urban Af-
+fairs, and the Committee on Homeland Security
+and Governmental Affairs of the Senate; and
+(B) the Committee on Energy and Com-
+merce, the Committee on Science, Space, and
+Technology, the Committee on Armed Services,
+the Permanent Select Committee on Intel-
+ligence, the Committee on Foreign Affairs, the
+Committee on Financial Services, and the Com-
+mittee on Homeland Security of the House of
+Representatives.
+(2) NOTIFICATION.—
+(A) IN GENERAL.—The Secretary may sat-
+isfy the requirement under paragraph (1)
+through a single notification to all recipients de-
+scribed in that paragraph.
+(B)
+REQUIREMENTS.—The
+notification
+under subparagraph (A) shall not be required
+to include the underlying report submitted by
+the covered developer under section 3(d)(1) and
+shall be transmitted with appropriate protec-
+tions for classified information, confidential
+business information, and other sensitive infor-
+mation.
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00027
+Fmt 6652
+Sfmt 6201
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+[page 28]
+28
+•S 5953 IS
+SEC. 10. RULES OF CONSTRUCTION.
+Nothing in this Act shall be construed to—
+(1) authorize the Secretary to prohibit, condi-
+tion, approve, disapprove, or delay the development,
+training, internal deployment, external deployment,
+or operation of a model, except pursuant to a tem-
+porary order issued under section 6 or as otherwise
+authorized by law;
+(2) authorize the Secretary to exercise any au-
+thority under this Act to address generalized or dif-
+fuse
+economic,
+environmental,
+social,
+political,
+reputational, consumer protection, labor market ef-
+fects, or any other matters that do not constitute a
+covered national security risk;
+(3) authorize the Secretary to regulate the de-
+velopment, release, distribution, modification, or use
+of open-weight models; or
+(4) limit, alter, or supersede any authority
+under any other provision of law.
+Æ
+VerDate Sep 11 2014
+01:16 Dec 18, 2026
+Jkt 079200
+PO 00000
+Frm 00028
+Fmt 6652
+Sfmt 6301
+E:\BILLS\S5953.IS
+S5953
+kjohnson on DSK7ZCZBW3PROD with $$_JOB

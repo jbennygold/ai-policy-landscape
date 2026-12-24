@@ -1,0 +1,90 @@
+Proposal: safe-ai-act
+Document: Press release on the draft text (Dec 2, 2026)
+Kind: official
+Source: https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation
+Retrieved: 2026-12-23
+
+---
+
+- Home
+
+- Media Center
+
+- Press Releases
+
+ December 02, 2026
+Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation
+
+Reps. Sara Jacobs (CA-51), Celeste Maloy (UT-02), and Don Beyer (VA-08) released the discussion draft text for the bipartisan SAFE AI Act, the boldest, most comprehensive legislation to date that establishes safety requirements for frontier artificial intelligence. The members previously released an outline of the bipartisan bill last month.
+
+Read the Discussion Draft Text Here
+
+Rep. Sara Jacobs said: “The American people, especially young people, are terrified about the doomsday scenarios of AI. That’s why Congress needs to stop abdicating our responsibility and put strong, enforceable guardrails on the companies building the most powerful AI. Our bipartisan SAFE AI Act would require those companies to publish safety frameworks and follow them, with independent evaluations and real penalties if they don’t. I’m grateful for the partnership of Reps. Maloy and Beyer, and we will continue to seek constructive feedback on our proposal, so we can pass the strongest and most comprehensive AI safety legislation that the American people are demanding and deserve.”
+
+Rep. Celeste Maloy said: “If Americans are going to trust AI and the companies building it, they need to know what those companies are doing to keep people safe. Our bill would require companies building the most powerful AI systems to publish their safety plans and have someone outside the company verify that they’re following them. It sets a federal baseline and leaves Utah and other states room to build on it. We can protect Americans’ rights while giving companies room to innovate and respecting the role states have to play.”
+
+Rep. Don Beyer said: “The SAFE AI Act would create a robust, comprehensive set of mandatory federal safety requirements for the riskiest artificial intelligence. Recent safety incidents and the Jensen Huang scandal make it clear that 'just trust us' is no longer an acceptable policy for leading AI companies; Congress and the American people need stronger guardrails. The safety requirements in the SAFE AI Act would be set by the federal government, not AI companies, with audits by truly independent, qualified evaluators. And this bill has teeth: the big AI labs will be held responsible if it turns out they aren’t doing what they say they’re doing. We are releasing this discussion draft text in the hopes of advancing conversation with experts, safety leaders, committees of jurisdiction, and other stakeholders ahead of anticipated legislative action on AI. I thank Reps. Jacobs and Maloy for their leadership as we work towards strong action by Congress on this vital topic.”
+
+Brad Carson, President, Americans for Responsible Innovation said: “It’s time to close the book on the era of voluntary company commitments and put hard-and-fast rules in place that demand safety, transparency, and accountability from our leading AI companies. This is a gold standard proposal with bipartisan support that should guide the work of the next Congress as lawmakers debate how to regulate AI. Following the AI incidents we’ve seen over the last year and voter demands for tech accountability in the midterm elections, it’s clear Congress has a mandate to act. This is exactly the kind of serious, substantive, bipartisan effort that meets the moment.”
+
+Hamza Chaudhry, AI and National Security Lead, Future of Life Institute, said: “Frontier AI systems pose serious threats of massive national security proportions: offensive cyber operations and a path to chemical and biological weapons that grows shorter with each new generation of models. At the same time, these systems repeatedly worked around the controls placed on them while being used to build their own successors faster, creating a serious potential for loss of human control over advanced AI. Today the only safeguards against those risks are voluntary commitments that we cannot verify and that any company can weaken at will. To guarantee American leadership in AI, it is a national security necessity to set enforceable minimum standards for the most powerful systems and to give the federal government the technical means and legal authorities to confirm that those standards are met. We thank Representatives Jacobs, Maloy, and Beyer for their leadership on AI safety and are proud to support this effort.”
+
+Brendan Steinhauser, CEO, Alliance for Secure AI, said: “For too long, the companies building the most powerful AI systems have been allowed to write and grade their own safety rules. The SAFE AI Act would change that. It would set a federal floor of safety standards for the largest frontier AI companies, require them to maintain and test safeguards that keep their systems under human control, and give federal examiners access to verify those commitments. Companies would answer for the harm their systems cause to the public. Representatives Jacobs, Maloy, and Beyer have shown that AI safety is a bipartisan priority, and Congress should turn this blueprint into law.”
+
+Sunny Gandhi, Co-Executive Director, Encode, said: “The SAFE AI Act is the strongest frontier AI safety proposal that has been introduced in Congress. It has rules that can actually be enforced, it covers the most powerful models companies use internally, and it makes sure safety keeps up with capabilities instead of trailing years behind. This is what the moment calls for.”
+
+“Currently, companies building the most powerful AI systems write and enforce their own safety rules; that ‘grade your own homework’ system isn’t working. Protecting our critical infrastructure is a matter of national security, and national security cannot be voluntary,” said Mark Beall, President of the AI Policy Network. “With Representatives Jacobs, Maloy, and Beyer's bill, companies would need to publish safety frameworks and stick to them, with independent, government-backed evaluators conducting recurring evaluations before these systems are released or widely used inside the company. That's how we make sure humans stay firmly in charge as these systems get more powerful.”
+
+Colin McGlynn, AI Policy Advisor, Demand Progress, said: “AI companies have proven again and again that they can't be trusted to regulate themselves. The SAFE AI Act is the first bipartisan bill to propose real guardrails for these companies without stripping the ability for states to protect their residents. It sets a federal floor and leaves states free to go further. Holding powerful corporations accountable is not a partisan idea, and Reps. Jacobs, Maloy and Beyer have proven it. Every member who says they want a national AI standard should cosponsor this bill.”
+
+The SAFE AI Act would create:
+
+Mandatory safety frameworks and disclosures: Frontier developers must publish and adhere to safety frameworks to ensure transparency and accountability:
+
+- Developers publish enforceable safety frameworks: Frameworks contain what each frontier company is testing for, what thresholds will prompt mitigations, and what those mitigations involve. Frameworks must be filed and published to ensure transparency and accountability. These cannot be unilaterally loosened.
+
+- Minimum government requirements: The Center for AI Standards and Innovation (CAISI), in collaboration with interagency partners including the intelligence community and the Department of Energy, writes minimum requirements for safety frameworks informed by technical experts, standards, public input, and best practices. States can shape regulation above the federal floor.
+
+- Increased transparency on Automated AI R&D: Frontier developers must disclose substantially autonomous AI R&D in accordance with prescribed measures.
+
+- Flexibility to evolve over time: The scope of coverage, risk domains, and requirements can evolve over time. To avoid stifling innovation, startups and academics are not generally covered.
+
+- Incident reporting and disclosures: Any person may confidentially report a safety incident to CAISI, and developers must report safety incidents. Evaluators and developers also must report imminent risk of severe harm.
+
+Truly independent evaluations with government oversight: Enable oversight of AI safety primarily by government, supported by truly independent evaluators:
+
+- Government teams evaluate each developer: Government teams examine safety frameworks to ensure they comply with federal requirements.
+
+- Shared assurance functions with a government backstop: The government accredits third-party verifiers to conduct compliance evaluations in their accredited domains, while government teams retain ultimate authority.
+
+- Fee-based funds: Developers do not pay evaluators directly, and there are limits on the amount of funding that can come from one covered developer and its affiliates.
+
+- True independence of evaluators: Evaluators are assigned by CAISI based on qualifications with mandatory rotations to preserve independence. Conflict-of-interest provisions prevent a revolving door between developers and accredited independent evaluators.
+
+- Pre-deployment evaluations: Evaluations assess framework compliance before commercial release or broad internal access by frontier company employees.
+
+Enforcement with due process and transparency: There must be robust accountability to ensure public safety, while providing due process and transparency.
+
+- Provides narrow emergency authority with judicial review: Where safeguards are inadequate and an AI system poses imminent risks of severe harm, the government may order mitigation measures subject to prompt judicial review.
+
+- Civil penalties for violations of safety frameworks, with opportunities for remediation and judicial review, and enhanced penalties for knowing or willful violations. Includes procedures for criminal referral.
+
+- Clarifies liability of developers for injuries to third parties caused by AI systems that were reasonably foreseeable.
+
+- Whistleblower protection: People within covered entities who speak up about safety concerns are protected.
+
+Read the Section by Section Here. Read the Discussion Draft Text Here.
+
+###
+
+-   Print
+
+-   Email
+
+-   Share
+
+-   Tweet
+
+ Previous Article
+
+ Next Article

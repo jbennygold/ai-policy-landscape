@@ -1,0 +1,1415 @@
+Proposal: kelly-safety-package
+Document: Independent AI Examiner Act text (PDF)
+Kind: text
+Source: https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+Retrieved: 2026-12-23
+
+---
+
+[page 1]
+HLA26A93 WWD
+S.L.C.
+119TH CONGRESS
+2D SESSION
+S. ____
+To establish a Federal examination program for certain developers of frontier
+artificial intelligence models to identify, assess, and monitor risks to
+the national security of the United States, and for other purposes.
+IN THE SENATE OF THE UNITED STATES
+____
+Mr. KELLY introduced the following bill; which was read twice and referred
+to the Committee on ____
+A BILL
+To establish a Federal examination program for certain de-
+velopers of frontier artificial intelligence models to iden-
+tify, assess, and monitor risks to the national security
+of the United States, and for other purposes.
+Be it enacted by the Senate and House of Representa-
+tives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the ‘‘Independent Artificial
+Intelligence Examiner Act’’.
+SEC. 2. DEFINITIONS.
+In this Act:
+
+[page 2]
+2
+HLA26A93 WWD
+S.L.C.
+(1) ARTIFICIAL INTELLIGENCE.—The term ‘‘ar-
+tificial intelligence’’ has the meaning given that term
+in section 5002 of the National Artificial Intelligence
+Initiative Act of 2020 (15 U.S.C. 9401).
+(2) ARTIFICIAL
+INTELLIGENCE
+MODEL.—The
+term ‘‘artificial intelligence model’’ means a compo-
+nent of an artificial intelligence system that—
+(A) is derived using mathematical, com-
+putational, statistical, or machine-learning tech-
+niques; and
+(B) is used as part of an artificial intel-
+ligence system to produce outputs from a given
+set of inputs.
+(3) APPROPRIATE COMMITTEES OF CONGRESS
+DEFINED.—The term ‘‘appropriate committees of
+Congress’’ means—
+(A) the Committee on Commerce, Science,
+and Transportation, the Committee on Home-
+land Security and Governmental Affairs, the
+Committee on Armed Services, and the Select
+Committee on Intelligence of the Senate; and
+(B) the Committee on Energy and Com-
+merce, the Committee on Foreign Affairs, the
+Committee on Homeland Security, the Com-
+mittee on Science, Space, and Technology, the
+
+[page 3]
+3
+HLA26A93 WWD
+S.L.C.
+Committee on Armed Services, and the Perma-
+nent Select Committee on Intelligence of the
+House of Representatives.
+(4) BUREAU.—The term ‘‘Bureau’’ means the
+Bureau of Industry and Security of the Department
+of Commerce.
+(5) CENTER.—The term ‘‘Center’’ means the
+Center for Artificial Intelligence Standards and In-
+novation of the National Institute of Standards and
+Technology, or any successor entity.
+(6) COVERED DEVELOPER.—The term ‘‘covered
+developer’’ means a nongovernmental entity oper-
+ating in, or that has operations affecting, interstate
+or foreign commerce that, together with its affiliates
+has trained, has begun training, or has substantially
+modified, a covered model.
+(7) COVERED MODEL.—
+(A) IN
+GENERAL.—The term ‘‘covered
+model’’ means an artificial intelligence model
+that—
+(i) was trained using, or is undergoing
+training that is intended to use, a quantity
+of computing power as described in sub-
+paragraph (B) of greater than 10L26L in-
+teger or floating-point operations; or
+
+[page 4]
+4
+HLA26A93 WWD
+S.L.C.
+(ii) meets the criteria, including capa-
+bility-based or risk-based criteria, estab-
+lished by the Under Secretary under sec-
+tion 13(b).
+(B) COMPUTING POWER.—The quantity of
+computing power described in subparagraph
+(A)(i) includes computing for the original train-
+ing run and for any subsequent fine-tuning, re-
+inforcement learning, or other substantial modi-
+fication of the model or preceding version of the
+covered model.
+(8) INTERNAL DEPLOYMENT.—The term ‘‘in-
+ternal deployment’’ means the act of making an arti-
+ficial intelligence model available for access or usage
+exclusively for the covered developer or an affiliate
+of the covered developer, including for use in artifi-
+cial intelligence research and development without
+human intervention.
+(9) NATIONAL LABORATORY.—The term ‘‘Na-
+tional Laboratory’’ has the meaning given that term
+in section 2 of the Energy Policy Act of 2005 (42
+U.S.C. 15801).
+(10)
+SECRETARY.—The
+term
+‘‘Secretary’’
+means the Secretary of Commerce.
+
+[page 5]
+5
+HLA26A93 WWD
+S.L.C.
+(11) UNDER
+SECRETARY.—The term ‘‘Under
+Secretary’’ means the Under Secretary of Commerce
+for Industry and Security.
+SEC. 3. NATIONAL SECURITY EXAMINATION PROGRAM.
+(a) ESTABLISHMENT.—Not later than 180 days after
+the date of the enactment of this Act, the Secretary, acting
+through the Under Secretary, shall establish within the
+Bureau a program under which covered models are exam-
+ined for national security concerns in accordance with this
+Act.
+(b) UNDER SECRETARY.—The Under Secretary shall
+be responsible for administering the program established
+under subsection (a) and maintaining the independence
+and integrity of the Federal examination process.
+(c) PURPOSE.—Under the program established under
+subsection (a), the Under Secretary shall conduct risk-
+based examinations and continuous supervision of covered
+developers for the purpose of identifying, assessing, and
+monitoring risks to the national security of the United
+States arising from the development, training, storage, se-
+curity, internal deployment, or deployment of covered
+models.
+(d) IDENTIFICATION OF COVERED DEVELOPERS.—
+(1) NOTIFICATION REQUIREMENT.—Any devel-
+oper of an artificial intelligence model that meets the
+
+[page 6]
+6
+HLA26A93 WWD
+S.L.C.
+definition of a covered developer shall submit to the
+Under Secretary a notice described in paragraph (2)
+not later than the later of—
+(A) 90 days after the date of the enact-
+ment of this Act; or
+(B) 30 days after the date on which the
+person becomes a covered developer.
+(2) NOTICE DESCRIBED.—A notice submitted
+under paragraph (1) shall include—
+(A) the identity of the covered developer
+and of each affiliate of the covered developer in-
+volved in the training, storage, or deployment of
+any covered model trained or substantially
+modified by the covered developer;
+(B) the location of each facility, including
+any facility operated by a third party on behalf
+of the covered developer, at which any such cov-
+ered model is trained, stored, or deployed;
+(C) the quantity of computing power used
+to train each covered model and, for each cov-
+ered model undergoing training, the total quan-
+tity of computing power reasonably expected to
+be used upon completion of such training; and
+(D) any other information the Under Sec-
+retary requires by regulation.
+
+[page 7]
+7
+HLA26A93 WWD
+S.L.C.
+(3) ADVANCE NOTICE OF TRAINING RUNS.—
+(A) IN GENERAL.—Not later than 30 days
+before commencing a training run that is in-
+tended, or that may reasonably be expected, to
+result in the development of a covered model,
+the covered developer conducting the training
+run shall submit to the Under Secretary a no-
+tice that includes—
+(i) the quantity of computing power
+the training run is expected to use;
+(ii) the expected dates on which the
+training run will commence and conclude;
+(iii) the capabilities the developer ex-
+pects the resulting model to possess, in-
+cluding those described in section 6(c)(5);
+and
+(iv) a safety and security plan describ-
+ing the basis on which the developer ex-
+pects to maintain control of the model and
+secure the model weights.
+(B) UPDATES.—A covered developer who
+submits a notice under subparagraph (A) shall
+promptly update such notice if the expected
+computing power, timing, or capabilities materi-
+ally change.
+
+[page 8]
+8
+HLA26A93 WWD
+S.L.C.
+(C) TRANSITION.—In the case of a train-
+ing run that is in progress on the date of the
+enactment of this Act, or that commences dur-
+ing the 30-day period beginning on such date,
+the notice required under subparagraph (A)
+shall be submitted not later than 30 days after
+such date of enactment.
+(D) NO APPROVAL REQUIRED.—
+(i) IN GENERAL.—A notice submitted
+under subparagraph (A) shall be consid-
+ered a disclosure and the sufficiency of
+such notice may not be used to delay a
+training run
+(ii) RULE OF CONSTRUCTION.—Noth-
+ing in this paragraph may be construed as
+requiring the approval of the Federal Gov-
+ernment before a developer commences a
+training run.
+SEC. 4. FEDERAL EXAMINERS.
+(a) APPOINTMENT.—The Secretary, acting through
+the Under Secretary, shall appoint Federal officers or em-
+ployees of the Bureau with appropriate technical expertise
+to serve as covered artificial intelligence national security
+examiners.
+(b) DEDICATED EXAMINATION TEAMS.—
+
+[page 9]
+9
+HLA26A93 WWD
+S.L.C.
+(1) IN GENERAL.—The Under Secretary shall
+assign a dedicated Federal examination team to each
+covered developer not later than 6 months after the
+earlier of—
+(A) the date on which the Under Secretary
+receives a notice under section 3(d)(1) from
+such developer; or
+(B) the date on which the Under Secretary
+otherwise determines that such developer meets
+the definition of a covered developer.
+(2) EXAMINER-IN-CHARGE.—
+(A) IN GENERAL.—Each examination team
+assigned under paragraph (1) shall be led by an
+examiner-in-charge, who is appointed by the
+Secretary from among officers and employees of
+the Bureau who possess qualifications in artifi-
+cial intelligence safety, security, and risk assess-
+ment.
+(B) HIGHLY QUALIFIED EXPERT AUTHOR-
+ITY.—The Secretary may appoint a highly
+qualified expert as an examiner-in-charge under
+subparagraph (A) in the same manner, and
+subject to the same requirements, as the au-
+thority granted to the Secretary of Defense
+under section 9903 of title 5, United States
+
+[page 10]
+10
+HLA26A93 WWD
+S.L.C.
+Code, without regard to the provisions of such
+title governing appointments in the competitive
+service. An individual so appointed shall be an
+employee of the Department of Commerce as-
+signed to the Bureau. Such appointment shall
+not exceed 5 years, except that the Secretary
+may extend the appointment for up to 1 addi-
+tional year.
+(C) EXAMINATION AND SUPERVISORY DU-
+TIES.—The examiner-in-charge specified under
+subparagraph (A) shall direct and coordinate all
+examination and supervisory activities con-
+ducted under this Act with respect to the cov-
+ered developer to which the relevant examina-
+tion team is assigned.
+(3) COMPOSITION OF EXAMINATION TEAMS.—
+The Under Secretary may staff an examination team
+with a combination of—
+(A) senior-level personnel appointed pursu-
+ant to sections 5108 and 3324 of title 5, United
+States Code, to conduct technical examinations
+and national security risk assessments;
+(B) scientific and professional personnel
+appointed pursuant to sections 3104 and 3325
+of such title, to perform qualifying research and
+
+[page 11]
+11
+HLA26A93 WWD
+S.L.C.
+development functions, including the develop-
+ment and validation of technical evaluation
+methods; and
+(C) expert evaluators from organizations
+accredited under section 7(f), subject to the as-
+signment requirements under paragraph (2) of
+such section.
+(4) INTERIM EXAMINATION TEAMS.—
+(A) IN GENERAL.—If the Under Secretary
+is unable to staff an examination team under
+paragraph (3) by the deadline in paragraph (1),
+the Under Secretary shall, by that deadline, as-
+sign to the covered developer an interim exam-
+ination team composed of personnel detailed to
+the Bureau from the Center, the National Lab-
+oratories, and the National Security Agency.
+(B) DETAILS.—Upon the request of the
+Under Secretary, the Director of the Center,
+the Secretary of Energy, and the Director of
+the National Security Agency shall detail quali-
+fied personnel to the Bureau for purposes of
+subparagraph (A), on a basis reimbursable from
+the Fund established under section 12(d).
+(C) STATUS.—Notwithstanding paragraph
+(2)(A), the Under Secretary may designate an
+
+[page 12]
+12
+HLA26A93 WWD
+S.L.C.
+individual detailed under this paragraph to
+serve as an interim examiner-in-charge. An in-
+terim examination team shall have the authori-
+ties and duties of an examination team under
+this Act.
+(D) NO DELAY.—The absence of final reg-
+ulations under section 13, procedures under
+section 6(d) or 10(b), or a memorandum of un-
+derstanding under section 7(b)(3) shall not
+delay the assignment of an examination team or
+the commencement of a continuing on-site pres-
+ence under section 5(f). Pending such regula-
+tions, procedures, or memorandum, an exam-
+ination team shall operate under interim proce-
+dures issued by the Under Secretary.
+(c) EXAMINATION AUTHORITY.—Only the Under
+Secretary and officers or employees of the Bureau des-
+ignated by the Under Secretary as Federal examiners and
+personnel detailed to the Bureau under subsection (b)(4)
+and so designated for the duration of their detail may ex-
+ercise the examination, supervisory, and compulsory-ac-
+cess authorities provided under this Act.
+(d) INDEPENDENCE AND LIMITS.—A Federal exam-
+iner—
+
+[page 13]
+13
+HLA26A93 WWD
+S.L.C.
+(1) shall perform examination duties independ-
+ently of the covered developer;
+(2) may not participate in the management, re-
+search, development, training, deployment, or ordi-
+nary business operations of the covered developer;
+(3) may not direct the covered developer with
+respect to the design or development of an artificial
+intelligence model except pursuant to authority oth-
+erwise provided by Federal law; and
+(4) may not copy, transfer, or remove model
+weights from the premises or from any secure infor-
+mation system of the covered developer.
+SEC. 5. FREQUENCY AND SCOPE OF EXAMINATIONS.
+(a) REQUIRED
+ANNUAL
+FULL-SCOPE
+EXAMINA-
+TION.—
+(1) IN GENERAL.—The Under Secretary shall,
+not less frequently than once each 12-month period,
+conduct a full-scope, on-site examination of each cov-
+ered developer subject to this Act.
+(2) INITIAL
+FULL-SCOPE
+EXAMINATION.—The
+Under Secretary shall conduct the initial full-scope
+examination required under paragraph (1)—
+(A) of each developer that meets the defi-
+nition of a covered developer on the date of the
+
+[page 14]
+14
+HLA26A93 WWD
+S.L.C.
+enactment of this Act, not later than 12 months
+after such date; and
+(B) of each developer that becomes a cov-
+ered developer after the date of the enactment
+of this Act, not later than 12 months after the
+earlier of—
+(i) the date on which the Under Sec-
+retary receives a notice under section
+3(d)(1) from such developer; or
+(ii) the date on which the Under Sec-
+retary otherwise determines that such de-
+veloper meets the definition of a covered
+developer.
+(3) FULL-SCOPE
+EXAMINATION.—A full-scope
+examination required under paragraph (1) shall in-
+clude a comprehensive assessment of each category
+of national security risk specified in section 6(c) that
+is applicable to the activities of the covered devel-
+oper.
+(4) ON-SITE REQUIREMENT.—A full-scope ex-
+amination required under paragraph (1) shall in-
+clude examination activities conducted at one or
+more facilities of the covered developer at which cov-
+ered models are developed, trained, evaluated,
+stored, secured, or otherwise maintained.
+
+[page 15]
+15
+HLA26A93 WWD
+S.L.C.
+(b) CONTINUOUS SUPERVISION.—Between full-scope
+examinations under subsection (a), the examination team
+assigned to a covered developer shall conduct continuous,
+risk-based supervision of the developer with respect to the
+national security risks specified in section 6(c).
+(c) SUBSTANTIAL MODIFICATION REVIEW.—The ex-
+aminer-in-charge, working with the examination team,
+shall provide prompt supervisory review in the case of a
+substantial modification to a covered model that increases
+the capabilities described in section 6(c)(5) of the model
+or deteriorates the safeguards of the model.
+(d) ADDITIONAL EXAMINATIONS.—The Under Sec-
+retary may conduct, as frequently as the Under Secretary
+determines necessary—
+(1) an additional full-scope examination;
+(2) a targeted examination relating to a par-
+ticular national security risk, model, system, inci-
+dent, or activity; or
+(3) such other examination or supervisory activ-
+ity.
+(e) MANDATORY REPORTING OF INCIDENTS WITH
+RELEVANCE FOR NATIONAL SECURITY.—
+(1) IN GENERAL.—In the event of an incident
+that poses a national security risk described in sec-
+tion 6(c), including any loss of control of a covered
+
+[page 16]
+16
+HLA26A93 WWD
+S.L.C.
+model under development, or the discovery of a secu-
+rity vulnerability, the covered developer shall notify
+the examiner-in-charge or, if an examiner-in-charge
+has not been assigned, the Under Secretary, not
+later than 24 hours after becoming aware of such in-
+cident or vulnerability. An examiner-in-charge receiv-
+ing a notification under this paragraph shall imme-
+diately transmit such notification to the Under Sec-
+retary.
+(2) NOTIFICATION WITHIN GOVERNMENT.—Not
+later than 24 hours after receiving a notification
+under paragraph (1) concerning an incident or secu-
+rity vulnerability that presents an imminent threat
+to the national security of the United States, the
+Under Secretary shall transmit the notification to
+the Director of the Cybersecurity and Infrastructure
+Security Agency, the Director of the Federal Bureau
+of Investigation, the Director of the National Secu-
+rity Agency, and the head of any other Federal
+agency with responsibility for the type of threat pre-
+sented.
+(f) CONTINUING ON-SITE PRESENCE.—In addition to
+the full-scope examination required under subsection (a),
+the Under Secretary shall station members of the exam-
+ination team assigned under section 4(b), in such numbers
+
+[page 17]
+17
+HLA26A93 WWD
+S.L.C.
+as the Under Secretary determines necessary, to maintain
+a continuous on-site presence at the principal facilities of
+each covered developer at which covered models are devel-
+oped, trained, evaluated, or internally deployed.
+(g) NO
+EXTENDED
+EXAMINATION
+CYCLE.—The
+Under Secretary may not waive or extend the 12-month
+examination requirement under subsection (a) on the basis
+of the size, compliance history, risk profile, or previous
+examination results of a covered developer.
+SEC. 6. EXAMINATION AUTHORITY.
+(a) THOROUGH EXAMINATION.—A Federal examina-
+tion team assigned under section 4(b) shall have authority
+to conduct such thorough examination of the activities of
+a covered developer as the Under Secretary determines
+reasonably necessary to assess risks to the national secu-
+rity of the United States within the scope specified in sub-
+section (c).
+(b) ACCESS.—A covered developer shall provide Fed-
+eral examiners timely and continuing access, as reasonably
+necessary to carry out an examination or supervisory ac-
+tivity under this Act, to—
+(1) relevant officers, employees, contractors, af-
+filiates, and other personnel, including permission to
+conduct private interviews of such individuals out-
+
+[page 18]
+18
+HLA26A93 WWD
+S.L.C.
+side the presence of other representatives or affili-
+ates of the covered developer;
+(2) facilities involved in the development, train-
+ing, storage, evaluation, or security of covered mod-
+els, including facilities operated by a third party on
+behalf of the covered developer;
+(3) records, policies, plans, evaluations, and
+technical documentation;
+(4) information systems and security controls,
+including those operated by a third party on behalf
+of the covered developer;
+(5) covered models and model weights, includ-
+ing models undergoing training, unreleased versions,
+versions prior to the application of safeguards, and
+versions without system-level safeguards;
+(6) the computing resources reasonably nec-
+essary for the examiners to conduct their own test-
+ing and evaluation of any model or model weight de-
+scribed in paragraph (5); and
+(7) such other information as the Under Sec-
+retary determines reasonably necessary to carry out
+an examination or supervisory activity under this
+Act.
+
+[page 19]
+19
+HLA26A93 WWD
+S.L.C.
+(c) NATIONAL SECURITY SCOPE.—An examination
+under this Act shall be limited to assessing risks to the
+national security of the United States relating to—
+(1) cybersecurity protections for covered mod-
+els, model weights, training infrastructure, and other
+critical artificial intelligence assets;
+(2) unauthorized access to, modification of,
+theft of, or exfiltration of covered model weights or
+other sensitive artificial intelligence assets;
+(3) insider threats, espionage, sabotage, include
+those arising from misaligned artificial intelligence
+systems, and other counterintelligence risks;
+(4) access by foreign governments, foreign enti-
+ties, foreign persons, or other persons of national se-
+curity concern to covered models, model weights,
+training infrastructure, or sensitive technical infor-
+mation;
+(5) capabilities of a covered model that could
+materially assist in—
+(A) the development or use of chemical, bi-
+ological, radiological, or nuclear weapons;
+(B) sophisticated malicious cyber activity;
+(C) the development of advanced military
+or intelligence capabilities by a foreign adver-
+sary;
+
+[page 20]
+20
+HLA26A93 WWD
+S.L.C.
+(D) the loss or degradation of control of a
+covered developer over autonomous artificial in-
+telligence models; or
+(E) other activities that present a material
+threat to the national security of the United
+States;
+(6) evaluations conducted by the developer to
+identify capabilities described in paragraph (5);
+(7) safeguards established by the developer to
+mitigate national security risks identified through
+those evaluations;
+(8) significant security incidents involving cov-
+ered models, model weights, training infrastructure,
+or other critical artificial intelligence assets;
+(9) the development, training, or improvement
+of a covered model, or any successor model, without
+human supervision, to the extent that such activities
+could materially increase national security risks or
+impair the ability of a covered developer to maintain
+control over the model; and
+(10) compliance with applicable Federal laws
+and regulations relating to the national security
+risks described in paragraphs (1) through (9).
+(d) SECURE ACCESS.—Not later than 180 days after
+the date of the enactment of this Act, the Under Secretary
+
+[page 21]
+21
+HLA26A93 WWD
+S.L.C.
+shall establish procedures governing examiner access to
+model weights, source code, sensitive technical informa-
+tion, and information systems to minimize the risk of un-
+authorized disclosure, modification, or exfiltration.
+(e) INSPECTOR GENERAL AUDIT.—Not later than
+one year after the date of the enactment of this Act, and
+not less frequently than once every year thereafter, the
+Inspector General of the Department of Commerce shall—
+(1) audit the use of the access authorities
+granted under this section and the authority granted
+under section 8(e); and
+(2) submit the results of the audit to the appro-
+priate committees of Congress.
+(f) NO GENERAL REGULATORY AUTHORITY.—Noth-
+ing in this section shall authorize the Under Secretary to
+examine or regulate a covered developer with respect to
+matters unrelated to the national security purposes speci-
+fied in subsection (c).
+(g) PROTECTION OF PERSONS PROVIDING INFORMA-
+TION TO FEDERAL EXAMINERS.—
+(1) PROHIBITION ON RETALIATION.—No cov-
+ered developer, affiliate, contractor, subcontractor,
+organization accredited under section 7(f), or any
+person acting on behalf thereof may discharge, de-
+mote, threaten, harass, or otherwise discriminate
+
+[page 22]
+22
+HLA26A93 WWD
+S.L.C.
+against any employee, former employee, or other in-
+dividual performing or having performed services for
+such entity because such individual—
+(A) provided or attempted to provide infor-
+mation to the Under Secretary, a Federal ex-
+aminer, or any other person investigating, pros-
+ecuting, or presiding over a legal or administra-
+tive action involving a matter that the indi-
+vidual reasonably believes evidences—
+(i) a material national security risk
+described in subsection (c);
+(ii) a violation of this Act or any regu-
+lation or order issued under this Act; or
+(iii) a material misrepresentation,
+omission, or obstruction in connection with
+an examination or supervisory activity
+under this Act; or
+(B) otherwise assisted or participated in
+an examination or supervisory activity under
+this Act.
+(2) DIRECT
+COMMUNICATIONS.—No person
+may impede or attempt to impede an individual from
+communicating directly with a person described in
+paragraph (1)(A), including—
+
+[page 23]
+23
+HLA26A93 WWD
+S.L.C.
+(A) by enforcing or threatening to enforce
+a confidentiality agreement; or
+(B) by requiring prior notice to or author-
+ization from a hiring party.
+(3) CONFIDENTIALITY.—The Under Secretary
+shall establish secure procedures for receiving infor-
+mation under this subsection confidentially or anon-
+ymously. Information identifying an individual pro-
+viding such information shall be exempt from disclo-
+sure under section 552(b)(3) of title 5, United
+States Code, and shall not otherwise be disclosed
+without the consent of the individual unless required
+by law or reasonably necessary for an authorized in-
+vestigation or proceeding.
+(4) ENFORCEMENT.—An individual aggrieved
+by a violation of paragraph (1) or (2) may bring a
+civil action in an appropriate United States district
+court not later than 2 years after the date of such
+violation, without prior exhaustion of administrative
+remedies. The court may award—
+(A) reinstatement;
+(B) back pay with interest;
+(C) compensatory damages;
+(D) injunctive relief;
+(E) reasonable attorney fees and costs; and
+
+[page 24]
+24
+HLA26A93 WWD
+S.L.C.
+(F) such other relief as may be appro-
+priate.
+(5) BURDENS OF PROOF.—In an action alleging
+a violation of paragraph (1), the legal burdens of
+proof set forth in section 1221(e) of title 5, United
+States Code, shall apply.
+(6) NONWAIVER.—The rights and remedies pro-
+vided under this subsection may not be waived by
+agreement or condition of employment or engage-
+ment. A predispute arbitration agreement shall not
+be enforceable with respect to a dispute arising
+under this subsection.
+(7) RULES
+OF
+CONSTRUCTION.—Nothing in
+this subsection shall be construed to authorize public
+disclosure of information protected under section 10,
+abrogate the attorney-client privilege, authorize dis-
+closure of classified information in a manner not
+otherwise permitted by law, or diminish protections
+available under any other provision of Federal or
+State law. A disclosure protected under this sub-
+section shall not constitute an unauthorized disclo-
+sure for purposes of section 10.
+SEC. 7. TECHNICAL SUPPORT FOR EXAMINATIONS.
+(a) JOINT PRINCIPAL TECHNICAL RESOURCES.—The
+Director of the Center and the Secretary of Energy, acting
+
+[page 25]
+25
+HLA26A93 WWD
+S.L.C.
+through the National Laboratories, shall jointly serve as
+the principal technical testing and evaluation resources for
+the Under Secretary in conducting examinations under
+this Act.
+(b) ALLOCATION OF RESPONSIBILITIES.—
+(1) DEPARTMENT OF ENERGY.—The Secretary
+of Energy shall lead testing and evaluation under
+this section that involves—
+(A)
+capabilities
+described
+in
+section
+6(c)(5)(A);
+(B) classified information or Restricted
+Data (as defined in section 11 of the Atomic
+Energy Act of 1954 (42 U.S.C. 2014)); or
+(C) such other matters as the Under Sec-
+retary and the Secretary of Energy jointly de-
+termine require the capabilities of the National
+Laboratories.
+(2) CENTER.—The Director of the Center shall
+lead testing and evaluation under this section that is
+not described in paragraph (1).
+(3) MEMORANDUM OF UNDERSTANDING.—Not
+later than 180 days after the date of the enactment
+of this Act, the Secretary and the Secretary of En-
+ergy shall enter into a memorandum of under-
+standing to carry out this section, including proce-
+
+[page 26]
+26
+HLA26A93 WWD
+S.L.C.
+dures for requests for technical assistance, informa-
+tion security, and reimbursement under section
+12(e).
+(c) INTERAGENCY TECHNICAL SUPPORT.—In car-
+rying out subsection (a), the Director of the Center and
+the Secretary of Energy shall coordinate, as appropriate,
+with the head of other Federal departments and agencies
+to make available to the Bureau relevant scientific, tech-
+nical, national security, and testing and evaluation exper-
+tise and resources of those departments and agencies.
+(d) REQUEST FOR TECHNICAL SUPPORT.—The ex-
+aminer-in-charge with respect to an examination under
+this Act may request technical assistance under this sec-
+tion based on the nature of the national security risks
+being assessed in the examination.
+(e) ACCESS TO INFORMATION.—A person providing
+technical assistance under this section may access infor-
+mation obtained in an examination under this Act only—
+(1) at the direction of the examiner-in-charge;
+(2) to the extent reasonably necessary to per-
+form the technical function assigned to that person;
+and
+(3) subject to the confidentiality, information-
+security, conflict-of-interest, and other requirements
+of this Act.
+
+[page 27]
+27
+HLA26A93 WWD
+S.L.C.
+(f) ACCREDITED TESTING ORGANIZATIONS.—
+(1) IN GENERAL.—The Director of the National
+Institute of Standards and Technology and the Sec-
+retary of Energy shall jointly establish a process for
+accrediting qualified non-Federal organizations to
+provide testing and evaluation assistance under this
+section, subject to subsection (e) and the require-
+ments of section 11.
+(2) ASSIGNMENT.—
+(A) IN GENERAL.—The Under Secretary
+shall assign expert evaluators from one or more
+organizations accredited under paragraph (1) to
+each examination team assigned under section
+4(b), including interim examination teams, as
+such evaluators become available.
+(B) NO DELAY.—The unavailability of ac-
+credited expert evaluators shall not delay the
+assignment of an examination team or the con-
+duct of examination or supervisory activities
+under this Act.
+(C) PROHIBITION ON SELECTION BY COV-
+ERED DEVELOPER.—A covered developer may
+not select the accredited organization or expert
+evaluators assigned to it.
+(3) COMPENSATION.—
+
+[page 28]
+28
+HLA26A93 WWD
+S.L.C.
+(A) IN GENERAL.—An accredited organiza-
+tion shall be compensated for assistance under
+this Act solely from the Fund established under
+section 12(d).
+(B) LIMITATIONS.—Compensation may not
+depend on the findings of an examination. An
+accredited organization may not accept any
+other thing of value from a covered developer to
+which it is assigned.
+(4) INDEPENDENCE.—An accredited organiza-
+tion may not hold a financial interest in a covered
+developer to which it is assigned and may not pro-
+vide to that covered developer any service other than
+the assistance under this Act.
+(g) LIMITATION ON AUTHORITY.—Nothing in this
+section shall confer examination, supervisory, compulsory-
+access, or enforcement authority on the Director of the
+Center, the Secretary of Energy, a National Laboratory,
+an organization accredited under subsection (f), or any
+other person that does not otherwise possess that author-
+ity under Federal law.
+SEC. 8. EXAMINATION REPORTS AND NATIONAL SECURITY
+DEFICIENCIES.
+(a) REPORT OF EXAMINATION.—Following each full-
+scope examination under section 5(a), the examiner-in-
+
+[page 29]
+29
+HLA26A93 WWD
+S.L.C.
+charge shall submit to the Under Secretary a report de-
+scribing—
+(1) the national security risks assessed;
+(2) material findings;
+(3) any material national security deficiency
+identified; and
+(4) any recommended supervisory action.
+(b) MATERIAL NATIONAL SECURITY DEFICIENCY.—
+If the Under Secretary determines, on the basis of any
+examination or supervisory activity under this Act, that
+a covered developer has a material deficiency in, or lacks,
+safeguards commensurate with the capabilities of its cov-
+ered models to address a national security risk described
+in section 6(c), the Under Secretary may—
+(1) notify the developer of the deficiency;
+(2) require the developer to submit, within a
+reasonable period, a plan describing actions the de-
+veloper intends to take to remediate the deficiency;
+(3) independently verify the effectiveness and
+completion of any actions taken to remediate the de-
+ficiency; and
+(4) conduct such additional examinations as the
+Under Secretary determines necessary to assess
+whether the deficiency has been addressed.
+
+[page 30]
+30
+HLA26A93 WWD
+S.L.C.
+(c) REFERRAL.—If an examination identifies evi-
+dence of a violation of Federal law or a threat to the na-
+tional security of the United States, the Under Secretary
+may refer the matter and relevant information to the At-
+torney General or the head of another appropriate Federal
+agency, consistent with applicable law.
+(d) LIMITATION.—Except as provided in subsection
+(e) or pursuant to authority otherwise provided by Federal
+law, nothing in this section shall authorize the Under Sec-
+retary to prohibit, condition, delay, approve, or disapprove
+the training, development, deployment, or release of an ar-
+tificial intelligence model.
+(e) TEMPORARY NATIONAL SECURITY HALT.—
+(1) AUTHORITY.—
+(A) HALT
+DIRECTIVES
+FOR
+TRAININGS,
+EVALUATIONS, AND INTERNAL DEPLOYMENT.—
+The examiner-in-charge or the Under Secretary
+may issue a written halt directive requiring a
+covered developer to suspend a specific training
+run, evaluation, or internal deployment of a
+covered model, including automated artificial in-
+telligence research and development, if the ex-
+aminer-in-charge or the Under Secretary, as ap-
+plicable, determines that—
+
+[page 31]
+31
+HLA26A93 WWD
+S.L.C.
+(i) the activity presents a national se-
+curity risk described in section 6(c), such
+as—
+(I) the theft or exfiltration of
+model weights;
+(II) the loss or degradation of
+control of a covered model; or
+(III) automated artificial intel-
+ligence research and development is
+outpacing the ability of the covered
+developer to oversee it; and
+(ii) delay in suspending the activity
+would materially increase that risk.
+(B) HALT
+DIRECTIVES
+FOR
+CUSTOMER-
+FACING AND PUBLIC DEPLOYMENTS.—The Sec-
+retary may issue a written halt directive requir-
+ing a covered developer to suspend a customer-
+facing or public deployment of a covered model
+if the Secretary finds, on substantial evidence,
+that there is a present or imminent risk of se-
+vere harm to the national security of the United
+States that cannot be addressed by a directive
+limited to internal activity. The authority to
+make such a finding may not be delegated.
+
+[page 32]
+32
+HLA26A93 WWD
+S.L.C.
+(2) SCOPE.—A directive under paragraph (1)
+shall—
+(A) identify the specific activity to be sus-
+pended and the basis for the directive; and
+(B) be no broader than necessary to ad-
+dress the risk.
+(3) APPLICABILITY.—A directive issued under
+paragraph (1) shall apply to the activity of the cov-
+ered model or model weights specified in the direc-
+tive, including if the covered developer or an affiliate
+of the covered developer continue the suspended ac-
+tivity using the same model or model weights at a
+different facility or under a different designation.
+(4) DURATION.—
+(A) INITIAL PERIOD.—Except as provided
+in subparagraphs (B) and (C), a directive
+issued under paragraph (1) shall take effect
+upon service and shall lapse 72 hours after
+issuance.
+(B) CONFIRMATION.—A directive may re-
+main in effect for not more than 14 days after
+issuance only if the Secretary confirms the di-
+rective in writing or the directive was issued by
+the Secretary under paragraph (1)(B). The au-
+thority to confirm an directive may not be dele-
+
+[page 33]
+33
+HLA26A93 WWD
+S.L.C.
+gated, except to the Deputy Secretary of Com-
+merce.
+(C) EXTENSION BY COURT.—
+(i) IN GENERAL.—A directive may re-
+main in effect beyond 14 days only as pro-
+vided under clause (v) or if, upon petition
+of the Attorney General and after pro-
+viding the covered developer notice and an
+opportunity to be heard, a United States
+district court finds on substantial evidence
+that—
+(I) the applicable conditions for
+issuance of the directive under para-
+graph (1) continue to be satisfied;
+(II) the continued suspension is
+necessary; and
+(III) the suspension is no broader
+than necessary to address the risk.
+(ii) DURATION OF EXTENSION.—The
+court may extend the directive for a period
+not to exceed 90 days.
+(iii) RENEWAL OF EXTENSION.—Upon
+a petition for an extension, the court may
+grant additional periods of extension not to
+exceed 90 days if the court makes the find-
+
+[page 34]
+34
+HLA26A93 WWD
+S.L.C.
+ings under clause (i) for each such exten-
+sion requested.
+(iv) BURDEN
+OF
+PROOF.—Following
+an initial finding by the court under clause
+(i), the conditions for issuance of the direc-
+tive under paragraph (1) shall be pre-
+sumed to continue. The covered developer
+shall produce evidence that such conditions
+have been remediated under paragraph (5)
+to have a directive rescinded. The Attorney
+General shall bear the burden of proof
+under clause (i) for each petition for an ex-
+tension of the directive.
+(v) PENDENCY OF PETITION.—If the
+Attorney General files a petition for an ex-
+tension of the directive or renewal before
+the expiration of the directive, the directive
+shall remain in effect until the court rules
+on the petition for extension.
+(5) REMEDIATION.—If a directive is confirmed
+under paragraph (4)(B) or issued under paragraph
+(1)(B), the covered developer shall, within such pe-
+riod as the Under Secretary specifies, submit and
+carry out a plan under paragraph (2) of subsection
+(b) to remediate the risk that was the basis for the
+
+[page 35]
+35
+HLA26A93 WWD
+S.L.C.
+directive, and the Under Secretary shall verify the
+remediation under paragraph (3) of such section.
+(6) RESCISSION.—
+(A) IN GENERAL.—The Under Secretary
+shall rescind a directive under paragraph (1)
+upon determining that the risk that was the
+basis for the directive has been addressed.
+(B) NOTIFICATION
+TO
+COURT.—In the
+case of a directive extended under paragraph
+(4)(C), the Under Secretary shall notify the
+court of the rescission.
+(C) APPLICATION FOR RESCISSION.—
+(i) IN GENERAL.—A covered developer
+may, at any time while a directive is in ef-
+fect—
+(I) apply for rescission of the di-
+rective; or
+(II) in the case of a directive
+order
+extended
+under
+paragraph
+(4)(C), move the court to dissolve the
+directive on the grounds that the risk
+has been remediated under paragraph
+(5).
+(ii) REVIEW
+OF
+APPLICATION.—The
+Under Secretary shall act on any applica-
+
+[page 36]
+36
+HLA26A93 WWD
+S.L.C.
+tion submitted under clause (i) not later
+than 7 days after receipt of such applica-
+tion.
+(7) NO REISSUANCE.—After a directive lapses,
+a new directive may not be issued on the basis of the
+same facts.
+(8) NOTICE TO CONGRESS.—Not later than 72
+hours after a directive described in paragraph (1) is
+issued, confirmed, extended, or rescinded, the Sec-
+retary shall notify the appropriate committees of
+Congress.
+(9) RULE OF CONSTRUCTION.—Nothing in this
+subsection authorizes the Federal Government to re-
+quire approval before a covered developer commences
+a training run or deploys or releases an artificial in-
+telligence model. This paragraph does not limit the
+extension of a directive under paragraph (4)(C).
+SEC. 9. FAILURE TO PERMIT EXAMINATION.
+(a) PROHIBITED CONDUCT.—A covered developer
+may not knowingly—
+(1) refuse to permit an examination authorized
+under this Act;
+(2) deny Federal examiners access to, or unrea-
+sonably delay or obstruct access by Federal exam-
+
+[page 37]
+37
+HLA26A93 WWD
+S.L.C.
+iners to, information, personnel, facilities, or systems
+authorized under section 6;
+(3) provide materially false or misleading infor-
+mation in connection with an examination under this
+Act;
+(4) destroy, alter, conceal, or falsify evidence or
+records documenting national security risks de-
+scribed in section 6(c);
+(5) fail to submit a notification, an update, or
+other information required under section 3(d); or
+(6) fail to comply with a directive issued under
+paragraph (1) of section 8(e) or submit and carry
+out a remediation plan under paragraph (4) of such
+section.
+(b) CIVIL PENALTY.—The Secretary may impose a
+civil penalty on a covered developer who violates subsection
+(a) of not more than the greater of $10,000,000 or 1 per-
+cent of the consolidated worldwide annual gross revenue
+of the covered developer and its affiliates for the most re-
+cently completed fiscal year preceding the violation, for
+each day during which such violation continues.
+(c) JUDICIAL ENFORCEMENT.—The Attorney Gen-
+eral may, at the request of the Secretary, bring a civil
+action in an appropriate United States district court to
+compel compliance with the requirements of this Act.
+
+[page 38]
+38
+HLA26A93 WWD
+S.L.C.
+SEC. 10. PROTECTION OF EXAMINATION INFORMATION.
+(a) CONFIDENTIALITY.—Information obtained pursu-
+ant to an examination or supervisory activity under this
+Act, or otherwise submitted to or obtained by the Federal
+Government pursuant to a requirement of this Act, that
+consists of or contains trade secrets, confidential commer-
+cial information, model weights, source code, cybersecurity
+information, security vulnerabilities, or other sensitive
+technical information—
+(1) shall be exempt from disclosure under sec-
+tion 552(b)(3) of title 5, United States Code;
+(2) may not be publicly disclosed by a Federal
+department or agency;
+(3) shall be maintained using appropriate tech-
+nical and physical security safeguards; and
+(4) may be disclosed, subject to appropriate
+protections—
+(A) within the Federal Government or to
+authorized technical personnel under section 7,
+to the extent such disclosure is reasonably nec-
+essary to carry out this Act;
+(B) to the appropriate committees of Con-
+gress in accordance with sections 4(e) and 14;
+or
+
+[page 39]
+39
+HLA26A93 WWD
+S.L.C.
+(C) to the Attorney General or the head of
+another appropriate Federal agency in connec-
+tion with a notification under section 5(e)(2).
+(b) MODEL WEIGHTS.—Not later than 180 days
+after the date of the enactment of this Act, the Under
+Secretary shall establish heightened security requirements
+governing access to covered model weights by Federal ex-
+aminers and persons providing technical assistance under
+section 7. Such requirements shall prohibit the copying,
+transfer, removal, or retention of model weights outside
+the premises or secure information systems of a covered
+developer, consistent with section 4(d)(4).
+(c) ON-PREMISES REVIEW.—If practicable, particu-
+larly sensitive technical information may be reviewed on
+the premises or secure information systems of a covered
+developer without requiring the Federal Government or a
+person providing technical assistance under section 7 to
+retain a copy.
+(d) PENALTIES.—Any person who knowingly makes
+an unauthorized disclosure of information protected under
+this section shall be subject to applicable criminal, civil,
+contractual, and administrative penalties, including pen-
+alties under sections 793, 794, 798, and 1905 of title 18,
+United States Code, to the extent the elements of such
+offenses are satisfied. Any officer or employee of the
+
+[page 40]
+40
+HLA26A93 WWD
+S.L.C.
+United States who violates this section shall also be sub-
+ject to appropriate disciplinary action, including suspen-
+sion, removal from office, or revocation of access to pro-
+tected information, consistent with applicable law.
+SEC. 11. QUALIFICATIONS, SECURITY, AND CONFLICTS OF
+INTEREST.
+(a) QUALIFICATIONS.—The Under Secretary shall
+ensure that Federal examination teams under this Act col-
+lectively possess expertise in artificial intelligence, cyberse-
+curity, model evaluation, national security, and such other
+fields as the Under Secretary considers appropriate.
+(b) SECURITY CLEARANCES.—Federal examiners and
+technical experts shall possess security clearances appro-
+priate to the information necessary to perform their as-
+signed responsibilities under this Act.
+(c) CONFLICTS OF INTEREST.—The Secretary shall
+establish requirements governing financial conflicts of in-
+terest, recusals, nondisclosure obligations, and other mat-
+ters necessary to preserve the independence and integrity
+of any examiner appointed under section 4, any personnel
+providing technical support under section 7, and any ex-
+amination conducted under section 5 of this Act.
+(d) POST-EMPLOYMENT RESTRICTIONS.—The Sec-
+retary shall establish appropriate restrictions on employ-
+ment by a covered developer of an individual who served
+
+[page 41]
+41
+HLA26A93 WWD
+S.L.C.
+as an examiner-in-charge under section 4(b)(2) or exer-
+cised substantial examination authority with respect to
+that developer under this Act.
+SEC. 12. ASSESSMENTS FOR EXAMINATION AND SUPER-
+VISION.
+(a) AUTHORITY.—The Secretary shall impose and
+collect assessments, fees, or other charges from covered
+developers subject to examination under this Act as nec-
+essary or appropriate to carry out the responsibilities of
+the Bureau with respect to the requirements of this Act.
+(b) RECOVERY
+OF COSTS.—Assessments imposed
+under subsection (a) shall be established at levels designed
+to recover the reasonable costs incurred in carrying out—
+(1) full-scope examinations and continuous su-
+pervision;
+(2) Federal examination teams;
+(3) technical assistance provided by the Direc-
+tor of the Center and the Secretary of Energy, in-
+cluding the National Laboratories;
+(4) technical assistance, testing, and evaluation
+provided by the heads of other Federal departments
+and agencies or by organizations accredited under
+section 7(f);
+
+[page 42]
+42
+HLA26A93 WWD
+S.L.C.
+(5) technical tools, secure facilities, computing
+resources, and information systems necessary to con-
+duct examinations; and
+(6) other activities reasonably necessary to ad-
+minister this Act.
+(c) ALLOCATION.—The Secretary shall establish by
+regulation a methodology for allocating assessments im-
+posed under subsection (a) among covered developers and
+may consider—
+(1) computing power used to train covered mod-
+els;
+(2) the number and capabilities of covered mod-
+els developed or operated by the developer, including
+covered models for internal deployment;
+(3) the nature and scope of the activities of the
+developer;
+(4) national security risks associated with the
+models and activities of the developer;
+(5) the examination and technical resources
+reasonably required with respect to the developer;
+and
+(6) such other factors as the Secretary deter-
+mines appropriate.
+(d) FEDERAL ARTIFICIAL INTELLIGENCE EXAMINA-
+TION FUND.—
+
+[page 43]
+43
+HLA26A93 WWD
+S.L.C.
+(1) IN GENERAL.—There is established in the
+Treasury a fund to be known as the ‘‘Federal Artifi-
+cial Intelligence Examination Fund’’ (in this section
+referred to as the ‘‘Fund’’).
+(2) DEPOSIT OF AMOUNTS.—Amounts collected
+under this section shall be deposited into the Fund.
+(3) AVAILABILITY OF AMOUNTS.—Amounts in
+the Fund shall be available to the Secretary, without
+fiscal year limitation and without further appropria-
+tion, solely to carry out this Act.
+(e) REIMBURSEMENT.—The Secretary may use
+amounts in the Fund to reimburse a Federal department,
+Federal agency, National Laboratory, or other entity for
+reasonable costs incurred in providing technical assistance
+under this Act.
+(f) AUTHORIZATION
+OF APPROPRIATIONS.—There
+are authorized to be appropriated to the Secretary such
+sums as may be necessary to carry out this Act for each
+of fiscal years 2027 and 2028.
+SEC. 13. REGULATIONS.
+(a) REGULATIONS.—The Secretary, acting through
+the Under Secretary—
+(1) may issue such regulations as are necessary
+to carry out this Act; and
+
+[page 44]
+44
+HLA26A93 WWD
+S.L.C.
+(2) shall issue regulations to implement sections
+3(d) and 12 not later than 1 year after the date of
+the enactment of this Act.
+(b) REVIEW OF COVERED MODEL AND COVERED DE-
+VELOPER DEFINITION.—
+(1) IN
+GENERAL.—Not later than 6 months
+after the date of the enactment of this Act, and
+every 6 months thereafter, the Under Secretary shall
+review the criteria for determining whether an artifi-
+cial intelligence model is a covered model under sec-
+tion 2(7)(A).
+(2) REGULATIONS.—The Under Secretary shall,
+by rule, revise the computing power threshold under
+clause (i) of section 2(7)(A) or establish or revise al-
+ternative capability-based or risk-based criteria
+under clause (ii) of such section , as necessary to
+carry out the national security purposes of this Act.
+(3) FACTORS FOR CONSIDERATION.—When re-
+vising or establishing the criteria for a covered
+model under paragraph (2), the Under Secretary
+shall consider—
+(A) changes in the capabilities of artificial
+intelligence models trained using computing
+power below the threshold specified in section
+2(7)(A)(i);
+
+[page 45]
+45
+HLA26A93 WWD
+S.L.C.
+(B) emerging technical standards; and
+(C) applicable domestic and international
+regulatory developments.
+SEC. 14. ANNUAL REPORT TO CONGRESS.
+(a) IN GENERAL.—Not later than one year after the
+date of the enactment of this Act, and annually thereafter,
+the Secretary shall submit to the appropriate committees
+of Congress an unclassified report, which may include a
+classified annex, describing—
+(1) the number of covered developers subject to
+examination under this Act;
+(2) the number of full-scope and targeted ex-
+aminations conducted under this Act;
+(3) significant national security risks identified
+pursuant to those examinations;
+(4) systemic security deficiencies identified
+across covered developers;
+(5) the nature of technical assistance provided
+by the Center, the Department of Energy, and other
+Federal departments and agencies in carrying out
+this Act;
+(6) the amounts collected and expended under
+section 12; and
+
+[page 46]
+46
+HLA26A93 WWD
+S.L.C.
+(7) recommendations for such additional legisla-
+tive authorities as the Secretary considers necessary
+to carry out the purposes of this Act.
+(b) LIMITATION ON INFORMATION PROVIDED.—The
+Secretary may not include in the unclassified report under
+subsection (a) proprietary technical information, model
+weights, source code, trade secrets, or information the dis-
+closure of which could increase a risk to national security.
+SEC. 15. RULES OF CONSTRUCTION.
+Nothing in this Act shall be construed—
+(1) to establish a licensing requirement for the
+development, training, or deployment of an artificial
+intelligence model;
+(2) except as provided under section 8(e), to re-
+quire approval by the Federal Government before a
+covered developer may train, develop, deploy, or re-
+lease an artificial intelligence model;
+(3) to authorize the Federal Government to di-
+rect the research or commercial activities of a cov-
+ered developer, except as expressly authorized under
+section 8(e);
+(4) to authorize regulation of artificial intel-
+ligence on grounds unrelated to the national security
+purposes specified in section 6(c); or
+
+[page 47]
+47
+HLA26A93 WWD
+S.L.C.
+(5) to limit any authority of a Federal depart-
+1
+ment or agency under any other provision of law.
+2
