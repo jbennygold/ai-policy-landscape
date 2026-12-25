@@ -12,7 +12,7 @@ const links = [
 ];
 
 const topics = [
-  { href: "/#rsi", label: "Self-Improvement" },
+  { href: "/self-improvement", label: "Self-Improvement" },
   { href: "/families/frontier", label: "Frontier Bills" },
   { href: "/verification", label: "Verification" },
   { href: "/open-weights", label: "Open Weights" },

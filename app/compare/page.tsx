@@ -56,7 +56,7 @@ export default function ComparePage() {
       </div>
 
       <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
-        <Link href="/#rsi" className="text-[#1a56db] hover:underline">
+        <Link href="/self-improvement" className="text-[#1a56db] hover:underline">
           Recursive self-improvement in detail &rarr;
         </Link>
         <Link href="/verification" className="text-[#1a56db] hover:underline">
