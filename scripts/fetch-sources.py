@@ -25,13 +25,16 @@ import re
 import subprocess
 import sys
 import tempfile
+import threading
 import zipfile
+from concurrent.futures import Future
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "sources")
 AGENT = "ai-policy-landscape-source-archiver (+https://github.com/jbennygold/ai-policy-landscape)"
+SITES_AT_ONCE = 12
 LINK_ONLY = {"www.thenation.com"}
 # Published by government or public domain despite the host name.
 PUBLIC_HOSTS = {"legislation.nysenate.gov", "en.wikisource.org"}
@@ -143,6 +146,7 @@ def pdf_text(raw):
 
 
 def fetch(url):
+    """Returns the document's bytes, and a line to print about it or None."""
     # These two bill sites block scripts, but publish the same text for download elsewhere.
     ca = re.search(r"leginfo\.legislature\.ca\.gov/.*bill_id=((\d{4})\w+)", url)
     if ca:
@@ -159,7 +163,33 @@ def fetch(url):
         if r.stdout != "200":
             raise ValueError(f"HTTP {r.stdout}")
         with open(body, "rb") as f:
-            return f.read()
+            return f.read(), None
+
+
+def fetch_all(urls):
+    """Downloads in the background, different sites at once but one request at a time to each.
+
+    Returns {url: Future of fetch(url)}. Parsing stays with the caller: PyMuPDF isn't thread-safe.
+    """
+    futures, sites = {url: Future() for url in urls}, {}
+    for url in futures:
+        # Group www.ilga.gov with ilga.gov, and www.nysenate.gov with legislation.nysenate.gov.
+        host = urlparse(url).hostname or ""
+        sites.setdefault(host.split(".", 1)[1] if host.count(".") > 1 else host, []).append(url)
+    slots = threading.Semaphore(SITES_AT_ONCE)
+
+    def run(group):
+        for url in group:
+            with slots:
+                try:
+                    futures[url].set_result(fetch(url))
+                except Exception as e:
+                    futures[url].set_exception(e)
+
+    # Daemon threads, so Ctrl-C stops the script at once. Sites with the most documents go first.
+    for group in sorted(sites.values(), key=len, reverse=True):
+        threading.Thread(target=run, args=(group,), daemon=True).start()
+    return futures
 
 
 class RemoteFile(io.RawIOBase):
@@ -206,8 +236,7 @@ def california_bill(bill_id, year):
         # Version numbers count down from 99, so the lowest is the newest.
         newest = min(versions, key=lambda x: int(x[2]))
         xml = z.read(next(c for c in newest if c.endswith(".lob")))
-    print(f"  {bill_id}: version {newest[0]}, {newest[3][:10]}, {newest[4]}")
-    return b"<main>" + xml + b"</main>"
+    return b"<main>" + xml + b"</main>", f"  {bill_id}: version {newest[0]}, {newest[3][:10]}, {newest[4]}"
 
 
 def tidy(text):
@@ -250,7 +279,7 @@ def main():
     status_path = os.path.join(OUT, "status.json")
     status = json.load(open(status_path)) if os.path.exists(status_path) else {}
     today = datetime.date.today().isoformat()
-    live = set()
+    live, wanted = set(), []
     for p in proposals:
         for s in links(p):
             url, key = s["url"], f"{p['slug']} {s['url']}"
@@ -266,27 +295,34 @@ def main():
             old = status.get(key, {})
             if os.path.exists(path) and old.get("file") == rel and not args.refresh:
                 continue
-            try:
-                raw = fetch(url)
-                text = tidy(pdf_text(raw) if raw[:1024].lstrip().startswith(b"%PDF") else html_text(raw))
-                if len(text) < 600:
-                    raise ValueError("page has almost no text (needs JavaScript or is blocked)")
-                mark = RESTRICTED.search(text)
-                if mark:
-                    raise ValueError(f"check by hand: contains \"{' '.join(mark.group(0).split())}\"")
-            except Exception as e:
-                print(f"! {p['slug']}: {s['label']}: {e}")
-                if not os.path.exists(path):
-                    status[key] = {"result": f"not saved: {e}"}
-                continue
-            digest = hashlib.sha256(text.encode()).hexdigest()[:16]
-            if old.get("sha") == digest and os.path.exists(path):
-                continue
-            os.makedirs(os.path.dirname(path), exist_ok=True)
-            with open(path, "w") as f:
-                f.write(f"Proposal: {p['slug']}\nDocument: {s['label']}\nKind: {s['kind']}\nSource: {url}\nRetrieved: {today}\n\n---\n\n{text}")
-            status[key] = {"result": "saved" if public else "saved locally", "file": rel, "sha": digest, "retrieved": today}
-            print(f"+ {rel} ({len(text):,} characters)")
+            wanted.append((p, s, key, rel))
+
+    futures = fetch_all(s["url"] for _, s, _, _ in wanted)
+    for p, s, key, rel in wanted:
+        url, public, path, old = s["url"], is_public(s["url"]), os.path.join(OUT, rel), status.get(key, {})
+        try:
+            raw, note = futures[url].result()
+            if note:
+                print(note)
+            text = tidy(pdf_text(raw) if raw[:1024].lstrip().startswith(b"%PDF") else html_text(raw))
+            if len(text) < 600:
+                raise ValueError("page has almost no text (needs JavaScript or is blocked)")
+            mark = RESTRICTED.search(text)
+            if mark:
+                raise ValueError(f"check by hand: contains \"{' '.join(mark.group(0).split())}\"")
+        except Exception as e:
+            print(f"! {p['slug']}: {s['label']}: {e}")
+            if not os.path.exists(path):
+                status[key] = {"result": f"not saved: {e}"}
+            continue
+        digest = hashlib.sha256(text.encode()).hexdigest()[:16]
+        if old.get("sha") == digest and os.path.exists(path):
+            continue
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as f:
+            f.write(f"Proposal: {p['slug']}\nDocument: {s['label']}\nKind: {s['kind']}\nSource: {url}\nRetrieved: {today}\n\n---\n\n{text}")
+        status[key] = {"result": "saved" if public else "saved locally", "file": rel, "sha": digest, "retrieved": today}
+        print(f"+ {rel} ({len(text):,} characters)")
 
     status = {k: status[k] for k in sorted(status) if k in live}
     os.makedirs(OUT, exist_ok=True)
