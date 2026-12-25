@@ -75,7 +75,6 @@ export default function DataCentersPage() {
               <div
                 key={p.slug}
                 className="rounded-lg border border-[#e7e5e4] bg-white p-5"
-                style={{ borderLeftColor: meta.color, borderLeftWidth: 4 }}
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <Link

@@ -9,13 +9,7 @@ function formatDate(date: string) {
   });
 }
 
-export function PodcastQuotes({
-  quotes,
-  color,
-}: {
-  quotes: PodcastQuote[];
-  color: string;
-}) {
+export function PodcastQuotes({ quotes }: { quotes: PodcastQuote[] }) {
   if (quotes.length === 0) return null;
 
   return (
@@ -33,8 +27,7 @@ export function PodcastQuotes({
         {quotes.map((q) => (
           <figure
             key={q.url}
-            className="rounded-lg border-l-4 bg-stone-50 px-5 py-4"
-            style={{ borderColor: color }}
+            className="rounded-lg border border-[#e7e5e4] bg-white px-5 py-4"
           >
             <blockquote
               className="text-base leading-relaxed text-stone-800"

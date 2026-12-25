@@ -74,7 +74,7 @@ export default function Home() {
       </section>
 
       {/* Recursive self-improvement */}
-      <section id="rsi" className="mx-auto max-w-5xl px-6 mt-24 scroll-mt-32 md:scroll-mt-20">
+      <section id="rsi" className="mx-auto max-w-5xl px-6 mt-24 scroll-mt-20">
         <SectionHeading
           title="Regulating Recursive Self-Improvement"
           subtitle="How each proposal would measure, check, stop, or limit AI that builds AI"

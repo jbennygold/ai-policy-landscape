@@ -8,8 +8,7 @@ export function Revisions({ proposal }: { proposal: Proposal }) {
       {proposal.revisions.map((r) => (
         <section
           key={r.label}
-          className="mt-10 rounded-lg border-l-4 bg-stone-50 p-6"
-          style={{ borderColor: proposal.color }}
+          className="mt-10 rounded-lg border border-[#e7e5e4] bg-white p-6"
         >
           <p className="font-mono text-xs uppercase tracking-wide text-stone-400">
             Direction of travel &middot; {formatIntroduced(r.date)}

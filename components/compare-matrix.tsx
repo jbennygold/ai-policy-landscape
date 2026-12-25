@@ -32,7 +32,16 @@ const rows = proposals.map((p) => {
   return { p, cells, status: statusOf[p.instrument], frontierScore };
 });
 
-function Mark({ level, color }: { level: CompareLevel; color: string }) {
+function Mark({
+  level,
+  color,
+  noted = false,
+}: {
+  level: CompareLevel;
+  color: string;
+  /** Flags a "no" that comes with an explanation, so it doesn't read as silence. */
+  noted?: boolean;
+}) {
   if (level === "yes")
     return (
       <span
@@ -49,8 +58,19 @@ function Mark({ level, color }: { level: CompareLevel; color: string }) {
         aria-label={levelLabel.partial}
       />
     );
+  if (noted)
+    return (
+      <span
+        role="img"
+        className="relative inline-block text-stone-500"
+        aria-label="No, with a note"
+      >
+        &mdash;
+        <span className="absolute left-full top-0 text-xs leading-none">*</span>
+      </span>
+    );
   return (
-    <span className="text-stone-300" aria-label={levelLabel.no}>
+    <span role="img" className="text-stone-300" aria-label={levelLabel.no}>
       &mdash;
     </span>
   );
@@ -131,7 +151,10 @@ export function CompareMatrix() {
           narrow, or no mechanism
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <Mark level="no" color="#57534e" /> Doesn&apos;t address it
+          <Mark level="no" color="#57534e" /> No, or doesn&apos;t meet the bar
+        </span>
+        <span className="inline-flex items-center gap-2.5">
+          <Mark level="no" color="#57534e" noted /> No, with a note in the row
         </span>
         <span>Click a column to sort by it, or a row to see the reasoning.</span>
       </div>
@@ -230,7 +253,11 @@ export function CompareMatrix() {
                         className="px-0 py-2 text-center align-middle sm:px-2 sm:py-2.5"
                         title={cellTitle(r.cells[c.key])}
                       >
-                        <Mark level={r.cells[c.key].level} color={r.p.color} />
+                        <Mark
+                          level={r.cells[c.key].level}
+                          color={r.p.color}
+                          noted={!!r.cells[c.key].note}
+                        />
                       </td>
                     ))}
                   </tr>

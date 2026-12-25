@@ -107,8 +107,7 @@ export default async function ProposalPage({
 
       {proposal.contrast && (
         <div
-          className="mt-10 rounded-lg border-l-4 bg-stone-50 p-6"
-          style={{ borderColor: proposal.color }}
+          className="mt-10 rounded-lg border border-[#e7e5e4] bg-white p-6"
         >
           <p className="font-mono text-xs uppercase tracking-wide text-stone-400">
             In contrast
@@ -197,10 +196,7 @@ export default async function ProposalPage({
         </div>
       </div>
 
-      <PodcastQuotes
-        quotes={podcastQuotes[proposal.slug] ?? []}
-        color={proposal.color}
-      />
+      <PodcastQuotes quotes={podcastQuotes[proposal.slug] ?? []} />
 
       <h2
         className="mt-10 text-2xl font-semibold text-stone-900"
