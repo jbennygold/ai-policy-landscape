@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { dimensions } from "@/data/dimensions";
 import { proposals } from "@/data/proposals";
-import { ProposalBadge } from "@/components/proposal-badge";
 import { SectionHeading } from "@/components/section-heading";
 import { LayerMatrix } from "@/components/layer-matrix";
 import { LayerDefinitions } from "@/components/layer-incidence";
@@ -57,7 +56,7 @@ export default async function DimensionPage({
 
           <div className="mt-14">
             <SectionHeading
-              title="Incidence Matrix"
+              title="Who each proposal affects"
               subtitle="Which layer bears the cost of each proposal, and the base it is assessed on"
             />
             <LayerMatrix />
@@ -87,14 +86,15 @@ export default async function DimensionPage({
         </ol>
       </div>
 
-      <div className="mt-12">
-        <SectionHeading title="Proposals" subtitle="All proposals in this analysis" />
-        <div className="flex flex-wrap gap-2">
-          {proposals.map((proposal) => (
-            <ProposalBadge key={proposal.slug} proposal={proposal} />
-          ))}
-        </div>
-      </div>
+      <p className="mt-12 text-stone-700 leading-relaxed">
+        This analysis covers all {proposals.length} proposals on the map.{" "}
+        <Link
+          href="/proposals"
+          className="font-medium text-[#1a56db] hover:underline"
+        >
+          Show all &rarr;
+        </Link>
+      </p>
 
       <div className="mt-12">
         <Link

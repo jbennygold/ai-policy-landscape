@@ -14,6 +14,7 @@ import {
 } from "@/data/verification";
 import { SectionHeading } from "@/components/section-heading";
 import { Chart2x2, type ChartPoint } from "@/components/chart-2x2";
+import { RowLink } from "@/components/row-link";
 
 export const metadata: Metadata = {
   title: "Who Checks the Labs | AI Policy Landscape",
@@ -203,7 +204,7 @@ export default function VerificationPage() {
       <section className="mt-14">
         <H2>Side by side</H2>
         <p className="mt-2 text-sm text-stone-500">
-          Grouped by model. Scroll sideways on a small screen.
+          Grouped by model.
         </p>
         <div className="-mx-6 mt-5 overflow-x-auto px-6 lg:mx-0 lg:px-0">
           <table className="w-full min-w-[78rem] border-collapse text-sm">
@@ -236,11 +237,12 @@ export default function VerificationPage() {
                     </td>
                   </tr>
                   {group.map((r) => (
-                    <tr
+                    <RowLink
                       key={r.label ?? r.slug}
+                      href={`/proposals/${r.slug}`}
                       className="border-b border-stone-100 align-top"
                     >
-                      <td className="sticky left-0 z-10 bg-white px-3 py-3">
+                      <td className="sticky left-0 z-10 bg-white px-3 py-3 group-hover:bg-stone-50">
                         <Link
                           href={`/proposals/${r.slug}`}
                           className="inline-flex items-center gap-2 font-medium text-stone-900 hover:underline"
@@ -267,7 +269,7 @@ export default function VerificationPage() {
                           )}
                         </td>
                       ))}
-                    </tr>
+                    </RowLink>
                   ))}
                 </tbody>
               );
@@ -294,9 +296,9 @@ export default function VerificationPage() {
         </div>
       </section>
 
-      {/* Direction of travel */}
+      {/* How the designs are changing */}
       <section className="mt-14">
-        <H2>Direction of travel</H2>
+        <H2>How the designs are changing</H2>
         <ul className="mt-5 max-w-3xl space-y-3 leading-relaxed text-stone-700">
           {verificationObservations.map((o) => (
             <li key={o.slice(0, 40)} className="border-l-2 border-stone-300 pl-4">

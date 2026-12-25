@@ -9,6 +9,7 @@ import {
   openWeightStances,
 } from "@/data/open-weights";
 import { SectionHeading } from "@/components/section-heading";
+import { RowLink } from "@/components/row-link";
 
 export const metadata: Metadata = {
   title: "Open Weights | AI Policy Landscape",
@@ -147,7 +148,7 @@ export default function OpenWeightsPage() {
       <section className="mt-14">
         <H2>Side by side</H2>
         <p className="mt-2 text-sm text-stone-500">
-          Grouped by stance. Scroll sideways on a small screen.
+          Grouped by stance.
         </p>
         <div className="-mx-6 mt-5 overflow-x-auto px-6 lg:mx-0 lg:px-0">
           <table className="w-full min-w-[60rem] border-collapse text-sm">
@@ -180,8 +181,12 @@ export default function OpenWeightsPage() {
                     </td>
                   </tr>
                   {group.map((r) => (
-                    <tr key={r.label ?? r.slug} className="border-b border-stone-100 align-top">
-                      <td className="sticky left-0 z-10 bg-white px-3 py-3">
+                    <RowLink
+                      key={r.label ?? r.slug}
+                      href={`/proposals/${r.slug}`}
+                      className="border-b border-stone-100 align-top"
+                    >
+                      <td className="sticky left-0 z-10 bg-white px-3 py-3 group-hover:bg-stone-50">
                         <Link
                           href={`/proposals/${r.slug}`}
                           className="inline-flex items-center gap-2 font-medium text-stone-900 hover:underline"
@@ -199,7 +204,7 @@ export default function OpenWeightsPage() {
                           {r[c.key]}
                         </td>
                       ))}
-                    </tr>
+                    </RowLink>
                   ))}
                 </tbody>
               );

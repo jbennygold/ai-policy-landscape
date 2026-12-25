@@ -7,6 +7,7 @@ import {
   rsiRows,
   type RsiLevel,
 } from "@/data/rsi";
+import { RowLink } from "@/components/row-link";
 
 const levelStyle: Record<RsiLevel, { dot: string; label: string }> = {
   yes: { dot: "bg-stone-900", label: "Yes" },
@@ -67,7 +68,11 @@ export function RsiComparison() {
               const p = bySlug.get(row.slug);
               if (!p) throw new Error(`rsi: unknown proposal ${row.slug}`);
               return (
-                <tr key={row.label ?? row.slug} className="border-b border-stone-100 align-top last:border-0">
+                <RowLink
+                  key={row.label ?? row.slug}
+                  href={`/proposals/${p.slug}`}
+                  className="border-b border-stone-100 align-top last:border-0"
+                >
                   <td className="px-4 py-3">
                     <Link
                       href={`/proposals/${p.slug}`}
@@ -97,7 +102,7 @@ export function RsiComparison() {
                       </td>
                     );
                   })}
-                </tr>
+                </RowLink>
               );
             })}
           </tbody>

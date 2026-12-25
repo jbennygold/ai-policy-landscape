@@ -14,7 +14,7 @@ const links = [
 const topics = [
   { href: "/self-improvement", label: "Self-Improvement" },
   { href: "/families/frontier", label: "Frontier Bills" },
-  { href: "/verification", label: "Verification" },
+  { href: "/verification", label: "Who Checks the Labs" },
   { href: "/open-weights", label: "Open Weights" },
   { href: "/datacenters", label: "Data Centers" },
   { href: "/gaps", label: "What's Missing" },

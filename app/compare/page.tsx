@@ -23,11 +23,8 @@ export default function ComparePage() {
         <div className="mt-8 space-y-4 leading-relaxed text-stone-700">
           <p>
             Each proposal is graded on what it would do as written, whether or
-            not it has passed. A full mark means it does the thing with a
-            mechanism to back it. A hollow mark means it does so only
-            voluntarily, only in an advisory way, only as one option among
-            several, or without saying how. Filter by status to separate what is
-            law today from what is only proposed.
+            not it has passed. Filter by status to separate what is law today
+            from what is only proposed.
           </p>
         </div>
       </div>

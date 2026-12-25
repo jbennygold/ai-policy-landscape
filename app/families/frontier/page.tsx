@@ -4,11 +4,12 @@ import { frontierFamily as family } from "@/data/families";
 import { formatIntroduced } from "@/data/trends";
 import { SectionHeading } from "@/components/section-heading";
 import type { ProposalSlug } from "@/lib/types";
+import { RowLink } from "@/components/row-link";
 
 export const metadata = {
-  title: "Frontier Framework Family | AI Policy Landscape",
+  title: "Frontier Bills | AI Policy Landscape",
   description:
-    "Ten frontier AI proposals built on the SB 53 design, compared on coverage, who checks, incident reporting, who can stop a model, and preemption.",
+    `${family.members.length} frontier AI proposals built on the SB 53 design, compared on coverage, who checks, incident reporting, who can stop a model, and preemption.`,
 };
 
 function proposal(slug: ProposalSlug) {
@@ -48,8 +49,7 @@ export default function FrontierFamilyPage() {
           Side by side
         </h2>
         <p className="mt-2 text-sm text-stone-500">
-          In order of when each entered the debate. Scroll sideways on a small
-          screen.
+          In order of when each entered the debate.
         </p>
         <div className="-mx-6 mt-5 overflow-x-auto px-6 lg:mx-0 lg:px-0">
           <table className="w-full min-w-[60rem] border-collapse text-sm">
@@ -71,10 +71,14 @@ export default function FrontierFamilyPage() {
             </thead>
             <tbody>
               {members.map((m) => (
-                <tr key={m.slug} className="border-b border-stone-200 align-top">
+                <RowLink
+                  key={m.slug}
+                  href={`/proposals/${m.slug}`}
+                  className="border-b border-stone-200 align-top"
+                >
                   <th
                     scope="row"
-                    className="sticky left-0 z-10 bg-white px-3 py-3 text-left font-medium"
+                    className="sticky left-0 z-10 bg-white px-3 py-3 text-left font-medium group-hover:bg-stone-50"
                   >
                     <Link
                       href={`/proposals/${m.slug}`}
@@ -100,7 +104,7 @@ export default function FrontierFamilyPage() {
                       {m.cells[c.key]}
                     </td>
                   ))}
-                </tr>
+                </RowLink>
               ))}
             </tbody>
           </table>

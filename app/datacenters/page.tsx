@@ -2,6 +2,7 @@ import Link from "next/link";
 import { proposals } from "@/data/proposals";
 import { dataCenterIssues, postureMeta } from "@/data/datacenters";
 import { SectionHeading } from "@/components/section-heading";
+import { RowLink } from "@/components/row-link";
 
 export const metadata = {
   title: "Data Centers | AI Policy Landscape",
@@ -64,7 +65,7 @@ export default function DataCentersPage() {
       {/* Posture spectrum */}
       <div className="mt-14">
         <SectionHeading
-          title="The Spectrum"
+          title="From bans to incentives"
           subtitle={`${engaged.length} of ${proposals.length} proposals say anything specific about data centers`}
         />
         <div className="space-y-3">
@@ -134,9 +135,10 @@ export default function DataCentersPage() {
             </thead>
             <tbody>
               {engaged.map((p) => (
-                <tr
+                <RowLink
                   key={p.slug}
-                  className="border-b border-stone-200 hover:bg-stone-50"
+                  href={`/proposals/${p.slug}`}
+                  className="border-b border-stone-200"
                 >
                   <th scope="row" className="px-3 py-2.5 text-left font-normal">
                     <Link
@@ -174,7 +176,7 @@ export default function DataCentersPage() {
                       </td>
                     );
                   })}
-                </tr>
+                </RowLink>
               ))}
             </tbody>
           </table>
@@ -207,14 +209,14 @@ export default function DataCentersPage() {
         </div>
       </div>
 
-      {/* Silence */}
+      {/* Not mentioned */}
       <div className="mt-14 max-w-3xl">
         <SectionHeading
-          title="The Silence"
-          subtitle={`${silent.length} proposals say nothing specific about data centers`}
+          title="Proposals that don't address data centers"
         />
         <p className="leading-relaxed text-stone-700">
-          The omission is structured, not random. Proposals built around model
+          {silent.length} of {proposals.length} proposals say nothing specific
+          about them. The omission is structured, not random. Proposals built around model
           capability — the frontier safety frameworks, the state transparency
           laws, the evaluation regimes — treat AI as software and have no
           vocabulary for land use. Proposals built around workers and taxation
@@ -222,21 +224,23 @@ export default function DataCentersPage() {
           that the most locally contentious consequence of AI development is
           absent from most of the documents that claim to govern it.
         </p>
-        <div className="mt-5 flex flex-wrap gap-2">
-          {silent.map((p) => (
-            <Link
-              key={p.slug}
-              href={`/proposals/${p.slug}`}
-              className="inline-flex items-center gap-1.5 rounded-full bg-stone-100 px-2.5 py-0.5 text-xs font-medium text-stone-500 transition-colors hover:bg-stone-200 hover:text-stone-900"
-            >
-              <span
-                className="h-1.5 w-1.5 rounded-full"
-                style={{ backgroundColor: p.color, opacity: 0.4 }}
-              />
-              {p.shortName}
-            </Link>
-          ))}
-        </div>
+        <details className="mt-4">
+          <summary className="cursor-pointer text-sm font-medium text-[#1a56db] hover:underline">
+            Show all {silent.length}
+          </summary>
+          <ul className="mt-3 gap-x-8 text-sm sm:columns-2">
+            {silent.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/proposals/${p.slug}`}
+                  className="inline-block py-1 text-stone-700 hover:underline"
+                >
+                  {p.shortName}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
       </div>
 
       <div className="mt-12">

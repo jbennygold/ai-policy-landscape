@@ -34,7 +34,7 @@ const topics = [
   },
   {
     href: "/verification",
-    title: "Verification",
+    title: "Who checks the labs",
     body: "Who would evaluate frontier developers, who picks the evaluators, and who pays them.",
   },
   {
@@ -65,11 +65,10 @@ export default function Home() {
           className="max-w-3xl text-4xl font-bold tracking-tight text-stone-900 sm:text-5xl"
           style={{ fontFamily: "var(--font-serif)" }}
         >
-          Mapping the AI Regulation Landscape
+          Compare {`${proposals.length} U.S. AI policy proposals`}
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
-          {proposals.length} U.S. proposals for governing AI since{" "}
-          {monthYear(firstDate)}, from the White House, Congress, the states, AI
+          Proposals for governing AI since {monthYear(firstDate)}, from the White House, Congress, the states, AI
           companies, and advocacy groups, compared on who would regulate, what
           they would cover, and who would bear the cost.
         </p>

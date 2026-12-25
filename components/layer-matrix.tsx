@@ -2,6 +2,7 @@ import Link from "next/link";
 import { proposals } from "@/data/proposals";
 import { layers, incidenceMeta } from "@/data/layers";
 import type { IncidenceLevel } from "@/lib/types";
+import { RowLink } from "@/components/row-link";
 
 function IncidenceCell({
   level,
@@ -77,9 +78,10 @@ export function LayerMatrix() {
         </thead>
         <tbody>
           {proposals.map((p) => (
-            <tr
+            <RowLink
               key={p.slug}
-              className="border-b border-stone-200 align-middle hover:bg-stone-50"
+              href={`/proposals/${p.slug}`}
+              className="border-b border-stone-200 align-middle"
             >
               <th scope="row" className="px-3 py-2.5 text-left font-normal">
                 <Link
@@ -101,7 +103,7 @@ export function LayerMatrix() {
                 />
               ))}
               <td className="px-3 py-2.5 text-stone-600">{p.layers.base}</td>
-            </tr>
+            </RowLink>
           ))}
         </tbody>
       </table>

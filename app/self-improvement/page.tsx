@@ -12,7 +12,7 @@ export default function SelfImprovementPage() {
   return (
     <div className="mx-auto max-w-5xl px-6 py-12">
       <SectionHeading
-        title="Regulating Recursive Self-Improvement"
+        title="Self-Improvement"
         subtitle="How each proposal would measure, check, stop, or limit AI that builds AI"
       />
       <RsiComparison />

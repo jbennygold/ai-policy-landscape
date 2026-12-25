@@ -3,7 +3,6 @@ import Link from "next/link";
 import { proposals } from "@/data/proposals";
 import { charts } from "@/data/charts";
 import { Chart2x2 } from "@/components/chart-2x2";
-import { ProposalBadge } from "@/components/proposal-badge";
 import { LayerIncidence } from "@/components/layer-incidence";
 import { frontierFamily } from "@/data/families";
 import { podcastQuotes } from "@/data/podcast-quotes";
@@ -37,14 +36,16 @@ export default async function ProposalPage({
       ? "is related to"
       : null;
 
+  // Badges mark the exceptions: most entries are published but not law.
+  const badge =
+    proposal.instrument === "state-law"
+      ? "Enacted"
+      : proposal.sources.some((s) => s.kind === "text")
+        ? null
+        : "No published text";
+
   return (
     <div className="mx-auto max-w-3xl px-6 py-12">
-      {/* Accent bar */}
-      <div
-        className="mb-8 h-2 w-full rounded"
-        style={{ backgroundColor: proposal.color }}
-      />
-
       <p className="font-mono text-sm text-[#78716c]">
         {proposal.sponsor} &middot; {proposal.year}
       </p>
@@ -56,9 +57,11 @@ export default async function ProposalPage({
         {proposal.name}
       </h1>
 
-      <div className="mt-4">
-        <ProposalBadge proposal={proposal} />
-      </div>
+      {badge && (
+        <p className="mt-4 inline-block rounded border border-stone-300 bg-white px-2 py-0.5 text-xs font-medium text-stone-700">
+          {badge}
+        </p>
+      )}
 
       <Sources sources={proposal.sources} />
 

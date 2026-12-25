@@ -11,7 +11,7 @@ export function Revisions({ proposal }: { proposal: Proposal }) {
           className="mt-10 rounded-lg border border-[#e7e5e4] bg-white p-6"
         >
           <p className="font-mono text-xs uppercase tracking-wide text-stone-400">
-            Direction of travel &middot; {formatIntroduced(r.date)}
+            What changed &middot; {formatIntroduced(r.date)}
           </p>
           <h2
             className="mt-1 text-xl font-semibold text-stone-900"

@@ -17,11 +17,12 @@ import type { OversightLevel, Proposal, Theme } from "@/lib/types";
 import { SectionHeading } from "@/components/section-heading";
 import { DateStrip } from "@/components/trends/date-strip";
 import { ShareTable } from "@/components/trends/share-table";
+import { RowLink } from "@/components/row-link";
 
 export const metadata = {
   title: "Trends | AI Policy Landscape",
   description:
-    "Direction of travel: how the AI proposals on this map have changed over time — in what they address, how much oversight they seek, and whether they carry legal text.",
+    "How the AI proposals on this map have changed over time — in what they address, how much oversight they seek, and whether they carry legal text.",
 };
 
 assertTrendData(proposals);
@@ -168,7 +169,7 @@ export default function TrendsPage() {
     <div className="mx-auto max-w-5xl px-6 py-12">
       <div className="max-w-3xl">
         <h1 className="font-serif text-4xl font-bold text-stone-900">
-          Direction of Travel
+          Trends
         </h1>
         <p className="mt-2 text-lg text-[#78716c]">
           How the proposals on this map have changed over time
@@ -258,7 +259,6 @@ export default function TrendsPage() {
           markers={markers}
           ariaLabel="Frontier-safety proposals by date and oversight level"
         />
-        <Legend />
         <dl className="mt-6 grid gap-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
           {ladderLevels.map((level) => (
             <div key={level}>
@@ -291,7 +291,6 @@ export default function TrendsPage() {
           domain={domain}
           ariaLabel="Proposals by date and preemption stance"
         />
-        <Legend />
       </div>
 
       <div className="mt-14">
@@ -334,7 +333,11 @@ export default function TrendsPage() {
             </thead>
             <tbody>
               {sorted.map((p) => (
-                <tr key={p.slug} className="border-b border-stone-200 hover:bg-stone-50">
+                <RowLink
+                  key={p.slug}
+                  href={`/proposals/${p.slug}`}
+                  className="border-b border-stone-200"
+                >
                   <td className="whitespace-nowrap px-3 py-2.5 tabular-nums text-stone-600">
                     {formatIntroduced(p.introduced)}
                   </td>
@@ -352,7 +355,7 @@ export default function TrendsPage() {
                   <td className="px-3 py-2.5 text-stone-600">
                     {p.oversight === "none" ? "—" : oversightMeta[p.oversight].label}
                   </td>
-                </tr>
+                </RowLink>
               ))}
             </tbody>
           </table>

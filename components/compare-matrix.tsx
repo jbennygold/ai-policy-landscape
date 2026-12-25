@@ -34,27 +34,23 @@ const rows = proposals.map((p) => {
 
 function Mark({
   level,
-  color,
   noted = false,
 }: {
   level: CompareLevel;
-  color: string;
   /** Flags a "no" that comes with an explanation, so it doesn't read as silence. */
   noted?: boolean;
 }) {
   if (level === "yes")
     return (
       <span
-        className="inline-block h-3 w-3 rounded-full"
-        style={{ backgroundColor: color }}
+        className="inline-block h-3 w-3 shrink-0 rounded-full bg-stone-700"
         aria-label={levelLabel.yes}
       />
     );
   if (level === "partial")
     return (
       <span
-        className="inline-block h-3 w-3 rounded-full border-2 bg-white"
-        style={{ borderColor: color }}
+        className="inline-block h-3 w-3 shrink-0 rounded-full border-2 border-stone-700 bg-white"
         aria-label={levelLabel.partial}
       />
     );
@@ -127,17 +123,17 @@ export function CompareMatrix() {
 
       <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs text-stone-500">
         <span className="inline-flex items-center gap-1.5">
-          <Mark level="yes" color="#57534e" /> Does it
+          <Mark level="yes" /> Does it, with a mechanism to back it
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <Mark level="partial" color="#57534e" /> Partly: voluntary, advisory,
-          narrow, or no mechanism
+          <Mark level="partial" /> Partly: voluntary, advisory, narrow,
+          one option among several, or no mechanism
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <Mark level="no" color="#57534e" /> No, or doesn&apos;t meet the bar
+          <Mark level="no" /> No, or doesn&apos;t meet the bar
         </span>
         <span className="inline-flex items-center gap-2.5">
-          <Mark level="no" color="#57534e" noted /> No, with a note in the row
+          <Mark level="no" noted /> No, with a note in the row
         </span>
         <span>Click a column to sort by it, or a row to see the reasoning.</span>
       </div>
@@ -163,7 +159,10 @@ export function CompareMatrix() {
                     >
                       <span className="block whitespace-nowrap text-[11px] font-semibold leading-tight [writing-mode:vertical-rl] rotate-180 sm:whitespace-normal sm:text-xs sm:[writing-mode:horizontal-tb] sm:rotate-0">
                         {c.label}
-                        {active ? " ↓" : ""}
+                        {/* Always takes up space, so sorting doesn't shift the columns. */}
+                        <span aria-hidden="true" className={active ? "" : "invisible"}>
+                          &nbsp;↓
+                        </span>
                       </span>
                       <span
                         className={`mt-1 hidden text-[11px] font-normal sm:block ${
@@ -205,30 +204,22 @@ export function CompareMatrix() {
                         isOpen ? "bg-stone-50" : "bg-white group-hover:bg-stone-50"
                       }`}
                     >
-                      <span className="flex items-center gap-1.5">
-                        <button
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            toggle(r.p.slug);
-                          }}
-                          aria-expanded={isOpen}
-                          aria-label={`${isOpen ? "Hide" : "Show"} details for ${r.p.shortName}`}
-                          className="hidden w-3 shrink-0 text-xs text-stone-400 sm:inline"
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          toggle(r.p.slug);
+                        }}
+                        aria-expanded={isOpen}
+                        className="flex cursor-pointer items-baseline gap-1.5 text-left font-medium text-stone-900"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="w-3 shrink-0 text-base leading-none text-stone-500"
                         >
                           {isOpen ? "▾" : "▸"}
-                        </button>
-                        <Link
-                          href={`/proposals/${r.p.slug}`}
-                          onClick={(e) => e.stopPropagation()}
-                          className="inline-flex items-center gap-1.5 font-medium text-stone-900 hover:underline"
-                        >
-                          <span
-                            className="h-1.5 w-1.5 shrink-0 rounded-full"
-                            style={{ backgroundColor: r.p.color }}
-                          />
-                          {r.p.shortName}
-                        </Link>
-                      </span>
+                        </span>
+                        {r.p.shortName}
+                      </button>
                     </th>
                     {compareColumns.map((c) => (
                       <td
@@ -238,7 +229,6 @@ export function CompareMatrix() {
                       >
                         <Mark
                           level={r.cells[c.key].level}
-                          color={r.p.color}
                           noted={!!r.cells[c.key].note}
                         />
                       </td>
@@ -256,7 +246,7 @@ export function CompareMatrix() {
                             return (
                               <div key={c.key} className="flex gap-2">
                                 <span className="mt-0.5 w-3 shrink-0 text-center">
-                                  <Mark level={cell.level} color={r.p.color} />
+                                  <Mark level={cell.level} />
                                 </span>
                                 <div>
                                   <dt className="text-xs font-semibold text-stone-700">
@@ -270,6 +260,12 @@ export function CompareMatrix() {
                             );
                           })}
                         </dl>
+                        <Link
+                          href={`/proposals/${r.p.slug}`}
+                          className="mt-4 inline-block text-sm font-medium text-[#1a56db] hover:underline"
+                        >
+                          Read the full entry &rarr;
+                        </Link>
                       </td>
                     </tr>
                   )}

@@ -27,7 +27,7 @@ export interface Family {
 
 export const frontierFamily: Family = {
   slug: "frontier",
-  title: "The Frontier Framework Family",
+  title: "Frontier Bills",
   subtitle:
     "Eleven proposals built on one design, and how they differ on who checks, who can stop a model, and what states keep",
   intro: [
