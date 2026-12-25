@@ -1,5 +1,5 @@
 import { proposals } from "@/data/proposals";
-import { ProposalCard } from "@/components/proposal-card";
+import { ProposalList } from "@/components/proposal-list";
 import { SectionHeading } from "@/components/section-heading";
 import { monthValue } from "@/data/trends";
 
@@ -15,11 +15,7 @@ export default function ProposalsPage() {
         title="All Proposals"
         subtitle={`${proposals.length} approaches to governing AI in the United States`}
       />
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-        {byRecent.map((p) => (
-          <ProposalCard key={p.slug} proposal={p} />
-        ))}
-      </div>
+      <ProposalList proposals={byRecent} />
     </div>
   );
 }

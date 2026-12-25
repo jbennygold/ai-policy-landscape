@@ -58,6 +58,8 @@ export interface Proposal {
    */
   introduced: string;
   instrument: Instrument;
+  /** Card label, when the instrument's usual label would misdescribe the entry. */
+  formLabel?: string;
   /**
    * Where a reader can check the proposal against its source, legislative or
    * full official text first. Required so that every entry can be re-verified
@@ -70,6 +72,8 @@ export interface Proposal {
   preemption: PreemptionStance;
   color: string;
   primaryFrame: string;
+  /** One plain sentence for cards and lists: what it would do, in at most about 30 words. */
+  oneLiner: string;
   summary: string;
   keyProvisions: string[];
   regulatoryPhilosophy: string;

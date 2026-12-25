@@ -6,13 +6,13 @@ import { proposals } from "@/data/proposals";
 import {
   compareCells,
   compareColumns,
-  compareStatuses,
   statusOf,
   type CompareCell,
   type CompareKey,
   type CompareLevel,
   type CompareStatus,
 } from "@/data/compare";
+import { StatusFilter } from "@/components/status-filter";
 
 const levelScore: Record<CompareLevel, number> = { yes: 2, partial: 1, no: 0 };
 const levelLabel: Record<CompareLevel, string> = {
@@ -123,24 +123,7 @@ export function CompareMatrix() {
 
   return (
     <div>
-      <div className="flex flex-wrap items-center gap-2">
-        {[{ key: "all" as const, label: "All proposals" }, ...compareStatuses].map(
-          (s) => (
-            <button
-              key={s.key}
-              onClick={() => setStatus(s.key)}
-              aria-pressed={status === s.key}
-              className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
-                status === s.key
-                  ? "bg-stone-900 text-white"
-                  : "border border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
-              }`}
-            >
-              {s.label}
-            </button>
-          )
-        )}
-      </div>
+      <StatusFilter value={status} onChange={setStatus} />
 
       <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs text-stone-500">
         <span className="inline-flex items-center gap-1.5">
