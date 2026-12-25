@@ -10,6 +10,8 @@ const SIZES = {
   default: { w: 600, h: 500, pad: 60 },
   wide: { w: 960, h: 640, pad: 50 },
   phone: { w: 390, h: 440, pad: 40 },
+  /** For phones, with room for every label at a readable size. */
+  tall: { w: 342, h: 740, pad: 36 },
 };
 
 interface PlacedLabel {
@@ -112,7 +114,7 @@ export function Chart2x2({
   const midX = W / 2;
   const midY = H / 2;
   const dotR = compact ? 5 : 7;
-  const fontSize = size === "wide" ? 11 : 10;
+  const fontSize = size === "wide" || size === "tall" ? 11 : 10;
 
   const dots = (
     points ??

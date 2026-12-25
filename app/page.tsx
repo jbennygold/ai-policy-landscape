@@ -3,6 +3,7 @@ import { proposals } from "@/data/proposals";
 import { dimensions } from "@/data/dimensions";
 import { charts } from "@/data/charts";
 import { monthValue } from "@/data/trends";
+import { CollapsiblePoint } from "@/components/collapsible-point";
 import { ProposalCard } from "@/components/proposal-card";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -96,130 +97,103 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="rounded-lg border border-[#e7e5e4] bg-white p-6">
             <h3
-              className="text-lg font-semibold text-stone-900 mb-4"
+              className="text-lg font-semibold text-stone-900 mb-2 md:mb-4"
               style={{ fontFamily: "var(--font-serif)" }}
             >
               Areas of Broad Agreement
             </h3>
-            <ul className="space-y-5 text-sm leading-relaxed text-stone-600">
-              <li>
-                <h4 className="font-semibold text-stone-900">Frontier safety basics</h4>
-                <p className="mt-1">
-                  Every frontier-safety proposal builds on the same skeleton: a
-                  published safety framework, a report when a new model ships,
-                  and incident reporting on a short clock. The state laws use
-                  California&apos;s $500M revenue line for their heaviest
-                  duties, while the newer federal texts, and California&apos;s
-                  AB 1, have moved to compute and spending tests.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">Child safety</h4>
-                <p className="mt-1">
-                  Child safety is the area of greatest bipartisan alignment and
-                  the most likely candidate for near-term legislation. The White
-                  House framework, the Blackburn draft, and CHT&apos;s roadmap
-                  all prioritize it, and California regulates companion
-                  chatbots in a separate law, SB 243.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">Transparency</h4>
-                <p className="mt-1">
-                  Even the lightest-touch proposals endorse some form of
-                  transparency. The debate is over whether transparency alone is
-                  sufficient or must be paired with pre-deployment testing or
-                  liability.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">Workers</h4>
-                <p className="mt-1">
-                  The proposals that address the economy agree that AI-driven
-                  workforce disruption needs a response. The disagreement is
-                  over mechanism: reporting, redistribution, public jobs, or
-                  structural intervention. Most frontier-safety bills say
-                  nothing about workers.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">Digital replicas</h4>
-                <p className="mt-1">
-                  Digital replicas need a federal rule. The White House and the
-                  Blackburn draft both back federal protection for voice and
-                  likeness. On training data they split: the White House leaves
-                  fair use to the courts, while Blackburn&apos;s draft declares
-                  unlicensed training is not fair use.
-                </p>
-              </li>
+            <ul className="text-sm leading-relaxed text-stone-600 md:space-y-5">
+              <CollapsiblePoint title="Frontier safety basics">
+                Every frontier-safety proposal builds on the same skeleton: a
+                published safety framework, a report when a new model ships,
+                and incident reporting on a short clock. The state laws use
+                California&apos;s $500M revenue line for their heaviest
+                duties, while the newer federal texts, and California&apos;s
+                AB 1, have moved to compute and spending tests.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="Child safety">
+                Child safety is the area of greatest bipartisan alignment and
+                the most likely candidate for near-term legislation. The White
+                House framework, the Blackburn draft, and CHT&apos;s roadmap
+                all prioritize it, and California regulates companion
+                chatbots in a separate law, SB 243.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="Transparency">
+                Even the lightest-touch proposals endorse some form of
+                transparency. The debate is over whether transparency alone is
+                sufficient or must be paired with pre-deployment testing or
+                liability.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="Workers">
+                The proposals that address the economy agree that AI-driven
+                workforce disruption needs a response. The disagreement is
+                over mechanism: reporting, redistribution, public jobs, or
+                structural intervention. Most frontier-safety bills say
+                nothing about workers.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="Digital replicas">
+                Digital replicas need a federal rule. The White House and the
+                Blackburn draft both back federal protection for voice and
+                likeness. On training data they split: the White House leaves
+                fair use to the courts, while Blackburn&apos;s draft declares
+                unlicensed training is not fair use.
+              </CollapsiblePoint>
             </ul>
           </div>
           <div className="rounded-lg border border-[#e7e5e4] bg-white p-6">
             <h3
-              className="text-lg font-semibold text-stone-900 mb-4"
+              className="text-lg font-semibold text-stone-900 mb-2 md:mb-4"
               style={{ fontFamily: "var(--font-serif)" }}
             >
               Areas of Sharp Disagreement
             </h3>
-            <ul className="space-y-5 text-sm leading-relaxed text-stone-600">
-              <li>
-                <h4 className="font-semibold text-stone-900">State preemption</h4>
-                <p className="mt-1">
-                  Federal preemption of state AI laws is the deepest divide.
-                  The White House wants states barred from regulating AI
-                  development. OpenAI and Anthropic accept preemption only in
-                  exchange for a strong federal regime. The newest frontier
-                  texts — the SAFE AI Act, FRONTIER 2.0, and California&apos;s
-                  plan — set a federal floor instead, and Blackburn&apos;s draft
-                  preempts only conflicting state law.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">Who can stop a model, and when</h4>
-                <p className="mt-1">
-                  Cantwell would bar release
-                  until an independent audit passes, California&apos;s AB 1
-                  until a state-assigned evaluator has tested the model,
-                  Jayapal would require
-                  federal approval after government testing, Sanders and Casar
-                  would pause all training above 10^25 operations until a new
-                  Department of AI can approve models, and
-                  Blackburn&apos;s draft bars deployment by developers that skip
-                  its evaluation program. Microsoft&apos;s December plan asks
-                  for authority to halt and delay a dangerous release. FRONTIER,
-                  SAFE, Kelly&apos;s Examiner Act, the Banks–Kim visibility bill,
-                  and the Kill Switch Act give the executive emergency powers
-                  instead, and the
-                  state laws and OpenAI&apos;s blueprint rely on disclosure and
-                  evaluation with no power to block.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">The economic structure of AI</h4>
-                <p className="mt-1">
-                  Sanders&apos; moratorium has no
-                  analog elsewhere. Jayapal would bar one company from owning both
-                  AI infrastructure and AI systems, and Sanders has said OpenAI
-                  should be broken up. The proposals that would pay
-                  displaced workers disagree on who pays: Kelly taxes ads, AI
-                  output, and excess profits, Casar taxes tokens, Bores
-                  proposes equity warrants, and Sanders a public equity stake.
-                  The White House and Blackburn contain no redistribution
-                  provisions.
-                </p>
-              </li>
-              <li>
-                <h4 className="font-semibold text-stone-900">The role of liability</h4>
-                <p className="mt-1">
-                  The Blackburn draft creates developer
-                  and deployer liability with a federal cause of action, and
-                  the CLAIM Act and the SAFE AI Act would make developers liable
-                  for their models&apos; conduct regardless of the care they
-                  took. The White House prefers existing law and would bar
-                  states from penalizing developers for third parties&apos;
-                  unlawful conduct.
-                </p>
-              </li>
+            <ul className="text-sm leading-relaxed text-stone-600 md:space-y-5">
+              <CollapsiblePoint title="State preemption">
+                Federal preemption of state AI laws is the deepest divide.
+                The White House wants states barred from regulating AI
+                development. OpenAI and Anthropic accept preemption only in
+                exchange for a strong federal regime. The newest frontier
+                texts — the SAFE AI Act, FRONTIER 2.0, and California&apos;s
+                plan — set a federal floor instead, and Blackburn&apos;s draft
+                preempts only conflicting state law.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="Who can stop a model, and when">
+                Cantwell would bar release
+                until an independent audit passes, California&apos;s AB 1
+                until a state-assigned evaluator has tested the model,
+                Jayapal would require
+                federal approval after government testing, Sanders and Casar
+                would pause all training above 10^25 operations until a new
+                Department of AI can approve models, and
+                Blackburn&apos;s draft bars deployment by developers that skip
+                its evaluation program. Microsoft&apos;s December plan asks
+                for authority to halt and delay a dangerous release. FRONTIER,
+                SAFE, Kelly&apos;s Examiner Act, the Banks–Kim visibility bill,
+                and the Kill Switch Act give the executive emergency powers
+                instead, and the
+                state laws and OpenAI&apos;s blueprint rely on disclosure and
+                evaluation with no power to block.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="The economic structure of AI">
+                Sanders&apos; moratorium has no
+                analog elsewhere. Jayapal would bar one company from owning both
+                AI infrastructure and AI systems, and Sanders has said OpenAI
+                should be broken up. The proposals that would pay
+                displaced workers disagree on who pays: Kelly taxes ads, AI
+                output, and excess profits, Casar taxes tokens, Bores
+                proposes equity warrants, and Sanders a public equity stake.
+                The White House and Blackburn contain no redistribution
+                provisions.
+              </CollapsiblePoint>
+              <CollapsiblePoint title="The role of liability">
+                The Blackburn draft creates developer
+                and deployer liability with a federal cause of action, and
+                the CLAIM Act and the SAFE AI Act would make developers liable
+                for their models&apos; conduct regardless of the care they
+                took. The White House prefers existing law and would bar
+                states from penalizing developers for third parties&apos;
+                unlawful conduct.
+              </CollapsiblePoint>
             </ul>
           </div>
         </div>

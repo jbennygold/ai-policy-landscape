@@ -133,7 +133,12 @@ export default function VerificationPage() {
       <section className="mt-14">
         <H2>Who chooses, who checks, who pays</H2>
         <div className="mt-5 grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,600px)_1fr]">
-          <Chart2x2 chart={verificationChart} proposals={proposals} points={points} />
+          <div className="hidden sm:block">
+            <Chart2x2 chart={verificationChart} proposals={proposals} points={points} />
+          </div>
+          <div className="sm:hidden">
+            <Chart2x2 chart={verificationChart} proposals={proposals} points={points} size="tall" />
+          </div>
           <div>
             <p className="text-xs font-medium uppercase tracking-wide text-stone-500">
               Color: who pays
