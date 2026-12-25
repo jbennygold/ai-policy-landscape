@@ -1380,7 +1380,7 @@ export const proposals: Proposal[] = [
     sponsor:
       "Senate Majority Leader John Thune (R-SD), Sen. Amy Klobuchar (D-MN), and Commerce Chair Ted Cruz (R-TX)",
     year: "2026",
-    introduced: "2026-09-11",
+    introduced: "2026-07-30",
     instrument: "draft-bill",
     sources: [
       {
