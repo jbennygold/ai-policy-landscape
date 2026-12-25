@@ -147,7 +147,7 @@ export const frontierFamily: Family = {
         coverage: "Frontier developers (thresholds not reported)",
         checks: "Developers test their own models and present results to Commerce, reportedly for deployment approval",
         incidents: "Prompt notice of significant capability advances (incident clock not reported)",
-        stop: "A federal court, on Commerce's application, for a developer that fails its risk-management obligations",
+        stop: "A federal court, at the government's request, for a developer that fails its risk-management duties, as reported; extent still being negotiated",
         preemption: "State catastrophic-risk laws; scope contested",
       },
     },

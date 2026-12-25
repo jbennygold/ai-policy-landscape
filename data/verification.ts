@@ -185,7 +185,7 @@ export const verificationRows: VerificationRow[] = [
     pays: "The developer",
     access: "Results presented to the Commerce Secretary",
     standard: "A legal duty of care to manage catastrophic risks",
-    findings: "Commerce may go to court to stop a release, as reported",
+    findings: "Commerce could go to court to stop a release, as reported; extent still being negotiated",
     publicSees: "Unknown; the text is unpublished",
     chart: { x: 22, y: 18 },
   },

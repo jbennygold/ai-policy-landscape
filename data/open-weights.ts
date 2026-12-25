@@ -226,12 +226,12 @@ export const openWeightRows: OpenWeightRow[] = [
   // Liability and tax
   {
     slug: "trahan-claim",
-    status: "House discussion draft, Oct 7, 2026",
+    status: "House bill H.R. 11312 and Senate bill S. 5886, Dec 9, 2026",
     stance: "liability",
     modifiers:
-      "A developer has a defense where a user or modifier was at fault, which leaves fine-tuners exposed under ordinary law",
+      "Whoever modifies the weights and substantially changes a capability or behavior is the liable developer, in place of the original one, for injuries arising from the change",
     release:
-      "Not addressed; the drafters are considering changes for developers who may be hard to trace",
+      "Does not restrict publication",
     afterRelease: "Liability follows harm, wherever the model runs",
   },
   {

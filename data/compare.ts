@@ -276,7 +276,7 @@ export const compareCells: Record<ProposalSlug, Record<CompareKey, CompareCell>>
     limitsRsi: n(),
     tracksRsi: n(),
     predeploy: p("Developers test their own models and present results to Commerce"),
-    killSwitch: y("Commerce can seek a court injunction blocking a release"),
+    killSwitch: y("Reported: Commerce could seek a court injunction; extent still being negotiated"),
     verification: p("Self-testing reviewed by Commerce"),
     childSafety: n("Not reported"),
     preemption: y("Preempts state catastrophic-risk laws; scope contested"),

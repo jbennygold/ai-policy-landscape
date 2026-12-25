@@ -58,6 +58,7 @@ machine only, because the documents are copyrighted.
 - reporting: [Reuters (via The Star), citing Politico, Oct 17, 2026](https://www.thestar.com.my/tech/tech-news/2026/10/17/anthropic-quietly-pitches-its-own-ai-safety-bill-to-lawmakers-politico-reports): link only
 - reporting: [Semafor: leaked bill sparks backlash, Oct 20, 2026](https://www.semafor.com/article/10/20/2026/anthropics-leaked-ai-bill-sparks-backlash): link only
 - official: [Anthropic's Advanced AI Framework, which the draft reflects](https://www.anthropic.com/policy-on-the-ai-exponential/aaif): `local/anthropic-draft/anthropics-advanced-ai-framework-which-the-draft-reflects.txt` (saved locally 2026-12-23)
+- reporting: [PPC Land: draft bill would let courts halt AI models for 45 days](https://ppc.land/draft-bill-tied-to-anthropic-would-let-courts-halt-ai-models-for-45-days/): link only
 
 ## msft-safety-plan: Microsoft — AI Safety Can't Wait: Five Steps for Bold Action
 
@@ -80,6 +81,7 @@ machine only, because the documents are copyrighted.
 - text: [AI AGENT Act bill text (PDF)](https://www.warner.senate.gov/wp-content/uploads/2026/07/AI-AGENT-v260721.pdf): `warner/ai-agent-act-bill-text.txt` (saved 2026-12-23)
 - official: [A Framework for America's AI Future: agenda booklet (PDF)](https://www.warner.senate.gov/wp-content/uploads/2026/07/FINAL-AI-Framework-Booklet.pdf): `warner/a-framework-for-americas-ai-future-agenda-booklet.txt` (saved 2026-12-23)
 - official: [Press release rolling out the agenda (Jul 21, 2026)](https://www.warner.senate.gov/newsroom/press-releases/warner-rolls-out-comprehensive-ai-legislative-agenda-focused-on-responsible-innovation-workers-and-national-security/): `warner/press-release-rolling-out-the-agenda-jul-21-2026.txt` (saved 2026-12-23)
+- text: [Secure AI Development Act bill text (PDF)](https://www.warner.senate.gov/wp-content/uploads/2026/07/BAG26E21.pdf): not fetched yet
 
 ## warner-s5576: Artificial Intelligence Risk Management and Security Act of 2026 (S. 5576)
 
@@ -92,9 +94,13 @@ machine only, because the documents are copyrighted.
 
 ## thune-klobuchar: Thune–Klobuchar–Cruz Frontier AI Safety Bill (Senate draft)
 
+- reporting: [Punchbowl News: Thune's AI plan clashes with Anthropic (Jul 30, 2026)](https://punchbowl.news/article/tech/thune-anthropic/): link only
 - reporting: [Semafor: bipartisan AI safety bill gains momentum (Sep 10, 2026)](https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill): link only
 - reporting: [Reuters (via The Star): negotiators consider requiring AI firms to mitigate major risks](https://www.thestar.com.my/tech/tech-news/2026/09/12/us-senate-negotiators-consider-requiring-ai-firms-to-mitigate-known-major-risks): link only
 - reporting: [Nextgov: lawmakers clash on safety testing language](https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/): link only
+- reporting: [Reuters (via The Star): senators weigh requiring AI giants to commit to preventing catastrophe (Sep 15, 2026)](https://www.thestar.com.my/tech/tech-news/2026/09/15/us-senators-weigh-requiring-ai-giants-to-commit-to-preventing-catastrophe): link only
+- reporting: [Semafor: bipartisan AI safety talks stall out in Senate (Sep 29, 2026)](https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate): link only
+- reporting: [Tech Policy Press: September 2026 roundup, on the advocacy groups' letter](https://www.techpolicy.press/september-2026-us-tech-policy-roundup): link only
 
 ## bores-dividend: Alex Bores — The AI Dividend
 
@@ -111,6 +117,8 @@ machine only, because the documents are copyrighted.
 - text: [Report: The Big Tech Oligarchs' War Against Workers (PDF)](https://www.sanders.senate.gov/wp-content/uploads/10.6.2025-The-Big-Tech-Oligarchs-War-Against-Workers.pdf): `sanders/report-the-big-tech-oligarchs-war-against-workers.txt` (saved 2026-12-23)
 - text: [AI Data Center Moratorium Act text (PDF)](https://www.sanders.senate.gov/wp-content/uploads/AI-Data-Center-Moratorium.-FINAL-Text.pdf): `sanders/ai-data-center-moratorium-act-text.txt` (saved 2026-12-23)
 - official: [Press release on the report](https://www.sanders.senate.gov/press-releases/news-sanders-releases-report-on-big-tech-oligarchs-war-against-workers-warns-ai-could-eliminate-nearly-100-million-u-s-jobs/): `sanders/press-release-on-the-report.txt` (saved 2026-12-23)
+- text: [American A.I. Sovereign Wealth Fund Act (S. 4825) text](https://www.govinfo.gov/content/pkg/BILLS-119s4825is/html/BILLS-119s4825is.htm): `sanders/american-a-i-sovereign-wealth-fund-act-s-4825-text.txt` (saved 2026-12-25)
+- reporting: [PC Gamer on Sanders' Axios interview: OpenAI should be broken up (Oct 2025)](https://www.pcgamer.com/software/ai/senator-bernie-sanders-thinks-openai-should-be-broken-up-and-worries-about-the-onslaught-of-ai-its-like-a-meteor-coming-to-this-planet-we-gotta-be-prepared-to-deal-with-it-in-all-of-its-complexity): link only
 
 ## sanders-casar-asi-ban: Ban Artificial Superintelligence Act of 2026 (S. 5493 / H.R. 10538)
 
@@ -234,11 +242,13 @@ machine only, because the documents are copyrighted.
 - official: [Hawley press release (Oct 1, 2026)](https://www.hawley.senate.gov/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act/): `hawley-murphy/hawley-press-release-oct-1-2026.txt` (saved 2026-12-23)
 - reporting: [Nextgov coverage](https://www.nextgov.com/artificial-intelligence/2026/10/ai-firms-should-be-held-liable-their-models-actions-lawmakers-say/416374/): link only
 
-## trahan-claim: Rep. Lori Trahan — CLAIM Act (Clear Liability for Artificial Intelligence Misconduct), discussion draft
+## trahan-claim: Rep. Lori Trahan — CLAIM Act (Clear Liability for Artificial Intelligence Misconduct Act, H.R. 11312 / S. 5886)
 
-- text: [Discussion draft text (PDF)](https://trahan.house.gov/uploadedfiles/claim_act_final.pdf): `trahan-claim/discussion-draft-text.txt` (saved 2026-12-23)
+- text: [H.R. 11312 as introduced (Dec 9, 2026)](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm): `trahan-claim/h-r-11312-as-introduced-dec-9-2026.txt` (saved 2026-12-25)
+- text: [S. 5886 as introduced (Dec 9, 2026)](https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm): `trahan-claim/s-5886-as-introduced-dec-9-2026.txt` (saved 2026-12-25)
 - official: [Press release on the discussion draft (Oct 7, 2026)](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3861): `trahan-claim/press-release-on-the-discussion-draft-oct-7-2026.txt` (saved 2026-12-23)
 - official: [Press release on bicameral introduction (Dec 9, 2026)](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878): `trahan-claim/press-release-on-bicameral-introduction-dec-9-2026.txt` (saved 2026-12-23)
+- reporting: [Inside AI Policy: law professor who helped write the CLAIM Act considers open-weight change (Oct 8, 2026; opening paragraphs free)](https://mail.insideaipolicy.com/ai-daily-news/law-professor-who-helped-write-trahan-s-claim-act-considers-tweak-address-open-weight): link only
 
 ## jayapal-charter: Rep. Pramila Jayapal — National AI Charter Act Framework
 

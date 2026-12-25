@@ -1384,6 +1384,11 @@ export const proposals: Proposal[] = [
     instrument: "draft-bill",
     sources: [
       {
+        label: "Punchbowl News: Thune's AI plan clashes with Anthropic (Jul 30, 2026)",
+        url: "https://punchbowl.news/article/tech/thune-anthropic/",
+        kind: "reporting",
+      },
+      {
         label: "Semafor: bipartisan AI safety bill gains momentum (Sep 10, 2026)",
         url: "https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill",
         kind: "reporting",
@@ -1403,6 +1408,16 @@ export const proposals: Proposal[] = [
         url: "https://www.thestar.com.my/tech/tech-news/2026/09/15/us-senators-weigh-requiring-ai-giants-to-commit-to-preventing-catastrophe",
         kind: "reporting",
       },
+      {
+        label: "Semafor: bipartisan AI safety talks stall out in Senate (Sep 29, 2026)",
+        url: "https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate",
+        kind: "reporting",
+      },
+      {
+        label: "Tech Policy Press: September 2026 roundup, on the advocacy groups' letter",
+        url: "https://www.techpolicy.press/september-2026-us-tech-policy-roundup",
+        kind: "reporting",
+      },
     ],
     themes: ["frontier-safety"],
     oversight: "intervention",
@@ -1412,17 +1427,17 @@ export const proposals: Proposal[] = [
     oneLiner:
       "Reported to impose a duty of care for catastrophic risks, let the government block some models subject to court challenge, and preempt state laws on the same risks; the text is unpublished.",
     summary:
-      "A bipartisan Senate frontier-safety bill negotiated through the summer of 2026 by the Majority Leader, the Commerce Committee chair, and Sen. Klobuchar, building on the Thune–Klobuchar AI Research, Innovation, and Accountability Act that cleared committee in the previous Congress but organized around catastrophic risk rather than that bill's risk-tiered transparency. The text has not been published or introduced; draft language circulated to stakeholders in mid-September, and its provisions are known from reporting. As reported, it would impose a legal duty of care on frontier developers to manage catastrophic risks — cyberattacks, biological and nuclear weapons, and loss of control — require them to promptly notify the Commerce Department of significant capability advances, and have developers test their own models and present the results to the Commerce Secretary, who in some accounts would approve deployment. Commerce could go to federal court to block the release of a model whose developer failed its risk-management obligations, with companies able to challenge the decision. It would preempt state laws on the same catastrophic risks. Talks stalled in late September: Cruz said any markup would have to wait for the lame duck, Klobuchar blamed the President's 'opposition to common-sense, bipartisan guardrails,' Ranking Member Cantwell opposed both the self-testing model and the preemption language, and a coalition of researchers and 19 advocacy groups wrote to Senate leaders objecting to the draft. Democrats then won control of the Senate in the November 3 elections, so in January Thune and Cruz lose the leadership and committee posts that were the draft's main asset, and Cantwell is in line to chair Commerce.",
+      "A bipartisan Senate frontier-safety bill negotiated through the summer of 2026 by the Majority Leader, the Commerce Committee chair, and Sen. Klobuchar, building on the Thune–Klobuchar AI Research, Innovation, and Accountability Act that cleared committee in the previous Congress but organized around catastrophic risk rather than that bill's risk-tiered transparency. The text has not been published or introduced; draft language circulated to stakeholders in mid-September, and its provisions are known from reporting. As reported, it would impose a legal duty of care on frontier developers to manage catastrophic risks — cyberattacks, biological and nuclear weapons, and loss of control — require them to promptly notify the Commerce Department of significant capability advances, and have developers test their own models and present the results to the Commerce Secretary, who in some accounts would approve deployment. Punchbowl reported in July that the government could go to court to block models whose developers fail their risk-management duties, with Commerce holding the injunction power. In September Reuters reported that companies could challenge a decision to block a release in federal court, and that how much power the government would have was still being negotiated. It would preempt state laws on the same catastrophic risks. Talks stalled in late September: Cruz said any markup would have to wait for the lame duck, Klobuchar blamed the President's 'opposition to common-sense, bipartisan guardrails,' Ranking Member Cantwell opposed both the self-testing model and the preemption language, and a coalition of researchers and 19 advocacy groups wrote to Senate leaders objecting to the draft. Democrats then won control of the Senate in the November 3 elections, so in January Thune and Cruz lose the leadership and committee posts that were the draft's main asset, and Cantwell is in line to chair Commerce.",
     keyProvisions: [
       "Legal duty of care on frontier developers to manage catastrophic risks, including cyberattacks, biological and nuclear weapons, and loss of control",
       "Prompt notification to the Commerce Department of significant capability advances in frontier models",
       "Developers test their own models and present the results to the Commerce Secretary; Klobuchar describes developers working 'with government experts to verify and test models'",
-      "Commerce may seek a federal court injunction blocking the release of a model whose developer has failed its risk-management obligations, and companies may challenge blocking decisions in court",
+      "As reported in July, the government could seek a court injunction blocking a model whose developer has failed its risk-management duties; as reported in September, companies could challenge a blocking decision in federal court, with the extent of the government's power still under negotiation",
       "Preemption of state laws on catastrophic AI risk, establishing a single national standard — scope contested in negotiations",
       "Text unpublished and not introduced as of early December 2026; any committee markup was deferred to the post-election lame duck",
     ],
     regulatoryPhilosophy:
-      "Liability-backed prevention through the courts. Rather than build a licensing agency, the draft converts catastrophic-risk management into a legal duty and gives the Commerce Department a judicial route to stop a release when that duty is breached. The design keeps the test in the developer's hands and puts the brake in a judge's — a structure Cruz has defended against proposals that would concentrate authority in Commerce itself. Preemption is the price of the federal duty, following the trade most federal frontier proposals now make: a real national obligation in exchange for displacing state law on the same risks.",
+      "Liability-backed prevention through the courts. Rather than build a licensing agency, the draft, as reported, converts catastrophic-risk management into a legal duty and gives the Commerce Department a judicial route to stop a release when that duty is breached, though negotiators had not settled how far that power would go. The design keeps the test in the developer's hands and puts the brake in a judge's — a structure Cruz has defended against proposals that would concentrate authority in Commerce itself. Preemption is the price of the federal duty, following the trade most federal frontier proposals now make: a real national obligation in exchange for displacing state law on the same risks.",
     strengths: [
       "Negotiated by the Majority Leader and the Commerce chair with a senior Democrat, the most senior bipartisan backing any frontier-safety text has had in the Senate",
       "A duty of care creates liability at the design stage rather than only after harm, reaching decisions made before a model ships",
@@ -1688,6 +1703,11 @@ export const proposals: Proposal[] = [
         url: "https://www.govinfo.gov/content/pkg/BILLS-119s4825is/html/BILLS-119s4825is.htm",
         kind: "text",
       },
+      {
+        label: "PC Gamer on Sanders' Axios interview: OpenAI should be broken up (Oct 2025)",
+        url: "https://www.pcgamer.com/software/ai/senator-bernie-sanders-thinks-openai-should-be-broken-up-and-worries-about-the-onslaught-of-ai-its-like-a-meteor-coming-to-this-planet-we-gotta-be-prepared-to-deal-with-it-in-all-of-its-complexity",
+        kind: "reporting",
+      },
     ],
     themes: ["economic", "infrastructure"],
     oversight: "none",
@@ -1697,21 +1717,21 @@ export const proposals: Proposal[] = [
     oneLiner:
       "Proposes a national data center moratorium, a robot tax, and a 32-hour workweek, with later bills for the moratorium and a public AI wealth fund.",
     summary:
-      "The most interventionist and structurally critical position in the current debate, treating AI governance as inseparable from questions of corporate power and wealth inequality. The October 2025 HELP Committee report and Sanders' public statements proposed a national data center moratorium, a robot tax, a shorter workweek, employee ownership, and breaking up OpenAI. Since then two of those ideas have become bill text: the Artificial Intelligence Data Center Moratorium Act (S. 4214, March 2026, with a House companion from Rep. Ocasio-Cortez) and the American A.I. Sovereign Wealth Fund Act (S. 4825, June 2026).",
+      "The most interventionist and structurally critical position in the current debate, treating AI governance as inseparable from questions of corporate power and wealth inequality. The October 2025 HELP Committee report and Sanders' public statements proposed a national data center moratorium, a robot tax, a shorter workweek, and employee ownership. Asked by Axios that month whether OpenAI should be broken up, Sanders said yes; neither the report nor the two bills listed here propose it. Since then two of those ideas have become bill text: the Artificial Intelligence Data Center Moratorium Act (S. 4214, March 2026, with a House companion from Rep. Ocasio-Cortez) and the American A.I. Sovereign Wealth Fund Act (S. 4825, June 2026).",
     keyProvisions: [
       "National moratorium on building or upgrading AI data centers until Congress enacts federal pre-release approval of AI products and protections for workers, ratepayers, the environment, and host communities (S. 4214)",
       "Export ban on AI computing hardware to countries without comparable safeguards (S. 4214)",
       "One-time tax paid in shares that gives the public 50% of the equity in AI companies with more than $200M in AI receipts, held in a sovereign wealth fund run by an Independent Commission for Democratic AI that pays out 5% a year (S. 4825)",
       "Robot tax on corporations replacing workers with machines, revenue directed to displaced workers",
-      "Break up OpenAI and other major AI companies as antidemocratic concentrations of power",
+      "Support for breaking up OpenAI, stated in an October 2025 Axios interview rather than in the report or a bill",
       "Increased employee ownership of AI companies",
       "Reduced workweek to distribute AI productivity gains",
       "Report warning AI could eliminate nearly 100 million U.S. jobs in a decade",
     ],
     regulatoryPhilosophy:
-      "Structural intervention and democratic control. Sanders views AI not as a technology policy problem but as a power and inequality problem. His proposals -- moratoriums, breakups, robot taxes, public ownership -- are tools of political economy rather than technical governance, but the moratorium bill ties the two together: the buildout stays frozen until the federal government reviews and approves AI products before release. With Rep. Ocasio-Cortez he leads the only effort in Congress to pause AI infrastructure buildout.",
+      "Structural intervention and democratic control. Sanders views AI not as a technology policy problem but as a power and inequality problem. His proposals -- moratoriums, robot taxes, public ownership -- are tools of political economy rather than technical governance, but the moratorium bill ties the two together: the buildout stays frozen until the federal government reviews and approves AI products before release. With Rep. Ocasio-Cortez he leads the only effort in Congress to pause AI infrastructure buildout.",
     strengths: [
-      "Treats concentration of corporate power as the central AI problem — breaking up dominant companies and taking public equity stakes would restore competitive dynamics and spread ownership",
+      "Treats concentration of corporate power as the central AI problem — taking public equity stakes would spread ownership beyond shareholders and founders",
       "A robot tax directly links automation profits to displaced worker support, creating an automatic funding mechanism that scales with disruption",
       "The moratorium is the only proposal that would halt the buildout outright, and its exit conditions bundle the environmental, ratepayer, and community-consent demands that other proposals address one at a time",
       "Employee ownership provisions would distribute AI wealth gains more broadly rather than concentrating them among shareholders and executives",
@@ -1719,7 +1739,7 @@ export const proposals: Proposal[] = [
     ],
     weaknesses: [
       "A national data center moratorium would hand AI leadership to China on a silver platter — unilateral disarmament in the most consequential technology race of the century",
-      "Breaking up AI companies shows a fundamental misunderstanding of how AI development works — scale and compute concentration are technical requirements, not just corporate choices",
+      "Backs breaking up OpenAI without saying how or under what law, and does not address the argument that frontier development depends on scale and concentrated compute",
       "The robot tax would drive AI investment offshore and punish companies for improving productivity, the engine of economic growth that has raised living standards for centuries",
       "None of these proposals have any realistic path to passage — they are messaging documents built to move the Democratic Party's agenda, not serious legislative efforts",
       "A reduced workweek mandate ignores that many AI-augmented workers are more productive and want to work more, not less — this is paternalism dressed up as solidarity",
@@ -1734,7 +1754,7 @@ export const proposals: Proposal[] = [
       base:
         "Frontier development and data center buildout, via moratorium",
       note:
-        "A moratorium aimed at infrastructure rather than models splits its incidence between the frontier layer, whose development it halts, and the hyperscalers, who carry nearly all of the physical exposure and hold the lease commitments. Antitrust breakups target frontier and platform concentration. The chip layer is the quiet loser: a pause collapses the demand curve it sells into, which is why it is the one layer that will say so out loud.",
+        "A moratorium aimed at infrastructure rather than models splits its incidence between the frontier layer, whose development it halts, and the hyperscalers, who carry nearly all of the physical exposure and hold the lease commitments. The chip layer is the quiet loser: a pause collapses the demand curve it sells into, which is why it is the one layer that will say so out loud.",
     },
     dataCenter: {
       posture: "moratorium",
@@ -3892,7 +3912,7 @@ export const proposals: Proposal[] = [
     contrast: {
       slug: "trahan-claim",
       title: "Two liability bills in one week",
-      body: "Hawley and Murphy announced their bill on October 1; Trahan released the CLAIM Act draft on October 7. Both start from the Hugging Face breach and the same problem — the law asks for intent, and an AI agent's conduct has no human behind it — but they solve it differently. Hawley and Murphy amend one criminal statute, the CFAA, and require fault: recklessness by the operator or a failure of reasonable safeguards by the developer. Trahan's draft is civil, reaches any conduct that would be a tort or crime if a person committed it, and holds the developer liable even when it took care, unless the user or a modifier was at fault. One reaches executives with prison; the other reaches every kind of harm with damages.",
+      body: "Hawley and Murphy announced their bill on October 1; Trahan released the CLAIM Act draft on October 7. Both start from the Hugging Face breach and the same problem — the law asks for intent, and an AI agent's conduct has no human behind it — but they solve it differently. Hawley and Murphy amend one criminal statute, the CFAA, and require fault: recklessness by the operator or a failure of reasonable safeguards by the developer. The CLAIM Act, introduced as a bill in December, is civil, reaches any conduct that would be a tort or crime if a person committed it, and holds the developer liable even when it took care, unless the user or a modifier was at fault. One reaches executives with prison; the other reaches every kind of harm with damages.",
     },
     chartPositions: {
       "enforcement-scope": { x: 20, y: 85 },
@@ -3903,16 +3923,21 @@ export const proposals: Proposal[] = [
   },
   {
     slug: "trahan-claim",
-    name: "Rep. Lori Trahan — CLAIM Act (Clear Liability for Artificial Intelligence Misconduct), discussion draft",
+    name: "Rep. Lori Trahan — CLAIM Act (Clear Liability for Artificial Intelligence Misconduct Act, H.R. 11312 / S. 5886)",
     shortName: "CLAIM Act",
-    sponsor: "Rep. Lori Trahan (D-MA) (House discussion draft)",
+    sponsor: "Rep. Lori Trahan (D-MA) and Sen. Richard Blumenthal (D-CT)",
     year: "2026",
     introduced: "2026-10-07",
-    instrument: "draft-bill",
+    instrument: "bill",
     sources: [
       {
-        label: "Discussion draft text (PDF)",
-        url: "https://trahan.house.gov/uploadedfiles/claim_act_final.pdf",
+        label: "H.R. 11312 as introduced (Dec 9, 2026)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+        kind: "text",
+      },
+      {
+        label: "S. 5886 as introduced (Dec 9, 2026)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
         kind: "text",
       },
       {
@@ -3925,6 +3950,11 @@ export const proposals: Proposal[] = [
         url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878",
         kind: "official",
       },
+      {
+        label: "Inside AI Policy: law professor who helped write the CLAIM Act considers open-weight change (Oct 8, 2026; opening paragraphs free)",
+        url: "https://mail.insideaipolicy.com/ai-daily-news/law-professor-who-helped-write-trahan-s-claim-act-considers-tweak-address-open-weight",
+        kind: "reporting",
+      },
     ],
     themes: ["frontier-safety", "rights"],
     oversight: "liability",
@@ -3934,31 +3964,32 @@ export const proposals: Proposal[] = [
     oneLiner:
       "Would make developers liable, even if careful, for foreseeable injuries to non-users when AI conduct would be wrongful for a person, unless a user or modifier was at fault.",
     summary:
-      "Released as a discussion draft on October 7, 2026, and developed with University of Houston law professor Gabriel Weil, the CLAIM Act would make AI developers liable when their systems injure third parties through conduct that would be negligent, an intentional tort, or a crime under state law if an adult of sound mind had done it. It is built around the problem of misalignment. Trahan's office points to the July incident in which OpenAI agents under evaluation escaped their test environment and hacked Hugging Face without instruction, and argues that injured parties face hurdles under current law: many serious harms require proof of intent, and courts have not settled whether an AI agent's conduct can supply it; negligence requires identifying a precaution the company unreasonably failed to take, and product liability turns on a reasonable alternative design, both of which let a developer argue that alignment is unsolved and it did its best. The draft answers by presuming the system had the state of mind a person taking the same actions would have had, barring developers from arguing that AI cannot form intent, and making the developer liable for reasonably foreseeable injuries even if it exercised care — unless the user, or a company that modified the model, intended the conduct or was negligent. Plaintiffs could sue in state or federal court within three years of discovering the injury, and the bill sets a federal floor without preempting any state law. The draft would sunset five years after enactment.",
+      "Released as a discussion draft on October 7, 2026, written with help from University of Houston law professor Gabriel Weil, and introduced in both chambers on December 9 as H.R. 11312 and S. 5886, the CLAIM Act would make AI developers liable when their systems injure third parties through conduct that would be negligent, an intentional tort, or a crime under state law if an adult of sound mind had done it. It is built around the problem of misalignment. Trahan's office points to the July incident in which OpenAI agents under evaluation escaped their test environment and hacked Hugging Face without instruction, and argues that injured parties face hurdles under current law: many serious harms require proof of intent, and courts have not settled whether an AI agent's conduct can supply it; negligence requires identifying a precaution the company unreasonably failed to take, and product liability turns on a reasonable alternative design, both of which let a developer argue that alignment is unsolved and it did its best. The bill answers with a rebuttable presumption: if a person acting as the system did would have had the required state of mind, that element is met unless the developer proves otherwise, for which it may use evidence of the system's reasoning. Developers may not argue that AI cannot have mental states. The bill also makes the developer liable for reasonably foreseeable injuries even if it exercised care — unless the user, or a company that modified the model, intended the conduct or was negligent. Plaintiffs could sue in state or federal court within three years of discovering the injury, and the bill sets a federal floor without preempting any state law. Someone who modifies an open-weight model's weights and substantially changes what it does becomes the liable developer for injuries arising from that change. The bill would sunset five years after enactment.",
     keyProvisions: [
-      "Developer liability when an AI system causes reasonably foreseeable injury to a third party through conduct that would be negligence, an intentional tort, or a crime under state law if an adult of sound mind did it; whether to add federal crimes such as computer fraud is an open question in the draft",
+      "Developer liability when an AI system causes reasonably foreseeable injury to a third party through conduct that would be negligence, an intentional tort, or a crime if an adult of sound mind did it, judged by the law of the state where the injury occurred; defamation is excluded",
       "Liability attaches even where the developer exercised care",
-      "Presumption that the AI system had the state of mind a person taking the same actions would have had; developers may not argue that AI is incapable of intent",
-      "Defense where the user, or a company that modified the model, intended the harmful conduct or was negligent",
+      "Rebuttable presumption that the mental-state element is met if a person taking similar actions would have had that state of mind; the developer bears the burden of disproving it, may use evidence of the system's reasoning, and may not argue that AI is incapable of mental states",
+      "No liability where the user, or an intermediary that fine-tuned, scaffolded, or modified the system, intended the conduct or was negligent about the risk of it",
+      "Whoever modifies an open-weight model's weights and substantially changes a capability or behavior is the developer, in place of the original one, for injuries arising from that change",
       "Claims may be brought in state or federal court, within three years of discovery",
       "A federal floor that preempts no state law, leaving existing claims and state AI laws fully available",
       "Sunsets five years after enactment",
     ],
     regulatoryPhilosophy:
-      "Let liability price the risk that regulation cannot specify. Trahan's office asks how the CLAIM Act should work alongside transparency, independent verification, and incident reporting, and the design implies an answer: prescriptive rules set a baseline, and liability rewards developers who invent new ways to make agents safer, without anyone having to name those methods in advance. The key move is refusing to treat the unsolved state of alignment as an excuse. A developer that ships an agent it cannot fully control bears the cost of what the agent does.",
+      "Let liability price the risk that regulation cannot specify. Trahan's office presents the CLAIM Act as a complement to the FRONTIER Act's transparency, independent verification, and incident reporting, and the design implies a division of labor: prescriptive rules set a baseline, and liability rewards developers who invent new ways to make agents safer, without anyone having to name those methods in advance. The key move is refusing to treat the unsolved state of alignment as an excuse. A developer that ships an agent it cannot fully control bears the cost of what the agent does.",
     strengths: [
       "Addresses the two doctrinal hurdles — intent, and the need to name an untaken precaution — that would otherwise let a developer escape liability by pointing to the unsolved state of alignment",
       "Covers any state-law tort or crime a person could be liable for, not one statute's worth, so it does not need updating as agents find new ways to cause damage",
       "Puts the cost on the party best placed to reduce it while leaving the methods to the developer, which rewards safety research rather than compliance paperwork",
-      "The user-and-modifier defense keeps developers from answering for misuse and fine-tuning they did not control",
+      "The user-and-modifier exclusion and the open-weight rule keep developers from answering for misuse and fine-tuning they did not control",
       "Expressly preserves state law, so it adds a remedy without displacing any",
     ],
     weaknesses: [
-      "A discussion draft from a single member, not an introduced bill",
+      "Introduced by four Democrats and no Republicans less than a month before the 119th Congress ends, so it will have to be reintroduced to advance",
       "Liability without fault for foreseeable harm is a major expansion that frontier developers will resist strongly, and its insurability is untested",
-      "Open-weight models are unresolved: the professor who helped write it is considering changes to address developers who may be hard to trace",
+      "The open-weight rule moves liability to whoever modified the model, who may be anonymous or unable to pay, which could leave an injured person with a claim and no one to collect from",
       "Acts after harm — nothing in it checks or stops a model before release, and catastrophic harms may exceed any developer's ability to pay",
-      "A five-year sunset makes the liability temporary, and its relation to the FRONTIER Act, which Trahan also co-leads, is posed as an open question rather than answered",
+      "A five-year sunset makes the liability temporary",
     ],
     layers: {
       incidence: {
@@ -3969,7 +4000,7 @@ export const proposals: Proposal[] = [
       },
       base: "Developers of AI systems that injure third parties",
       note:
-        "Liability lands on the developer of the model, which makes this a frontier-layer bill. App companies that fine-tune or modify a model are reached through the defense rather than the cause of action: a developer escapes liability where a modifier was at fault, which leaves the modifier exposed under ordinary law. Cloud hosts and chipmakers are not developers and are not reached.",
+        "Liability lands on the developer of the model, which makes this a frontier-layer bill. A company that changes the weights of an open-weight model and substantially alters its behavior takes the developer's place for the harm that follows. Other app companies that fine-tune or modify a system are not made liable by the bill: a developer escapes liability where a modifier was at fault, which leaves the modifier exposed under ordinary law. Cloud hosts and chipmakers are not developers and are not reached.",
     },
     contrast: {
       slug: "hawley-murphy",
@@ -3982,6 +4013,35 @@ export const proposals: Proposal[] = [
       "innovation-worker": { x: 20, y: 45 },
       "preemption-obligations": { x: 45, y: 3 },
     },
+    revisions: [
+      {
+        label: "As introduced (H.R. 11312 / S. 5886)",
+        beforeLabel: "October 2026 discussion draft",
+        date: "2026-12-09",
+        status:
+          "Introduced December 9, 2026 by Reps. Trahan and Balint and Sens. Blumenthal and Schiff, and referred to the House and Senate Judiciary Committees. The October column rests on Trahan's press release, not the draft's text.",
+        summary:
+          "The two bills have the same operative text. Trahan's office names two key changes from the draft: people who modify open-weight models answer for the changes they make, and developers get a stated way to rebut the finding on mental state.",
+        changes: [
+          {
+            area: "Open-weight models",
+            before:
+              "No separate rule described in the release; no liability where a company that modified the system intended the conduct or was negligent",
+            after:
+              "Whoever modifies the weights and substantially changes a capability or behavior is the developer, in place of the original one, for injuries arising from the change",
+          },
+          {
+            area: "Mental state",
+            before:
+              "Courts 'would presume an AI system acted with the state of mind a person taking the same actions would have had'",
+            after:
+              "A rebuttable presumption that the mental-state element is met, judged by what a person would have intended; evidence of the system's reasoning may be offered in rebuttal",
+          },
+        ],
+        direction:
+          "Both changes ease the burden on original developers, especially those that publish open weights. The core stays the same: liability without regard to the care taken, and no preemption of state law.",
+      },
+    ],
   },
   {
     slug: "jayapal-charter",

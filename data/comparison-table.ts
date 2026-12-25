@@ -170,7 +170,7 @@ export const comparisonRows: ComparisonRow[] = [
       warner: "AG fines ≥$100K/day for skipping NSA pre-release access + procurement bans + FTC registry + tax conditionality + private right of action",
       "warner-s5576": "Up to $250K/violation/day; AG injunctions",
       cantwell: "Pre-release independent audit + existing civil and criminal liability",
-      "thune-klobuchar": "Commerce injunctions in federal court + duty-of-care liability",
+      "thune-klobuchar": "Court injunctions sought by Commerce (as reported) + legal duty of care",
       "bores-dividend": "Token tax + equity warrants + automatic triggers",
       kelly: "Industry-financed federal trust fund; S. 5518 taxes ads, AI output, and AI excess profits",
       sanders: "Statutory moratorium on AI data centers (S. 4214) + public equity stake (S. 4825)",

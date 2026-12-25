@@ -274,8 +274,9 @@ export default function Home() {
                 <span className="text-[#78716c] shrink-0">•</span>
                 <span>
                   The economic structure of AI. Sanders&apos; moratorium has no
-                  analog elsewhere, and only Sanders and Jayapal propose
-                  breaking up AI companies. The proposals that would pay
+                  analog elsewhere. Jayapal would bar one company from owning both
+                  AI infrastructure and AI systems, and Sanders has said OpenAI
+                  should be broken up. The proposals that would pay
                   displaced workers disagree on who pays: Kelly taxes ads, AI
                   output, and excess profits, Casar taxes tokens, Bores
                   proposes equity warrants, and Sanders a public equity stake.

@@ -1,0 +1,186 @@
+Proposal: trahan-claim
+Document: S. 5886 as introduced (Dec 9, 2026)
+Kind: text
+Source: https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm
+Retrieved: 2026-12-25
+
+---
+
+[Congressional Bills 119th Congress]
+[From the U.S. Government Publishing Office]
+[S. 5886 Introduced in Senate (IS)]
+
+<DOC>
+
+119th CONGRESS
+  2d Session
+                                S. 5886
+
+ To establish liability for injuries to nonusers caused by artificial
+                 intelligence, and for other purposes.
+
+_______________________________________________________________________
+
+                   IN THE SENATE OF THE UNITED STATES
+
+                            December 9, 2026
+
+ Mr. Blumenthal (for himself and Mr. Schiff) introduced the following
+    bill; which was read twice and referred to the Committee on the
+                               Judiciary
+
+_______________________________________________________________________
+
+                                 A BILL
+
+ To establish liability for injuries to nonusers caused by artificial
+                 intelligence, and for other purposes.
+
+    Be it enacted by the Senate and House of Representatives of the
+United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+    This Act may be cited as the ``Clear Liability for Artificial
+Intelligence Misconduct Act'' or the ``CLAIM Act''.
+
+SEC. 2. DEFINITIONS.
+
+            (1) Artificial intelligence model.--The term ``artificial
+        intelligence model'' means a software component, trained on
+        data, that generates outputs, such as predictions, content,
+        recommendations, decisions, or actions, from the inputs the
+        component receives.
+            (2) Artificial intelligence system.--The term ``artificial
+        intelligence system'' means artificial intelligence (as defined
+        in section 5002 of the National Artificial Intelligence
+        Initiative Act of 2020 (15 U.S.C. 9401)) that incorporates 1 or
+        more artificial intelligence models, alone or in combination
+        with other software, hardware, or tools.
+            (3) Developer.--
+                    (A) In general.--The term ``developer'' means, with
+                respect to an artificial intelligence model, a person
+                who performed the initial training of the model,
+                including by training the model on the outputs of
+                another artificial intelligence model.
+                    (B) Modified open-weight models.--If a person other
+                than the developer of an open-weight model modifies the
+                model weights of that model and thereby substantially
+                changes a capability or behavior of the model, that
+                person, and not the developer of the open-weight model,
+                is the developer of the modified model with respect to
+                any injury arising from that capability or behavior.
+            (4) Fine-tuning.--The term ``fine-tuning'' means adjusting
+        the model weights of a trained artificial intelligence model by
+        exposing the model to additional data.
+            (5) Model weights.--The term ``model weights'' means the
+        numerical parameters of an artificial intelligence model that
+        are learned in training.
+            (6) Nonuser.--The term ``nonuser'' means, with respect to
+        an injury caused by an artificial intelligence system, a person
+        who is not a user of that artificial intelligence system.
+            (7) Open-weight model.--The term ``open-weight model''
+        means an artificial intelligence model with model weights that
+        the developer has made available to the public, regardless of
+        whether a license restricts their use.
+            (8) State.--The term ``State'' means each of the several
+        States, the District of Columbia, the Commonwealth of Puerto
+        Rico, and any other territory or possession of the United
+        States.
+            (9) User.--The term ``user'' means a person who operates,
+        or directs or causes the operation of, an artificial
+        intelligence system, including by providing input to or
+        prompting the artificial intelligence system.
+
+SEC. 3. LIABILITY FOR INJURIES.
+
+    Except with respect to any cause of action for defamation, a
+developer of an artificial intelligence model, the training,
+development, provision, or deployment of which is in or affects
+interstate or foreign commerce, shall be liable, regardless of the
+degree of care exercised, for all reasonably foreseeable injuries to a
+nonuser if--
+            (1) the injuries are factually and proximately caused by an
+        artificial intelligence system that engages in conduct that, if
+        undertaken by an adult human of sound mind, would satisfy the
+        elements of negligence or any intentional tort or crime;
+            (2) the model is a component of that artificial
+        intelligence system and contributed to the conduct; and
+            (3) neither the user of the artificial intelligence system
+        nor any intermediary, other than the developer, that fine-
+        tuned, scaffolded, or otherwise modified the system--
+                    (A) intended the conduct; or
+                    (B) was negligent with respect to the risk of the
+                artificial intelligence system engaging in the conduct.
+
+SEC. 4. PRESUMPTION OF MENTAL STATE.
+
+    (a) In General.--For purposes of this Act, for any tort or crime
+for which the mental state of the actor is relevant to an element of
+the tort or crime, there shall be a rebuttable presumption that the
+mental state element is satisfied if the finder of fact determines, by
+a preponderance of the evidence, that an individual who, under
+circumstances similar to those of the artificial intelligence system,
+took actions similar to those taken by the artificial intelligence
+system would have acted with the relevant mental state.
+    (b) Burden of Proof.--
+            (1) In general.--Notwithstanding rule 301 of the Federal
+        Rules of Evidence, the presumption established in subsection
+        (a) places on the party against whom it is invoked the burden
+        of proving that the mental state element is not satisfied.
+            (2) Reasoning.--Evidence of the reasoning or decision
+        process of the artificial intelligence system with respect to
+        the conduct at issue may be offered to rebut the presumption
+        established in subsection (a).
+    (c) No Defense for Incapacity.--For purposes of this Act, it shall
+not be a defense that artificial intelligence systems are incapable of
+having mental states.
+
+SEC. 5. STATE LAW DETERMINATION.
+
+    For purposes of this Act, whether conduct would satisfy the
+elements of negligence, an intentional tort, or a crime shall be
+determined under the law of the State in which the injury occurred.
+
+SEC. 6. PRIVATE RIGHT OF ACTION; JURISDICTION.
+
+    (a) Private Right of Action.--Any nonuser who suffers an injury
+described in section 3 may bring a civil action against a developer
+liable for injury under that section to recover damages and to obtain
+such other relief as the court considers appropriate.
+    (b) Jurisdiction.--The district courts of the United States shall
+have jurisdiction over a civil action brought under this Act, without
+regard to the amount in controversy or the citizenship of the parties.
+Such jurisdiction shall be concurrent with that of the courts of the
+States.
+    (c) Limitation.--A civil action may not be commenced under this Act
+later than 3 years after the date on which the plaintiff discovered, or
+in the exercise of reasonable diligence should have discovered, the
+injury that is the basis of the action.
+
+SEC. 7. RELATIONSHIP TO STATE LAW.
+
+    Nothing in this Act shall be construed to preempt, displace, or
+otherwise limit any cause of action, remedy, standard of liability, or
+other protection available under the law of any State or political
+subdivision of a State, and the remedies provided under this Act are in
+addition to, and not in lieu of, any other remedies available under
+Federal or State law.
+
+SEC. 8. SEVERABILITY.
+
+    If any provision of this Act, or the application of such provision
+to any person or circumstance, is held to be invalid, the remainder of
+this Act, and the application of the provisions to any person or
+circumstance shall not be affected thereby.
+
+SEC. 9. APPLICABILITY.
+
+    This Act shall apply to conduct occurring, and injuries arising, on
+or after the date of enactment of this Act.
+
+SEC. 10. SUNSET.
+
+    This Act shall cease to have effect on the date that is 5 years
+after the date of enactment of this Act.
+                                 <all>

@@ -11,6 +11,9 @@
   "sha": "c67246767ab417c5",
   "retrieved": "2026-12-23"
  },
+ "anthropic-draft https://ppc.land/draft-bill-tied-to-anthropic-would-let-courts-halt-ai-models-for-45-days/": {
+  "result": "link only"
+ },
  "anthropic-draft https://www.anthropic.com/policy-on-the-ai-exponential/aaif": {
   "result": "saved locally",
   "file": "local/anthropic-draft/anthropics-advanced-ai-framework-which-the-draft-reflects.txt",
@@ -422,6 +425,15 @@
   "sha": "f41b8c059ca55e7f",
   "retrieved": "2026-12-23"
  },
+ "sanders https://www.govinfo.gov/content/pkg/BILLS-119s4825is/html/BILLS-119s4825is.htm": {
+  "result": "saved",
+  "file": "sanders/american-a-i-sovereign-wealth-fund-act-s-4825-text.txt",
+  "sha": "f27827d375fb7133",
+  "retrieved": "2026-12-25"
+ },
+ "sanders https://www.pcgamer.com/software/ai/senator-bernie-sanders-thinks-openai-should-be-broken-up-and-worries-about-the-onslaught-of-ai-its-like-a-meteor-coming-to-this-planet-we-gotta-be-prepared-to-deal-with-it-in-all-of-its-complexity": {
+  "result": "link only"
+ },
  "sanders https://www.sanders.senate.gov/press-releases/news-sanders-releases-report-on-big-tech-oligarchs-war-against-workers-warns-ai-could-eliminate-nearly-100-million-u-s-jobs/": {
   "result": "saved",
   "file": "sanders/press-release-on-the-report.txt",
@@ -470,13 +482,25 @@
   "sha": "4e01adaed6e17335",
   "retrieved": "2026-12-23"
  },
+ "thune-klobuchar https://punchbowl.news/article/tech/thune-anthropic/": {
+  "result": "link only"
+ },
  "thune-klobuchar https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/": {
   "result": "link only"
  },
  "thune-klobuchar https://www.semafor.com/article/09/10/2026/bipartisan-ai-safety-bill-gains-momentum-on-the-hill": {
   "result": "link only"
  },
+ "thune-klobuchar https://www.semafor.com/article/09/29/2026/bipartisan-ai-safety-talks-stall-out-in-senate": {
+  "result": "link only"
+ },
+ "thune-klobuchar https://www.techpolicy.press/september-2026-us-tech-policy-roundup": {
+  "result": "link only"
+ },
  "thune-klobuchar https://www.thestar.com.my/tech/tech-news/2026/09/12/us-senate-negotiators-consider-requiring-ai-firms-to-mitigate-known-major-risks": {
+  "result": "link only"
+ },
+ "thune-klobuchar https://www.thestar.com.my/tech/tech-news/2026/09/15/us-senators-weigh-requiring-ai-giants-to-commit-to-preventing-catastrophe": {
   "result": "link only"
  },
  "trace-act https://gottheimer.house.gov/media/press-releases/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools": {
@@ -491,6 +515,9 @@
   "sha": "11d8697997defdea",
   "retrieved": "2026-12-23"
  },
+ "trahan-claim https://mail.insideaipolicy.com/ai-daily-news/law-professor-who-helped-write-trahan-s-claim-act-considers-tweak-address-open-weight": {
+  "result": "link only"
+ },
  "trahan-claim https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3861": {
   "result": "saved",
   "file": "trahan-claim/press-release-on-the-discussion-draft-oct-7-2026.txt",
@@ -503,11 +530,17 @@
   "sha": "c5acc1b714cc47c4",
   "retrieved": "2026-12-23"
  },
- "trahan-claim https://trahan.house.gov/uploadedfiles/claim_act_final.pdf": {
+ "trahan-claim https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm": {
   "result": "saved",
-  "file": "trahan-claim/discussion-draft-text.txt",
-  "sha": "f28925e3b2884414",
-  "retrieved": "2026-12-23"
+  "file": "trahan-claim/h-r-11312-as-introduced-dec-9-2026.txt",
+  "sha": "2f123c8250dc2f17",
+  "retrieved": "2026-12-25"
+ },
+ "trahan-claim https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm": {
+  "result": "saved",
+  "file": "trahan-claim/s-5886-as-introduced-dec-9-2026.txt",
+  "sha": "8f793851bb61e87a",
+  "retrieved": "2026-12-25"
  },
  "tx-abbott-audit https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit": {
   "result": "saved",

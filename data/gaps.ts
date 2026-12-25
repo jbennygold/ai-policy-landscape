@@ -29,6 +29,6 @@ export const gaps: GapTopic[] = [
   {
     title: "Concentration and competition",
     description:
-      "Sanders and Jayapal would break up AI companies, CHT calls for upgraded antitrust enforcement, and Warner's AI AGENT Act addresses platform gatekeeping of AI agents. The frontier-safety bills, which would govern the handful of firms that control compute, data, and talent, say nothing about the competitive dynamics their own thresholds help entrench.",
+      "Jayapal would bar one company from owning both AI infrastructure and AI systems, Sanders has said OpenAI should be broken up, CHT calls for upgraded antitrust enforcement, and Warner's AI AGENT Act addresses platform gatekeeping of AI agents. The frontier-safety bills, which would govern the handful of firms that control compute, data, and talent, say nothing about the competitive dynamics their own thresholds help entrench.",
   },
 ];
