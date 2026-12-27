@@ -41,6 +41,7 @@ export type ProposalSlug =
   | "kelly-safety-package"
   | "lieu-kill-switch"
   | "trace-act"
+  | "intl-ai-safety-act"
   | "hawley-murphy"
   | "trahan-claim"
   | "jayapal-charter";

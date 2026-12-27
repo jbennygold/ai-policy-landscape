@@ -3847,6 +3847,88 @@ export const proposals: Proposal[] = [
     },
   },
   {
+    slug: "intl-ai-safety-act",
+    name: "International Artificial Intelligence Safety Act (H.R. 11406)",
+    shortName: "International AI Safety Act",
+    sponsor: "Reps. Sam Liccardo (D-CA) and Kevin Kiley (I-CA)",
+    year: "2026",
+    introduced: "2026-12-14",
+    instrument: "bill",
+    sources: [
+      {
+        label: "Bill text (H.R. 11406, introduced)",
+        url: "https://www.govinfo.gov/content/pkg/BILLS-119hr11406ih/html/BILLS-119hr11406ih.htm",
+        kind: "text",
+      },
+      {
+        label: "Liccardo press release",
+        url: "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
+        kind: "official",
+      },
+    ],
+    themes: ["frontier-safety"],
+    oversight: "verification",
+    preemption: "silent",
+    color: "#4c1d95",
+    primaryFrame: "U.S.–China diplomacy on verifiable AI safety standards",
+    oneLiner:
+      "Would direct the State Department to seek talks with China on verifiable AI safety standards and a crisis hotline, and let U.S. experts talk directly with Chinese counterparts.",
+    summary:
+      "Introduced December 14, 2026 by Rep. Sam Liccardo with Reps. Kevin Kiley, Nathaniel Moran, and Yassamin Ansari, and referred to the Foreign Affairs Committee and the Science, Space, and Technology Committee, the bill works through diplomacy and places no duties on AI developers. It directs the Secretary of State to seek to open talks with China on shared standards for evaluating frontier AI — testing, third-party auditing, and incident notification — and on ways to verify that developers comply. The talks would focus on misalignment and loss of control, chemical, biological, radiological, and nuclear weapons, and cybersecurity, and would also seek a hotline modeled on the Washington–Moscow link and protection for U.S. intellectual property compromised by model distillation. A second track is technical: the federal AI standards center, CAISI, would prioritize common testing and verification methods in its work with other countries' safety institutes and standards bodies, with $20 million authorized. The third is legal. Until a treaty or other binding agreement is reached, U.S. experts at AI companies, universities, and nonprofits could discuss testing and evaluation methods with Chinese peers notwithstanding the export-control, espionage, foreign-agent, and other laws the bill lists, if they register with the State Department 14 days ahead, let federal officials observe, and withhold three categories of information. State and Commerce would report to Congress every 30 days.",
+    keyProvisions: [
+      "The Secretary of State, consulting Commerce, Treasury, Defense, and the Director of National Intelligence, 'shall seek to commence' diplomatic engagement with China on frontier AI safety (Sec. 2)",
+      "Agenda for the talks: agreed standards for model testing, evaluation, and third-party auditing; notification of safety incidents; and measures for verifying that frontier developers comply",
+      "Primary risks: misalignment and loss of control; chemical, biological, radiological, and nuclear weapons; and cybersecurity",
+      "A U.S.–China hotline for catastrophic AI incidents, modeled on the Washington–Moscow Direct Communications Link",
+      "The engagement is also to seek protection of U.S. intellectual property compromised by model distillation and other methods",
+      "CAISI, which the bill calls the Center for Advancing Innovation and Standards for Super Intelligence, would be authorized in statute and prioritize harmonizing safety testing and means to verify compliance with other countries' safety institutes and international standards bodies; $20 million authorized (Sec. 3)",
+      "Until a binding agreement is entered into, covered U.S. experts may discuss testing and evaluation standards, protocols, and metrics directly with peers in China, notwithstanding listed laws that include the Economic Espionage Act, export-control and arms-traffic rules, the Foreign Agents Registration Act, and the FTC Act, plus others the Secretary of State designates (Sec. 4)",
+      "Conditions on those contacts: register with the State Department at least 14 days ahead, permit federal officials to observe, and share nothing that facilitates distillation of U.S. models, releases U.S. intellectual property, or includes non-public information about exploitable cybersecurity or national security vulnerabilities",
+      "Joint State and Commerce report to Congress within 30 days of enactment and every 30 days after (Sec. 5)",
+    ],
+    regulatoryPhilosophy:
+      "Arms control rather than domestic regulation. The bill treats catastrophic AI risk as a problem no country can solve alone and borrows Cold War tools: a hotline, verification, and expert contacts that prepare the ground for a treaty. Its sponsors make the comparison themselves; Liccardo says the United States should talk to China not out of trust but because, 'as with the USSR during the Cold War,' lives depend on it. The working theory is that technical agreement comes first, so the most immediate legal change is not the diplomacy, which the executive branch could pursue anyway, but the permission for scientists to talk. It says nothing about what U.S. developers must do at home in the meantime.",
+    strengths: [
+      "Takes on a gap most domestic bills leave open: a U.S. rule cannot by itself reduce catastrophic risk from models built elsewhere",
+      "Asks for verification as well as shared principles, and pairs the diplomacy with funding for the testing methods an agreement would need",
+      "Addresses a practical obstacle, the legal exposure of U.S. experts who talk with Chinese counterparts, with registration, federal observation, and limits on what can be shared",
+      "The hotline follows an established Cold War model and could be useful even if broader talks fail",
+      "Monthly reports would give Congress an unusually frequent view of whether the talks are moving",
+      "Sponsors from more than one party, and a narrow scope that stays out of the preemption fight",
+    ],
+    weaknesses: [
+      "The core duty is only to 'seek to commence' talks: there is no deadline to begin, no required outcome, and nothing that happens if China declines",
+      "'Frontier artificial intelligence' and 'catastrophic risk' are never defined, so the scope of the standards and the hotline is left to negotiators",
+      "The waiver is broad: it reaches espionage, export-control, arms-traffic, and sanctions-authority laws, and the Secretary of State can add others by Federal Register notice",
+      "The limits on what experts may share name distillation, intellectual property, and exploitable vulnerabilities but not weapons-related technical information as such, although weapons specialists qualify as experts and arms-traffic rules are among the laws set aside",
+      "Registration requires notice, not approval, and the bill specifies no penalty for breaking the conditions; it does not say whether an expert who breaks them loses the waiver",
+      "Relies on verification without saying how compliance by developers in either country could be checked",
+      "Places no safety duty on U.S. developers, so nothing changes at home unless an agreement is reached and implemented",
+    ],
+    layers: {
+      incidence: {
+        frontier: "indirect",
+        apps: "none",
+        hyperscalers: "none",
+        chips: "none",
+      },
+      base: "No private base: the duties fall on the State and Commerce Departments and CAISI",
+      note:
+        "No company pays or must do anything under the bill itself. Frontier developers are reached only indirectly: any standards or verification measures agreed with China would eventually apply to them, their employees could use the expert channel, and they stand to gain if the talks produce protection against distillation. The other layers are untouched.",
+    },
+    chartPositions: {
+      "enforcement-scope": { x: 10, y: 42 },
+      "prevention-authority": { x: 97, y: 72 },
+      "innovation-worker": { x: 16, y: 57 },
+      "preemption-obligations": { x: 6, y: 10 },
+    },
+    contrast: {
+      slug: "cantwell",
+      title: "Two versions of the red phone",
+      body: "Cantwell's framework and this bill both call for a U.S.–China crisis channel on the Cold War model. For Cantwell it is one element of a global pillar built around allies: shared standards, incident sharing, and export controls that keep the most advanced systems from adversaries, all behind a domestic audit gate. Here China is the main counterpart, not only for emergencies but for the safety standards themselves and the means to verify them, and there is no domestic gate. Cantwell's document is a statement of principles; this is an introduced bill, though its central instruction is to seek talks, not to reach a result.",
+    },
+  },
+  {
     slug: "hawley-murphy",
     name: "Sens. Josh Hawley and Chris Murphy — AI Agent Accountability Act",
     shortName: "AI Agent Accountability Act",

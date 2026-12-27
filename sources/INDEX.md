@@ -237,6 +237,11 @@ machine only, because the documents are copyrighted.
 - text: [Bill text (H.R. 11301, introduced)](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm): `trace-act/bill-text-h-r-11301-introduced.txt` (saved 2026-12-23)
 - official: [Gottheimer–Moolenaar press release](https://gottheimer.house.gov/media/press-releases/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools): `trace-act/gottheimer-moolenaar-press-release.txt` (saved 2026-12-23)
 
+## intl-ai-safety-act: International Artificial Intelligence Safety Act (H.R. 11406)
+
+- text: [Bill text (H.R. 11406, introduced)](https://www.govinfo.gov/content/pkg/BILLS-119hr11406ih/html/BILLS-119hr11406ih.htm): `intl-ai-safety-act/bill-text-h-r-11406-introduced.txt` (saved 2026-12-27)
+- official: [Liccardo press release](https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act): `intl-ai-safety-act/liccardo-press-release.txt` (saved 2026-12-27)
+
 ## hawley-murphy: Sens. Josh Hawley and Chris Murphy — AI Agent Accountability Act
 
 - official: [Hawley press release (Oct 1, 2026)](https://www.hawley.senate.gov/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act/): `hawley-murphy/hawley-press-release-oct-1-2026.txt` (saved 2026-12-23)

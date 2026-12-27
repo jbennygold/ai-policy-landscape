@@ -9,7 +9,7 @@ export const gaps: GapTopic[] = [
   {
     title: "International coordination",
     description:
-      "Most proposals reference international cooperation without building it. Cantwell's framework is the exception, with allied standards alignment, leadership in ISO/IEC standards bodies, allied incident sharing, and a crisis channel with China; GAAIA would build international standards coalitions, and the Sanders–Casar bill makes preventing superintelligence anywhere in the world U.S. policy, through agreements and export controls, without saying how. No proposal establishes a mechanism for aligning U.S. AI governance with the EU, UK, or multilateral regimes.",
+      "Most proposals reference international cooperation without building it. Two take it further. Cantwell's framework calls for allied standards alignment, leadership in ISO/IEC standards bodies, allied incident sharing, and a crisis channel with China. The International AI Safety Act would direct the State Department to seek talks with China on verifiable safety standards and a hotline, and fund work on common testing methods, but it cannot require an agreement and does not say how compliance would be verified. GAAIA would build international coalitions that exclude China unless it meets its World Trade Organization commitments, and the Sanders–Casar bill makes preventing superintelligence anywhere in the world U.S. policy, through agreements and export controls, without saying how. No proposal establishes a mechanism for aligning U.S. AI governance with the EU, UK, or multilateral regimes.",
   },
   {
     title: "Algorithmic accountability in government",

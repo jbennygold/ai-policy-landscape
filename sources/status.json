@@ -245,6 +245,18 @@
   "sha": "8435190c2fb08810",
   "retrieved": "2026-12-23"
  },
+ "intl-ai-safety-act https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act": {
+  "result": "saved",
+  "file": "intl-ai-safety-act/liccardo-press-release.txt",
+  "sha": "3e86f69603971fdd",
+  "retrieved": "2026-12-27"
+ },
+ "intl-ai-safety-act https://www.govinfo.gov/content/pkg/BILLS-119hr11406ih/html/BILLS-119hr11406ih.htm": {
+  "result": "saved",
+  "file": "intl-ai-safety-act/bill-text-h-r-11406-introduced.txt",
+  "sha": "6d637a6a92b5f447",
+  "retrieved": "2026-12-27"
+ },
  "jayapal-charter https://jayapal.house.gov/2026/10/01/jayapal-introduces-legislative-framework-establishing-national-charter-system-to-rein-in-ai/": {
   "result": "saved",
   "file": "jayapal-charter/jayapal-press-release.txt",

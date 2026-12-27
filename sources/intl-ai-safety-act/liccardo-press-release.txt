@@ -1,0 +1,55 @@
+Proposal: intl-ai-safety-act
+Document: Liccardo press release
+Kind: official
+Source: https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+Retrieved: 2026-12-27
+
+---
+
+Bipartisan Coalition Introduces the International AI Safety Act
+
+ Monday, December 14, 2026
+
+WASHINGTON, D.C. – Today, U.S. Representatives Sam Liccardo (D-CA), Kevin Kiley (I-CA), Nathaniel Moran (TX-01), and Yassamin Ansari (AZ-03) introduced legislation to establish the U.S.-China coordination on frontier artificial intelligence safety.
+
+The proposal advances that work on two tracks: clearing legal barriers so that top American experts in AI labs, companies, universities, think tanks, and other technical experts can engage directly with Chinese counterparts, while directing the State Department and the rest of the Administration to pursue negotiations with China on verifiable safeguards—and a formal critical incident communication line. Liccardo and Kiley previously floated the framework in September.
+
+“A lot of technical work must begin now, before political leadership can ever fruitfully meet at the negotiating table. Both nations will need to forge shared safety metrics, rigorous evaluation protocols, standardized testing, and critical verification mechanisms,” said Liccardo. “We don’t talk to the Chinese because we trust them or agree with them; we shouldn’t and don’t. We talk to the Chinese because—as with the USSR during the Cold War—all of our lives depend on it.”
+
+"Just last week, CIA Director Ratcliffe publicly compared frontier AI to digital nuclear weapons. As AI becomes the most powerful technology we have ever seen, a lack of clear communication could cause significant security risks for the United States and our allies. The United States is the responsible player in the world, and responsible players take risks seriously. This bill seeks to accomplish this goal by directing the State Department to engage China on AI, work toward a direct hotline for emergencies, and protect American-made technology and IP in the process. I'm proud to co-lead this bill with Rep. Liccardo," said Moran.
+
+“We are at a watershed moment for artificial intelligence. As this technology continues to rapidly advance, we must strengthen safety guardrails to keep pace and prevent its development from posing an existential threat to humanity,” said Ansari. “That means diplomatically engaging with other nations, like China, and international standards bodies to establish uniform, multilateral safety standards. I’m proud to help lead this bipartisan effort to ensure the United States is shaping a global approach to AI safety.”
+
+The bill would:
+
+- Pursue verifiable U.S.-China AI safety standards
+
+- Direct the State Department to seek diplomatic engagement with China covering model testing and evaluation, third-party auditing, transparency, incident reporting, and mechanisms to verify compliance.
+
+- Target catastrophic AI risks.
+
+- Focus negotiations on loss of control and alignment failures, AI-enabled chemical, biological, radiological, and nuclear (CBRN) threats, and major cybersecurity risks.
+
+- Create an AI “red phone.”
+
+- Establish a formal, direct hotline between the U.S. and Chinese governments for urgent communication involving significant AI risks or incidents.
+
+- Build common technical standards.
+
+- Authorize $20 million for the Center for AI Standards and Innovation (CAISI) to work with international counterparts on common testing, evaluation, and verification standards.
+
+- Enable controlled expert engagement.
+
+- Allow U.S. AI safety experts to work with Chinese counterparts on narrowly defined AI safety issues, while requiring advance registration with the State Department and permitting U.S. government observation. The framework prohibits participants from sharing proprietary intellectual property, information that could assist model distillation, or sensitive cybersecurity and national security information.
+
+- Protect American intellectual property.
+
+- Direct the State Department to pursue negotiations with China on protections against the compromise of U.S. intellectual property through model distillation.
+
+- Require congressional oversight.
+
+- Require the State and Commerce Departments to provide Congress with monthly updates on progress.
+
+Read the bill text here.
+
+  Issues:   Innovation

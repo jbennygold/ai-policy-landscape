@@ -104,7 +104,7 @@ export default function Home() {
             </h3>
             <ul className="text-sm leading-relaxed text-stone-600 md:space-y-5">
               <CollapsiblePoint title="Frontier safety basics">
-                Every frontier-safety proposal builds on the same skeleton: a
+                Most frontier-safety proposals build on the same skeleton: a
                 published safety framework, a report when a new model ships,
                 and incident reporting on a short clock. The state laws use
                 California&apos;s $500M revenue line for their heaviest

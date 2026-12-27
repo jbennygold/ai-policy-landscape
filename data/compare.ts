@@ -532,6 +532,16 @@ export const compareCells: Record<ProposalSlug, Record<CompareKey, CompareCell>>
     preemption: n(),
     workers: n(),
   },
+  "intl-ai-safety-act": {
+    limitsRsi: n(),
+    tracksRsi: n(),
+    predeploy: n("Shared testing standards are a subject for talks, not a requirement"),
+    killSwitch: n(),
+    verification: p("Seeks an agreement with China on third-party audits and verifying compliance; requires none itself"),
+    childSafety: n(),
+    preemption: n(),
+    workers: n(),
+  },
   "hawley-murphy": {
     limitsRsi: n(),
     tracksRsi: n(),
