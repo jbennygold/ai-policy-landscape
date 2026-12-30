@@ -63,9 +63,9 @@ export const openWeightStances: { key: OpenWeightStance; label: string; descript
   },
   {
     key: "liability",
-    label: "Liability or tax on modifiers",
+    label: "Liability, tax, or penalties on modifiers",
     description:
-      "No rule on release; companies that modify open models are reached through liability or taxation.",
+      "No rule on release; those who modify open models are reached through liability, taxation, or criminal penalties.",
   },
 ];
 
@@ -243,14 +243,24 @@ export const openWeightRows: OpenWeightRow[] = [
     release: "Not addressed",
     afterRelease: "Not applicable",
   },
+  {
+    slug: "va-spanberger-agenda",
+    status: "Governor's agenda, Dec 10, 2026",
+    stance: "liability",
+    modifiers:
+      "Criminal penalties for anyone who strips an open-weight model of its safeguards to further a criminal or terrorist plot; ordinary modification is not mentioned",
+    release: "Not addressed",
+    afterRelease:
+      "The governor could restrict compute to dangerous models in a declared emergency; whether that would reach copies others host is not stated",
+  },
 ];
 
 export const openWeightObservations: string[] = [
   "Coverage of modifiers depends on one drafting choice: whether the compute in a model's lineage counts toward the threshold. Most frontier bills count it, so fine-tuning a large open model can make the fine-tuner a covered developer. What protects small modifiers is a spending floor, $10M in SAFE and AB 1, and Kelly's Examiner Act has none.",
   "The release decision is where the proposals really differ. Sanders–Casar would end capable open releases; AB 1, SAFE, and Cantwell would put a review, a waiting period, or an audit in front of them; Banks–Kim forbids regulating them at all. FRONTIER 2.0 and Kelly leave routine releases alone but give the executive an emergency power that could stop one before it happens.",
-  "No emergency power can recall published weights. California's plan says so directly, AB 1 limits its containment duties to models a developer controls, and FRONTIER 2.0, the most ambitious attempt, reaches derivatives on paper but binds only the developer and those acting in concert with it. Whatever control a bill has over open weights, it has before publication, not after.",
+  "No emergency power can recall published weights, and Virginia's proposal to restrict compute could at most deny them hardware inside the state. California's plan says so directly, AB 1 limits its containment duties to models a developer controls, and FRONTIER 2.0, the most ambitious attempt, reaches derivatives on paper but binds only the developer and those acting in concert with it. Whatever control a bill has over open weights, it has before publication, not after.",
   "The newest California texts disagree with the report that preceded them. The GovOps plan said removable guardrails should not by themselves block an open release; AB 1's negligible-risk standard, applied to a model whose safeguards can be fine-tuned away, may do exactly that for any model with dangerous capabilities.",
-  "The alternatives to regulating release attach elsewhere: identity checks at download in the TRACE Act, know-your-customer rules for cloud providers in Microsoft's plan, and liability or tax on the companies that modify open models in the CLAIM Act and Casar's tax. Each accepts that open weights will be published and tries to govern what happens next.",
+  "The alternatives to regulating release attach elsewhere: identity checks at download in the TRACE Act, know-your-customer rules for cloud providers in Microsoft's plan, liability or tax on the companies that modify open models in the CLAIM Act and Casar's tax, and criminal penalties for stripping safeguards to further a crime in Virginia's agenda. Each accepts that open weights will be published and tries to govern what happens next.",
 ];
 
 export const openWeightGaps: { title: string; body: string }[] = [

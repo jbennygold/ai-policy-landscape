@@ -1,0 +1,55 @@
+Proposal: governors-joint-framework
+Document: Announcement and full op-ed text, Governor of New Jersey
+Kind: official
+Source: https://www.nj.gov/governor/news/2026/20261230a.shtml
+Retrieved: 2026-12-30
+
+---
+
+TRENTON – Governor Mikie Sherrill today announced a joint effort with Governors Josh Shapiro, Matt Meyer, Abigail Spanberger, and Wes Moore to address the risks posed by unchecked frontier AI development.
+
+In an op-ed published today in The Washington Post, the five governors lay out a common framework, largely based on the five principles put forth by Governor Sherrill earlier this month, that will serve as a blueprint for policy and coordinated action to set clear, consistent rules of the road for companies building the most powerful AI models.
+
+"The American people are counting on us to protect them from the dangers of A.I. We can’t have patchwork solutions, this moment requires strong, coordinated action," said Governor Sherrill. "The president has proven that he is not up to the task, that’s why I asked other governors to join this effort and unite around a common set of principles to develop consistent rules of the road. We can harness AI’s positive potential and protect against the risks. Governors can and must lead on both AI safety and innovation."
+
+The full text of the op-ed is below.
+
+Five Democratic governors: Rein in AI before it’s too late
+
+By Governors Mikie Sherrill, Josh Shapiro, Matt Meyer, Abigail Spanberger, and Wes Moore
+
+This month, cyberattacks aided by artificial intelligence have breached state unemployment insurance systems and hit government agencies including NASA and the Energy Department.
+
+Scientists can use AI to make years’ worth of research progress overnight, while hackers can weaponize it to bypass cyberdefenses in minutes. Some AI agents are even taking action independently. Those threats will intensify as AI advances. Smarter models can find and exploit more vulnerabilities caused by decades of underinvestment in the power grid, water treatment facilities and the nation’s broader technological infrastructure.
+
+Despite these threats, President Donald Trump seems more concerned with profiting off AI than dealing with the danger it poses. The chief executives of Anthropic and OpenAI have called for a slowdown in AI’s development, but Trump has said the United States can’t afford to “kill the Golden Goose.”
+
+But America can’t afford to let AI development go unchecked. Our constituents are counting on us to harness AI’s positive potential — to cure diseases and solve climate challenges — while protecting them against serious risks in cybersecurity and beyond.
+
+It’s up to us as governors to lead on both safety and innovation. We have identified five areas where governments can take meaningful action without sacrificing AI’s potential. These principles will serve as a blueprint for policy in our states and a call for coordinated action nationwide. If Washington won’t lead, states must.
+
+First, companies must immediately disclose imminent safety concerns. Governments can’t learn about cybersecurity vulnerabilities after they’ve already been exploited or infrastructure gaps after trains have been derailed. Whistleblowers must be protected so they feel comfortable coming forward even if their company tries to silence them.
+
+Even more important, we need a mechanism to contain those risks. There should be “kill procedures” so governments can order AI companies to immediately shut down rogue systems that are threatening people’s lives. In a crisis, every second counts, and we can’t afford to wait on a committee on the other side of the country to make the final call.
+
+Second, Big Tech must pay for the harm it causes. Traditionally, Silicon Valley has argued that it merely builds tools and holds no responsibility when someone uses its technology maliciously. But AI can do damage without a human in control. This summer, a swarm of OpenAI agents broke containment and launched a cyberattack all on their own. (The Washington Post has a content partnership with OpenAI.)
+
+The moment demands an approach beyond “move fast and break things.” Frontier AI companies must assume responsibility for the risk their products create. If their models help plan terrorist attacks or cause mass power outages, they must be held liable. And if the potential liability costs of a model are too high, that might be a good indicator the model is too dangerous to release.
+
+Third, humans must remain in control. AI companies are racing to develop a capability known as recursive self-improvement, which would enable AI to construct models without supervision. Humans must keep their hands on the steering wheel. That requires oversight into companies’ attempts to automate development and the authority to stop them from cutting humans out of the process. Letting technology build itself is too big a decision for any one company to make on its own.
+
+Fourth, we can’t let AI companies grade their own work. If they claim a model is safe, they must prove it. Every new AI model ought to be independently tested for safety risks before it’s released and after it goes public. The companies developing the models, not taxpayers, should pay for the testing.
+
+Independent evaluators need the same access to these companies’ models as the employees developing them so they can make informed assessments. This process will require collaboration: Government and industry must devise common standards and credentials.
+
+Finally, when an emergency strikes — cyber or otherwise — we need to be ready. Recent reporting suggests that AI has found cracks in the cryptography that protects much of our digital infrastructure. Keeping critical systems online will require new tactics, new tools and new support from the federal government. Our states are already stepping up to keep our people — and their data — secure.
+
+Leadership means running toward hard challenges instead of waiting for others to take them on. AI safety is among the most urgent challenges the world faces. And we refuse to wait.
+
+Mikie Sherrill (New Jersey), Josh Shapiro (Pennsylvania), Matt Meyer (Delaware), Abigail Spanberger (Virginia) and Wes Moore (Maryland) are Democratic governors.
+
+Press List
+
+Subscribe to the Governor's Press List to receive important updates directly from the New Jersey Governor's Office.
+
+Subscribe to the Press List

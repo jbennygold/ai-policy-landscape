@@ -191,6 +191,25 @@ machine only, because the documents are copyrighted.
 - text: [Directive letter to PUCT and ERCOT (PDF)](https://gov.texas.gov/uploads/files/press/Thomas_Gleeson_Pablo_Vegas_Data_Centers_Directive_Letter_to_PUCT_ERCOT_August_2026_.pdf): `tx-abbott-audit/directive-letter-to-puct-and-ercot.txt` (saved 2026-12-23)
 - official: [Governor's press release](https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit): `tx-abbott-audit/governors-press-release.txt` (saved 2026-12-23)
 
+## va-spanberger-eo: Gov. Abigail Spanberger — Executive Order 22, Virginia Data Center Accountability Framework and AI Task Force
+
+- text: [Signed Executive Order 22 (PDF)](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf): `va-spanberger-eo/signed-executive-order-22.txt` (saved 2026-12-30)
+
+## va-spanberger-agenda: Gov. Abigail Spanberger — AI Regulation and Safety Agenda for the 2027 Virginia Session
+
+- official: [Governor's one-page agenda (PDF)](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf): `va-spanberger-agenda/governors-one-page-agenda.txt` (saved 2026-12-30)
+- official: [Governor's press release](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html): `va-spanberger-agenda/governors-press-release.txt` (saved 2026-12-30)
+- official: [Executive Directive 6 on AI cyber threats, Oct 23, 2026 (PDF)](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/ed/ED-6-va-cyber-threats-ai-preparedness.pdf): `va-spanberger-agenda/executive-directive-6-on-ai-cyber-threats-oct-23-2026.txt` (saved 2026-12-30)
+- reporting: [Route Fifty on the legislative package](https://www.route-fifty.com/artificial-intelligence/2026/12/virginia-governor-seeks-power-restrict-dangerous-ai-models-emergencies/417728/): link only
+
+## nj-sherrill-framework: Gov. Mikie Sherrill — New Jersey AI Safety Framework
+
+- official: [Governor's press release with the five principles](https://www.nj.gov/governor/news/2026/20261217a.shtml): `nj-sherrill-framework/governors-press-release-with-the-five-principles.txt` (saved 2026-12-30)
+
+## governors-joint-framework: Five Governors' Joint AI Safety Framework
+
+- official: [Announcement and full op-ed text, Governor of New Jersey](https://www.nj.gov/governor/news/2026/20261230a.shtml): `governors-joint-framework/announcement-and-full-op-ed-text-governor-of-new-jersey.txt` (saved 2026-12-30)
+
 ## gaaia: Great American Artificial Intelligence Act (GAAIA)
 
 - text: [Discussion draft text (PDF)](https://trahan.house.gov/uploadedfiles/the_great_american_ai_act_discussion_draft.pdf): `gaaia/discussion-draft-text.txt` (saved 2026-12-23)

@@ -307,6 +307,63 @@ export const rsiRows: RsiRow[] = [
     cap: { level: "no", text: "None" },
   },
   {
+    slug: "nj-sherrill-framework",
+    status: "Governor's framework, Dec 17, 2026",
+    measure: {
+      level: "partial",
+      text: "Government visibility into companies' work on RSI; no measures or reports specified",
+    },
+    check: {
+      level: "partial",
+      text: "Fee-funded regulators and evaluators with full, continuous, employee-level access to models, not specific to automated research",
+    },
+    stop: {
+      level: "partial",
+      text: "Authority to order rogue systems shut down in an emergency and to stop dangerous deployments; reach over internal use not stated",
+    },
+    cap: {
+      level: "partial",
+      text: "Authority to slow down development, with no trigger or method",
+    },
+  },
+  {
+    slug: "governors-joint-framework",
+    status: "Five-governor op-ed, Dec 30, 2026",
+    measure: {
+      level: "partial",
+      text: "Oversight of companies' attempts to automate development; no measures specified",
+    },
+    check: {
+      level: "partial",
+      text: "Independent testing of every new model before and after release, not specific to automated research",
+    },
+    stop: {
+      level: "partial",
+      text: "Government orders to shut down rogue systems threatening lives; reach over internal use not stated",
+    },
+    cap: {
+      level: "partial",
+      text: "Authority to stop companies from cutting humans out of the development process, with no mechanism",
+    },
+  },
+  {
+    slug: "va-spanberger-agenda",
+    status: "Governor's agenda, Dec 10, 2026",
+    measure: { level: "no", text: "None stated" },
+    check: {
+      level: "partial",
+      text: "Developers would submit to independent evaluation, not specific to automated research",
+    },
+    stop: {
+      level: "partial",
+      text: "The governor could restrict compute to dangerous models in a declared emergency; reach over training or internal use not stated",
+    },
+    cap: {
+      level: "partial",
+      text: "Would regulate the use of RSI to develop new models; no detail",
+    },
+  },
+  {
     slug: "cht-roadmap",
     status: "Advocacy roadmap, Apr 2, 2026",
     measure: { level: "no", text: "None" },
@@ -328,7 +385,7 @@ export const rsiFootnote =
 export const rsiObservations: string[] = [
   "Measurement is the common core. Six proposals since August — ARI's blueprint, FRONTIER 2.0, California's plan, the SAFE AI Act, the RSI Safety Act, and California's SB 27 — require developers to measure how much of their research AI is doing, and three of them — ARI's blueprint, SAFE, and the RSI Safety Act — use the same template: four categories of research, the share of compute spent on autonomous work, how much of it humans actually review, a test of meaningful human oversight, quarterly filings, and a four-business-day clock for material shifts.",
   "The numbers stay private. Each of those three keeps the filings confidential and publishes only the safety-and-oversight category, so the public would learn how much AI is doing safety work but not how much it is doing capabilities research. California's SB 27 breaks the pattern: its monthly reports would publish the share of compute spent on capabilities research and how much of it models run without human direction, redacted only where justified.",
-  "Limits are rare, and only two bills write one into law. Sanders and Casar's bill is the only federal text that prohibits the automation itself: a system able to automate or greatly accelerate AI research, or to modify its own functions, may not be built or held, and the pause it imposes expressly covers recursive self-improvement. California's SB 27 caps it instead of banning it: from April 2027 the largest developers could spend no more than a set share of their compute on capabilities research (the percentage is blank in the introduced text), and Cal OES could adjust the cap every quarter or replace it with limits on the rate of capability growth or on the use of models in AI research. California's plan recommends a state power to cap RSI, and AB 1, the bill that followed it, makes recursive self-improvement outside an evaluation a catastrophic risk that developers must keep negligible before using or releasing a model; and Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed.",
-  "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California's plan and AB 1, SAFE, FRONTIER 2.0, ARI, Kelly's Examiner Act, and the Banks–Kim bill — can halt development or internal use, not only public release, which is where automated research happens.",
+  "Limits are rare, and only two bills write one into law. Sanders and Casar's bill is the only federal text that prohibits the automation itself: a system able to automate or greatly accelerate AI research, or to modify its own functions, may not be built or held, and the pause it imposes expressly covers recursive self-improvement. California's SB 27 caps it instead of banning it: from April 2027 the largest developers could spend no more than a set share of their compute on capabilities research (the percentage is blank in the introduced text), and Cal OES could adjust the cap every quarter or replace it with limits on the rate of capability growth or on the use of models in AI research. California's plan recommends a state power to cap RSI, and AB 1, the bill that followed it, makes recursive self-improvement outside an evaluation a catastrophic risk that developers must keep negligible before using or releasing a model; and Microsoft's December plan says autonomous RSI without meaningful human oversight should be off limits. SAFE writes bounds into bill text, but as a tool CAISI may use by rule, on measured trends rather than forecasts. The RSI Safety Act asks Commerce to tell Congress whether limits are needed. In December the governors joined in without details: Virginia's agenda would regulate the use of RSI, New Jersey's framework wants authority to slow development, and the five governors jointly want authority to stop companies from cutting humans out of it.",
+  "Emergency powers reach the lab, not just the market. Every proposal with a real stop — California's plan and AB 1, SAFE, FRONTIER 2.0, ARI, Kelly's Examiner Act, and the Banks–Kim bill — can halt development or internal use, not only public release, which is where automated research happens. The governors' December proposals call for emergency powers too, but do not say whether they would reach a model used only inside the lab.",
   "The industry documents name the risk but stop short of the machinery. OpenAI says RSI may become the defining governance challenge of the decade and Anthropic lists automated R&D among its four enumerated risks, but neither proposes standing quantitative measures or any way to limit it. Microsoft goes furthest, calling for autonomous RSI to be put off limits, but proposes no way to measure how close a lab is to it.",
 ];

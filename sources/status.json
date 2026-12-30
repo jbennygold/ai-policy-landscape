@@ -224,6 +224,12 @@
   "sha": "aeeb07c6d82c8593",
   "retrieved": "2026-12-23"
  },
+ "governors-joint-framework https://www.nj.gov/governor/news/2026/20261230a.shtml": {
+  "result": "saved",
+  "file": "governors-joint-framework/announcement-and-full-op-ed-text-governor-of-new-jersey.txt",
+  "sha": "9f3d2dbb5075f2ef",
+  "retrieved": "2026-12-30"
+ },
  "hawley-murphy https://www.hawley.senate.gov/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act/": {
   "result": "saved",
   "file": "hawley-murphy/hawley-press-release-oct-1-2026.txt",
@@ -343,6 +349,12 @@
   "file": "local/msft-safety-plan/microsoft-white-paper.txt",
   "sha": "1ad148701f4a9bf4",
   "retrieved": "2026-12-23"
+ },
+ "nj-sherrill-framework https://www.nj.gov/governor/news/2026/20261217a.shtml": {
+  "result": "saved",
+  "file": "nj-sherrill-framework/governors-press-release-with-the-five-principles.txt",
+  "sha": "7e1d494981e07854",
+  "retrieved": "2026-12-30"
  },
  "ny-raise https://legislation.nysenate.gov/pdf/bills/2025/S8828": {
   "result": "saved",
@@ -565,6 +577,33 @@
   "file": "tx-abbott-audit/directive-letter-to-puct-and-ercot.txt",
   "sha": "a5de2e3793a8f71e",
   "retrieved": "2026-12-23"
+ },
+ "va-spanberger-agenda https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf": {
+  "result": "saved",
+  "file": "va-spanberger-agenda/governors-one-page-agenda.txt",
+  "sha": "6b7f196f2d8b24d3",
+  "retrieved": "2026-12-30"
+ },
+ "va-spanberger-agenda https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/ed/ED-6-va-cyber-threats-ai-preparedness.pdf": {
+  "result": "saved",
+  "file": "va-spanberger-agenda/executive-directive-6-on-ai-cyber-threats-oct-23-2026.txt",
+  "sha": "194a56cfe43cf723",
+  "retrieved": "2026-12-30"
+ },
+ "va-spanberger-agenda https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html": {
+  "result": "saved",
+  "file": "va-spanberger-agenda/governors-press-release.txt",
+  "sha": "cb5029d3f4f48b3d",
+  "retrieved": "2026-12-30"
+ },
+ "va-spanberger-agenda https://www.route-fifty.com/artificial-intelligence/2026/12/virginia-governor-seeks-power-restrict-dangerous-ai-models-emergencies/417728/": {
+  "result": "link only"
+ },
+ "va-spanberger-eo https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf": {
+  "result": "saved",
+  "file": "va-spanberger-eo/signed-executive-order-22.txt",
+  "sha": "5a23a76f0d2b2468",
+  "retrieved": "2026-12-30"
  },
  "warner https://www.warner.senate.gov/newsroom/press-releases/warner-rolls-out-comprehensive-ai-legislative-agenda-focused-on-responsible-innovation-workers-and-national-security/": {
   "result": "saved",

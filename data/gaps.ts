@@ -4,7 +4,7 @@ export const gaps: GapTopic[] = [
   {
     title: "Open-source AI governance",
     description:
-      "Most proposals focus on large commercial developers. Open-weight models get only scattered treatment — Cantwell calls for open-source standards, the SAFE AI Act sets release thresholds and a longer notice period for irreversible weight releases, Casar's tax reaches companies that modify open-weight models, and California's plan applies verification but not shutdown duties to them. The TRACE Act is the first bill aimed at the distribution of open weights itself, requiring identity registration to download them, but only for models from foreign adversaries, and the Banks–Kim visibility bill expressly leaves open-weight models outside its reach. No proposal works through the different risk profile and enforcement problem they present; the Open Weights page compares how each one treats them.",
+      "Most proposals focus on large commercial developers. Open-weight models get only scattered treatment — Cantwell calls for open-source standards, the SAFE AI Act sets release thresholds and a longer notice period for irreversible weight releases, Casar's tax reaches companies that modify open-weight models, California's plan applies verification but not shutdown duties to them, and Virginia's agenda would make it a crime to strip a model's safeguards to further a criminal or terrorist plot. The TRACE Act is the first bill aimed at the distribution of open weights itself, requiring identity registration to download them, but only for models from foreign adversaries, and the Banks–Kim visibility bill expressly leaves open-weight models outside its reach. No proposal works through the different risk profile and enforcement problem they present; the Open Weights page compares how each one treats them.",
   },
   {
     title: "International coordination",
@@ -19,7 +19,7 @@ export const gaps: GapTopic[] = [
   {
     title: "Environmental impact",
     description:
-      "Environmental costs are addressed almost entirely at the data center, and mostly through disclosure. Warner's agenda, Kelly's roadmap, Sanders' moratorium bill, and the Pennsylvania order require or call for reporting on energy and water use; Khanna's resolution and Sanders' bill would condition new facilities on clean energy and environmental protection. Only Sanders would halt the buildout outright. The White House framework addresses energy through the lens of ratepayer protection but not environmental sustainability, and no proposal addresses the emissions or water use of training and inference as such.",
+      "Environmental costs are addressed almost entirely at the data center, and mostly through disclosure. Warner's agenda, Kelly's roadmap, Sanders' moratorium bill, and the Pennsylvania order require or call for reporting on energy and water use; Virginia's order starts work on noise and cooling-water rules and a review of the combined emissions of backup generators; Khanna's resolution and Sanders' bill would condition new facilities on clean energy and environmental protection. Only Sanders would halt the buildout outright. The White House framework addresses energy through the lens of ratepayer protection but not environmental sustainability, and no proposal addresses the emissions or water use of training and inference as such.",
   },
   {
     title: "Training compute and the chip layer",

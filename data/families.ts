@@ -246,6 +246,18 @@ export const frontierFamily: Family = {
       note: "Not built on the skeleton — no frameworks, release reports, or public transparency — but it takes the oversight the later members put on top of it: confidential information to Commerce, a 72-hour acute-risk notice, government examiners with continuing access, and a temporary order that can stop training or internal use. Everything is scoped to a closed list of national-security risks, and nothing touches the states.",
     },
     {
+      slug: "va-spanberger-agenda",
+      note: "An agenda without bill text. It asks for much of the skeleton — safety controls, transparency, serious-incident reports, and independent evaluation — and adds an emergency brake no member has: instead of ordering the developer to stop, the governor could restrict the compute a dangerous model runs on.",
+    },
+    {
+      slug: "nj-sherrill-framework",
+      note: "Principles without bill text, aimed at what the later members add rather than at the skeleton: testing before release by regulators and outside evaluators funded by developer fees, emergency shutdown authority, and power to slow development. It adds liability for catastrophic harm, and does not mention safety frameworks or release reports.",
+    },
+    {
+      slug: "governors-joint-framework",
+      note: "New Jersey's principles restated by five governors: immediate disclosure of imminent dangers, shutdown orders, liability, human control over automated development, and independent testing at developers' expense. It binds no one, but it commits the five to a common blueprint.",
+    },
+    {
       slug: "lieu-kill-switch",
       note: "Only the emergency brake, without the framework-and-report skeleton, and placed on whoever operates the model rather than whoever trained it.",
     },

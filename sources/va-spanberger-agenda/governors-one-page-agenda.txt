@@ -1,0 +1,104 @@
+Proposal: va-spanberger-agenda
+Document: Governor's one-page agenda (PDF)
+Kind: official
+Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
+Retrieved: 2026-12-30
+
+---
+
+[page 1]
+MOVING VIRGINIA FORWARD
+STRONGER, SAFER, MORE AFFORDABLE
+Governor Abigail Spanberger and Virginia Democrats are focused on making sure the
+Commonwealth is prepared for the risks posed by rapidly evolving technologies like artificial
+intelligence (AI) while simultaneously ensuring these emerging technologies are deployed for the
+benefit of all Virginians. The risks and benefits of powerful artificial intelligence models have
+become kitchen table issues for people across the Commonwealth, as families wonder how this
+technology will affect their safety, jobs, and children.
+
+Earlier this year, Governor Spanberger established Virginia's AI Task Force to develop policy and
+legislative proposals to address the risks posed by AI — including workforce displacement, data
+privacy, AI safety, and cybersecurity. This agenda builds on that work.
+
+During the coming legislative session, Governor Spanberger and Virginia Democrats will pioneer a
+nation-leading approach to regulating and harnessing the power of AI. Democrats are taking bold
+steps to protect Virginians and their families from harm while advancing novel uses of new
+technologies to advance affordability and equity throughout the Commonwealth.
+ARTIFICIAL INTELLIGENCE AGENDA
+Over the past six months, we have witnessed an escalating series of AI model and AI agent
+security incidents, including AI agents autonomously escaping containment and coordinating
+hacking efforts without any human direction or involvement, terrorist groups using commercial
+AI models to help coordinate attacks, and everyone from nation states to low-level criminals
+leveraging advanced models and autonomous agents to penetrate critical infrastructure at
+exponential speed.
+
+At the same time, industry leaders and whistleblowers have issued stark warnings about the
+potential existential risks AI models and related agents pose to humanity and the global
+infrastructure we all rely on.
+
+Yet we’ve also seen AI models used to advance the frontier of scientific knowledge, help
+entrepreneurs start small businesses, and assist with lifesaving medical research.
+
+Now, Governor Spanberger and Democratic legislators are working together to impose
+transparency, accountability, and safety requirements for artificial intelligence — from the
+development of these technologies to the use of them by bad actors.
+
+This legislative agenda takes tangible steps to ensure artificial intelligence is leveraged to
+maximize affordability and safety above all else, and addresses where AI is growing fastest. It is
+the first to tackle the clear and present risks of open-weight models, and it cracks down on those
+who strip out AI safeguards to cause harm or commit crimes. By using best practices and existing
+regulatory models in other states and around the world, Virginia will have strong enforcement
+tools to require developers to meet new safety and transparency standards, report serious
+incidents, and submit to independent evaluation.
+1
+
+[page 2]
+LEGISLATIVE PROPOSALS
+Regulating AI Development
+Ensuring safety and transparency for frontier AI. Recent security incidents show us the risk that
+powerful AI models and agents pose on our communities and infrastructure. Virginia Democrats
+will pursue legislation that:
+Requires developers to maintain reasonable safety controls and transparency measures for AI
+models;
+Encourages reliance on oversight entities like independent verification organizations to
+determine developers' compliance with national and international safety standards;
+Gives the Governor flexibility to restrict compute to dangerous AI models through a State of
+Emergency declaration;
+Regulates the usage of recursive self-improvement to develop new models; and
+Establishes criminal penalties for bad actors who strip an open-weight model of its safeguards
+to further a criminal or terroristic plot.
+Regulating AI Usage
+Protecting workers and families from algorithms being used to set wages and prices. This year,
+Virginia Democrats advanced a pro-worker and pro-family legislative agenda to build a safer,
+more affordable Commonwealth. Next session, the Governor will support legislation that bans
+companies from using surveillance data for predatory price-setting or algorithmic wage
+discrimination.
+Banning the use of algorithms to promote problem gambling. Virginians have seen the
+devastating impact problem gambling has had on their communities, particularly among young
+men. Some gambling websites have built out data-rich profiles of users to target them based on
+their income, debt levels, social connections, and willingness to chase losses. We will stop
+nefarious online actors from using AI and algorithms to optimize predatory gaming promotions
+and advertisements for patrons based on psycho-social, financial, and personal data.
+
+Holding big tech companies accountable for child sexual abuse materials generated with their
+models. In recent years, law enforcement agencies across the country have seen a sharp increase
+in the production, distribution, and possession of AI-generated child sexual abuse materials
+(CSAM). This proposal confirms it is a crime in Virginia for a person to use an AI model to create
+such content and that platforms are strictly liable when their models are used to create CSAM.
+The Attorney General is given the authority to seek damages of up to $1,000,000 per penalty.
+
+Cracking down on malicious and unauthorized uses of photorealistic deepfakes. We have seen
+scammers use AI-generated celebrity endorsements to promote sketchy products and false
+investment schemes. The Governor’s proposal will give people depicted in a materially deceptive
+manner the right to bring a civil action to seek compensation for damages incurred by this
+practice, protecting an individual’s right to their name, image, and likeness while reinforcing
+Virginia Democrats’ commitment to consumer protection.
+
+Utilizing AI to Benefit Virginians
+
+Leveraging small businesses to support novel AI use cases that benefit ordinary Virginians. The
+benefits of AI shouldn’t be concentrated in the hands of a few major tech companies in Silicon
+Valley. Virginia Democrats will encourage small developers to pursue new and beneficial uses of
+AI, like expanding access to legal resources for low-income tenants facing eviction or finding new
+ways for philanthropic organizations to serve their communities.
+2

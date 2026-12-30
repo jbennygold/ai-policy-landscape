@@ -170,7 +170,9 @@ export default function Home() {
                 for authority to halt and delay a dangerous release. FRONTIER,
                 SAFE, Kelly&apos;s Examiner Act, the Banks–Kim visibility bill,
                 and the Kill Switch Act give the executive emergency powers
-                instead, and the
+                instead. Virginia&apos;s governor wants power to restrict
+                compute to dangerous models in an emergency, and New
+                Jersey&apos;s wants power to order them shut down. The enacted
                 state laws and OpenAI&apos;s blueprint rely on disclosure and
                 evaluation with no power to block.
               </CollapsiblePoint>
@@ -190,7 +192,9 @@ export default function Home() {
                 and deployer liability with a federal cause of action, and
                 the CLAIM Act and the SAFE AI Act would make developers liable
                 for their models&apos; conduct regardless of the care they
-                took. The White House prefers existing law and would bar
+                took. New Jersey&apos;s governor wants frontier companies
+                liable when their models cause, or are used in, a catastrophe.
+                The White House prefers existing law and would bar
                 states from penalizing developers for third parties&apos;
                 unlawful conduct.
               </CollapsiblePoint>

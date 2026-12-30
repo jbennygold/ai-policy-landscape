@@ -100,7 +100,7 @@ export const fundingModels: {
     label: "Industry fees fund government examiners",
     color: "#047857",
     description:
-      "Assessments on the regulated companies pay for the government's own examiners, so supervision does not depend on annual appropriations. Kelly's Examiner Act and Jayapal's charter authority are built this way.",
+      "Assessments on the regulated companies pay for the government's own examiners, so supervision does not depend on annual appropriations. Kelly's Examiner Act and Jayapal's charter authority are built this way, and New Jersey's framework would use fees for both its regulators and third-party evaluators.",
     precedent:
       "The Office of the Comptroller of the Currency is funded mainly by assessments on the banks it supervises and keeps examiners on site at the largest of them. The Nuclear Regulatory Commission stations resident inspectors at every operating reactor and by law recovers about 90 percent of its budget from licensee fees.",
   },
@@ -481,6 +481,21 @@ export const verificationRows: VerificationRow[] = [
     publicSees: "Not specified",
     chart: { x: 97, y: 80 },
   },
+  {
+    slug: "nj-sherrill-framework",
+    chartLabel: "New Jersey",
+    status: "Governor's framework, Dec 17, 2026",
+    model: "gov-testing",
+    funding: "fees-government",
+    who: "Government regulators and third-party evaluators, who would test frontier models before deployment and evaluate them continuously afterward",
+    chooses: "Not specified; states would collaborate on accrediting evaluators",
+    pays: "Fees on frontier developers, covering both the regulators and the evaluators",
+    access: "Full, continuous, and employee-level access to frontier models",
+    standard: "To be set and enforced by the regulators and evaluators, consistent across states",
+    findings: "Authority to stop dangerous deployments; no process described",
+    publicSees: "Not specified",
+    chart: { x: 80, y: 72 },
+  },
 ];
 
 export const verificationChart = {
@@ -491,7 +506,7 @@ export const verificationChart = {
   yLow: "The developer itself",
   yHigh: "Government staff",
   readingNote:
-    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, California's SB 27, whose compute reports a licensed verifier must check from 2028, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. California's AB 1 goes further right, with the state assigning every evaluator, though the developer still pays it. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). Color shows who pays.",
+    "The lower-left is self-assessment: SB 53, the RAISE Act, and the Senate draft leave the developer testing itself. The band across the middle-left is the auditor model, where a private verifier does the work but the developer picks it — Illinois, Cantwell, Anthropic's draft, the FRONTIER Act as introduced, the White House accord, California's SB 27, whose compute reports a licensed verifier must check from 2028, and California's plan, which moves furthest right because the state sets the standard and licenses the verifiers. FRONTIER 2.0 crosses the center line: still private verifiers, but one assigned by Commerce and all paid from a pool. California's AB 1 goes further right, with the state assigning every evaluator, though the developer still pays it. The upper-right holds every design in which government staff do the checking, either as standing examiners (SAFE, Kelly, ARI, Banks–Kim, the RSI Safety Act) or as pre-release testers (Blackburn, Warner, Microsoft, Sanders–Casar, Jayapal). New Jersey's framework sits a little lower because third-party evaluators would share the work, and its horizontal position is approximate because it does not say who would choose them. Color shows who pays.",
 };
 
 export const verificationTradeoffs: { title: string; body: string }[] = [
@@ -525,7 +540,7 @@ export const verificationObservations: string[] = [
   "The checker is moving from inside the lab to inside the government. In 2025 the model was self-assessment, in SB 53. By mid-2026 it was lab-hired auditors, in Illinois, the FRONTIER Act, and Anthropic's draft. Since August the newest designs — ARI, SAFE, Kelly, and Banks–Kim — put government staff at the center, the FRONTIER Act's own 2.0 draft moved from developer-paid to pooled, partly assigned verifiers, and California's AB 1 has the state assign every evaluator.",
   "Choice is moving to the government faster than payment. The federal designs since November that use private verifiers — SAFE, FRONTIER 2.0, and Kelly's outside evaluators — both assign verifiers and bar the developer from paying them directly, routing the fees through a pool. California has split the two. Its November report kept developers choosing and paying their verifiers and left rotation, assignment, and pooled payment to the legislature; AB 1, introduced three weeks later, adopted assignment and rotation but not the pool, so the state picks the evaluator and the developer pays it.",
   "Access has grown from documents to the models themselves. The newer designs reach weights, pre-safeguard and internal-use models, and staff, with a resident team on site in SAFE, Kelly, and FRONTIER 2.0, at the IVO's discretion in California's plan, and under a published standing agreement in AB 1, which presumes an evaluator needs anything the developer's own risk staff can see. Warner's board gets every frontier model 45 days before release.",
-  "Fee funding is replacing appropriations. Kelly bills the labs for their own examiners and FRONTIER 2.0 and SAFE bill them for their verifiers, insulating supervision from annual appropriations. The government-testing proposals mostly leave funding unaddressed.",
+  "Fee funding is replacing appropriations. Kelly bills the labs for their own examiners and FRONTIER 2.0 and SAFE bill them for their verifiers, insulating supervision from annual appropriations. New Jersey's framework calls for the same, and the five governors' joint framework says developers, not taxpayers, should pay for testing, without saying whether they would pay the evaluators directly. The other government-testing proposals mostly leave funding unaddressed.",
 ];
 
 export const verificationGaps: { title: string; body: string }[] = [

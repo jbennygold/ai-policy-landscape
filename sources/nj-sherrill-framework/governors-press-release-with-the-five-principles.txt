@@ -1,0 +1,63 @@
+Proposal: nj-sherrill-framework
+Document: Governor's press release with the five principles
+Kind: official
+Source: https://www.nj.gov/governor/news/2026/20261217a.shtml
+Retrieved: 2026-12-30
+
+---
+
+TRENTON – Governor Mikie Sherrill today unveiled a comprehensive AI safety framework to protect New Jerseyans from the growing dangers posed by the unregulated development of frontier AI models. The Governor, joined by Senate President Scutari and Assembly Speaker Coughlin, also announced a joint effort to translate those principles into comprehensive policy action.
+
+The framework outlines five principles that contain and address the serious risks posed by powerful frontier AI models:
+
+- The state must know about imminent risks and have “kill procedures” to stop them,
+
+- Big tech must pay when they cause harm,
+
+- Humans must stay in control of advanced AI models,
+
+- Frontier companies must be subjected to independent and rigorous safety testing, and
+
+- The state must bolster its cybersecurity defenses to meet evolving AI threats.
+
+More context on the principles can be found below. In the coming months, the Sherrill Administration will work with the Legislature, as well as take executive action, to advance these principles into law.
+
+“We’re seeing too many attacks from unregulated AI, risking New Jerseyans' safety. The Trump Administration has failed to act, and our state is not going to wait. New Jersey can and must lead on AI safety, while simultaneously harnessing this technology’s potential,” said Governor Mikie Sherrill. “This framework lays out a comprehensive plan to take urgent, decisive action and provides a model to help states lead the way in protecting their residents. I look forward to working closely with Senate President Scutari and Speaker Coughlin to build on this plan with policy action. We will make sure innovation improves people’s lives instead of putting them at risk and hold Big Tech accountable for the harms its technology can cause.”
+
+“It is important that we treat AI as the tool it is - retaining control of it and understanding the harm it is capable of causing. We cannot concede the well-being of our society and the environment to the promised good intentions of a handful of tech companies,” said Senate President Scutari. “I am eager to work with Governor Sherrill on establishing guardrails and obligations for these companies. There must be clear and effective controls of artificial intelligence systems- including kill procedures. We as a state must be soundly prepared to address breaches by rogue AI models. Frontier companies must be subject to rigorous guidance and testing and be financially responsible for outcomes that are harmful to people, the environment, or to commerce. These are urgent and critical actions that need to be taken now.”
+
+“For several months, Assembly Democrats, led by the Science, Innovation & Technology Committee, have been closely examining the impact artificial intelligence is having on our residents, businesses and communities. With the tremendous opportunities AI presents comes a responsibility to understand its risks, hold technology companies accountable and ensure that people remain at the center of decision-making,” said Speaker Coughlin. “I am heartened by the Governor’s announcement and share the belief that New Jersey can lead in both AI innovation and safety. I look forward to working jointly on a framework that protects our residents, strengthens our infrastructure and security, and embraces the promise of this technology while proactively addressing the risks it presents.”
+
+New Jersey is making the strongest and most direct call in the nation for frontier AI company liability. The framework is designed to build on existing law and ensures that companies have consistent rules of the road.
+
+The announcement comes amid a series of incidents that underscore the increasing threats posed by the development and release of frontier AI models without necessary safeguards. Bad actors have used AI to target critical infrastructure. Autonomous AI agents have bypassed safeguards during testing and compromised other companies’ systems. More recently, a wave of AI-enabled cyberattacks targeting government websites affected more than one-third of states and the federal government, including some of New Jersey’s systems.
+
+As the risks of misuse and loss of control for frontier AI models increase, this framework also lays out a plan to prevent catastrophes. The state is calling on frontier AI companies to develop technical and administrative procedures to immediately contain serious risks, while creating authorities for government to order the shutdown of rogue AI systems during emergencies.
+
+The Five Principles of New Jersey’s AI Safety Framework:
+
+- Our state must know about imminent risks and have emergency "kill procedures” to stop catastrophes. As AI tools grow in capability, so do the risks. The state must be able to prevent these catastrophes, from attacks on the power grid and the development of bioweapons to the loss of human control over advanced AI systems. Emergency preparedness means requiring immediate notice of catastrophic risk, protections for whistleblowers, and, most critically, “kill procedures” that can be triggered at a moment’s notice.
+
+- Big Tech must pay when they cause harm. Frontier AI tools give bad actors capabilities that they never would have had access to prior to the advent of AI, and autonomous AI agents themselves have the potential to unleash catastrophes. As a result, frontier AI companies must be liable when their models cause or are used in an event that leads to casualties or extreme property damage.
+
+- Humans must be in control. Big Tech is increasingly warning that AI itself will be able to build the next AI model without human engagement or oversight in a process called Recursive Self-Improvement (RSI). We fundamentally believe that humans need to have their hands on the steering wheel. Government needs visibility into frontier AI companies’ work on RSI as well as the authority to slow down development and stop dangerous deployments.
+
+- Frontier companies must be subjected to rigorous, independent, and ongoing safety testing that they fund. Companies cannot be trusted to self-police or grade their own evaluations. Funded by fees on frontier developers, government regulators and third-party evaluators must establish and enforce safety standards, test frontier AI models before they are deployed, and continuously evaluate the models thereafter. Regulators and AI safety evaluators must be independent with full, continuous, and employee-level access to frontier models. State collaboration is critical to have consistent standards, accredit independent evaluators, and identify risks that cross borders.
+
+- New Jersey must bolster cybersecurity and critical infrastructure to meet evolving threats. AI is increasing the power and frequency of attacks on critical infrastructure, including water treatment facilities, energy generators, banks, and benefit portals. Recent AI-driven research breakthroughs are threatening encryption systems. With the help of the federal government, states must invest to protect public systems, guard sensitive data, and transition to more secure systems that can withstand AI-enabled threats.
+
+What They’re Saying
+
+“I have been worried about AI for many years. But in the span of a few months, I have watched AI systems evade human control and then turn around and solve million-dollar math problems. I am now convinced me that we’re not only on the wrong path but flooring the gas pedal towards a cliff. I am encouraged that Governor Sherrill is listening to the scientists, and I hope she succeeds in giving the public the "kill switches" and legal accountability we need to get this situation back under control,” said Dr. Max Tegmark, Professor of Physics at Massachusetts Institute of Technology.
+
+"NJ's leadership comes at a critical time. With the speed of AI development only increasing and a federal government lagging behind, states need to take the reins in keeping citizens safe. Governor Sherrill's principles, if put into law, would benefit New Jerseyans and all Americans. I'm encouraged to see the Governor and Legislature working together to move quickly and decisively to reduce the massive risks we face,” said Anna Myers, Cofounder and Executive Director, Who Decides.
+
+“Secure AI Project endorses these AI safety principles, which are needed now to address the most severe risks from rapid frontier AI development. We hope to see New Jersey and many states work together to implement these concepts urgently. We thank Governor Mikie Sherrill, Senate President Nicholas Scutari, and Assembly Speaker Craig Coughlin for their shared leadership on this issue.” said Dr. Trevor Odelberg, Policy Director, Secure AI Project.
+
+“We thank Governor Mikie Sherrill, Senate President Nicholas Scutari, and Assembly Speaker Craig Coughlin for standing behind such a strong set of AI safety principles. As AI capabilities increase exponentially, these protections are needed to protect the public and build a future that keeps humans in control. We hope to see New Jersey and other states implement these concepts as soon as possible,” said Ben Snyder, Director of State Policy, Encode AI.
+
+Press List
+
+Subscribe to the Governor's Press List to receive important updates directly from the New Jersey Governor's Office.
+
+Subscribe to the Press List
