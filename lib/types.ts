@@ -48,7 +48,8 @@ export type ProposalSlug =
   | "intl-ai-safety-act"
   | "hawley-murphy"
   | "trahan-claim"
-  | "jayapal-charter";
+  | "jayapal-charter"
+  | "cn-ai-law";
 
 export interface Proposal {
   slug: ProposalSlug;
@@ -63,6 +64,11 @@ export interface Proposal {
    */
   introduced: string;
   instrument: Instrument;
+  /**
+   * Set only for entries from outside the United States, which the site
+   * includes for comparison. Absent means a U.S. proposal.
+   */
+  country?: string;
   /** Card label, when the instrument's usual label would misdescribe the entry. */
   formLabel?: string;
   /**
@@ -155,7 +161,7 @@ export type OversightLevel =
   | "verification"
   | "intervention";
 
-/** Stance on federal preemption of state AI law. State measures are not-applicable unless they take a position. */
+/** Stance on federal preemption of state AI law. State and non-U.S. measures are not-applicable unless they take a position. */
 export type PreemptionStance = "seeks" | "opposes" | "silent" | "not-applicable";
 
 /**

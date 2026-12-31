@@ -57,6 +57,8 @@ const topics = [
 
 const moreLink = "text-sm font-medium text-[#1a56db] hover:underline";
 
+const usCount = proposals.filter((p) => !p.country).length;
+
 export default function Home() {
   return (
     <main className="pb-16">
@@ -66,12 +68,13 @@ export default function Home() {
           className="max-w-3xl text-4xl font-bold tracking-tight text-stone-900 sm:text-5xl"
           style={{ fontFamily: "var(--font-serif)" }}
         >
-          Compare {`${proposals.length} U.S. AI policy proposals`}
+          Compare {`${usCount} U.S. AI policy proposals`}{usCount < proposals.length && " and China’s draft AI Law"}
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
           Proposals for governing AI since {monthYear(firstDate)}, from the White House, Congress, the states, AI
           companies, and advocacy groups, compared on who would regulate, what
-          they would cover, and who would bear the cost.
+          they would cover, and who would bear the cost. China&apos;s draft
+          national AI law is included for comparison.
         </p>
         <p className="mt-3 max-w-3xl leading-relaxed text-stone-600">
           Democrats won control of both chambers of Congress in November 2026,

@@ -170,6 +170,24 @@
   "sha": "dfd467d8990c414b",
   "retrieved": "2026-12-23"
  },
+ "cn-ai-law https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202612/t20261228_543518.html": {
+  "result": "link only"
+ },
+ "cn-ai-law https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/": {
+  "result": "link only"
+ },
+ "cn-ai-law https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf": {
+  "result": "saved locally",
+  "file": "local/cn-ai-law/draft-text-as-released-for-comment-chinese-npc-observers-copy-of-the-n.txt",
+  "sha": "b7201f0d64cdc338",
+  "retrieved": "2026-12-31"
+ },
+ "cn-ai-law https://zh.wikisource.org/wiki/\u4e2d\u534e\u4eba\u6c11\u5171\u548c\u56fd\u4eba\u5de5\u667a\u80fd\u6cd5\uff08\u8349\u6848\uff09": {
+  "result": "saved",
+  "file": "cn-ai-law/draft-text-on-wikisource-chinese.txt",
+  "sha": "1b58de2707fd8447",
+  "retrieved": "2026-12-31"
+ },
  "frontier-act https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight": {
   "result": "saved",
   "file": "frontier-act/obernolte-trahan-press-release-july-2026.txt",

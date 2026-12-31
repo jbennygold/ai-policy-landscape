@@ -183,6 +183,17 @@ export const openWeightRows: OpenWeightRow[] = [
       "Nothing specific; a lab that publishes weights still files monthly compute reports and stays under the R&D compute cap",
     afterRelease: "Not addressed",
   },
+  {
+    slug: "cn-ai-law",
+    status: "Chinese draft law, first reading Dec 28, 2026",
+    stance: "same-rules",
+    modifiers:
+      "A developer is anyone whose design, training, evaluation, or tuning substantially shapes a system's functions or performance, so fine-tuners can become developers",
+    release:
+      "No rule on publishing weights; the general duties, including the extreme-risk measures, apply to open and closed developers alike",
+    afterRelease:
+      "Developers that release a model free under an open license and disclose its functions and safety risks are not liable in tort for others' use, except for intent or gross negligence",
+  },
   // Shielded
   {
     slug: "banks-kim-visibility",

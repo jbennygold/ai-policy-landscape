@@ -278,3 +278,10 @@ machine only, because the documents are copyrighted.
 
 - text: [National AI Charter Act framework (PDF)](https://jayapal.house.gov/wp-content/uploads/2026/10/FINAL-National-AI-Charter-Act-Framework.pdf): `jayapal-charter/national-ai-charter-act-framework.txt` (saved 2026-12-23)
 - official: [Jayapal press release](https://jayapal.house.gov/2026/10/01/jayapal-introduces-legislative-framework-establishing-national-charter-system-to-rein-in-ai/): `jayapal-charter/jayapal-press-release.txt` (saved 2026-12-23)
+
+## cn-ai-law: China — Artificial Intelligence Law of the People's Republic of China (Draft)
+
+- text: [Draft text as released for comment (Chinese, PDF; NPC Observer's copy of the NPC file)](https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf): `local/cn-ai-law/draft-text-as-released-for-comment-chinese-npc-observers-copy-of-the-n.txt` (saved locally 2026-12-31)
+- text: [Draft text on Wikisource (Chinese)](https://zh.wikisource.org/wiki/中华人民共和国人工智能法（草案）): `cn-ai-law/draft-text-on-wikisource-chinese.txt` (saved 2026-12-31)
+- reporting: [NPC Observer: China solicits public comment on draft AI Law, with the State Council's explanation (Dec 31, 2026)](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/): link only
+- reporting: [Xinhua report on the first reading, reprinted by the Ministry of Justice (Chinese, Dec 28, 2026)](https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202612/t20261228_543518.html): link only

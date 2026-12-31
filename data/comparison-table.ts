@@ -54,6 +54,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "Computer-crime liability for AI agents",
       "trahan-claim": "Developer liability for misaligned agents",
       "jayapal-charter": "Federal charter as a condition of operating",
+      "cn-ai-law": "Comprehensive national law: promotion plus tiered safety duties",
     },
   },
   {
@@ -109,6 +110,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "No (federal and state prosecutors and AGs)",
       "trahan-claim": "No (courts)",
       "jayapal-charter": "Yes (National AI Charter Authority, fee-funded prudential regulator)",
+      "cn-ai-law": "No (a national AI coordination mechanism; the CAC and NDRC designate critical AI; existing regulators supervise)",
     },
   },
   {
@@ -164,6 +166,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "Yes (reasonable safeguards against agent hacking)",
       "trahan-claim": "None directly (liability for foreseeable harm)",
       "jayapal-charter": "Extensive (charter terms on structure, governance, conduct, and safety)",
+      "cn-ai-law": "Yes (security measures, logs, content labeling, minors' protections, and self-assessment before release for all providers; security officers, human oversight, and pre-launch testing reported to the CAC for critical AI)",
     },
   },
   {
@@ -219,6 +222,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "CFAA civil and criminal penalties; AG injunctions",
       "trahan-claim": "Private suits in state or federal court",
       "jayapal-charter": "Charter suspension and revocation, strict liability, executive criminal liability, private right of action, state AGs",
+      "cn-ai-law": "Orders to correct and warnings; fines up to ¥10M for companies and ¥1M for responsible managers; suspension, closure, destruction of the AI, or license revocation; police fines and detention for attacks on AI systems",
     },
   },
   {
@@ -274,6 +278,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "Not addressed (text unpublished; state AGs enforce)",
       "trahan-claim": "Opposes (federal floor, preempts no state law)",
       "jayapal-charter": "Opposes (concurrent state enforcement, stricter state law preserved)",
+      "cn-ai-law": "N/A (national law in a unitary state)",
     },
   },
   {
@@ -329,6 +334,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "None",
       "trahan-claim": "None",
       "jayapal-charter": "Union recognition, labor board seat, bans on forced self-replacement and AI wage cuts",
+      "cn-ai-law": "Equal employment and pay protections; providers and users must not harm workers' rights through algorithms; employment-impact monitoring",
     },
   },
   {
@@ -384,6 +390,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "Not addressed",
       "trahan-claim": "Not specific (any third-party injury)",
       "jayapal-charter": "Yes (ban on systems that exploit minors)",
+      "cn-ai-law": "Yes (minors' modes or other protections; no inducing addiction)",
     },
   },
   {
@@ -439,6 +446,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "Not addressed",
       "trahan-claim": "Not addressed",
       "jayapal-charter": "Yes (ban on unauthorized use of copyrighted works; Monopoly Data Tax)",
+      "cn-ai-law": "Partial (lawfully obtained data may be used for training, but copyright law applies to works; outputs belong to the user unless law or contract says otherwise)",
     },
   },
   {
@@ -494,6 +502,7 @@ export const comparisonRows: ComparisonRow[] = [
       "hawley-murphy": "No (liability after damage)",
       "trahan-claim": "No (liability after harm)",
       "jayapal-charter": "Yes (federal approval after testing in isolated government facilities)",
+      "cn-ai-law": "Self-testing (every provider self-assesses before release or a major update; critical AI is tested and reported to the CAC before launch; no outside approval)",
     },
   },
 ];

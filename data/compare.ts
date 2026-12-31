@@ -612,4 +612,14 @@ export const compareCells: Record<ProposalSlug, Record<CompareKey, CompareCell>>
     preemption: n("Opposes preemption"),
     workers: y("Union recognition, a labor board seat, AI Bonds paid to all Americans"),
   },
+  "cn-ai-law": {
+    limitsRsi: n(),
+    tracksRsi: n("Developers must guard against loss-of-control risks such as autonomous escape, but nothing addresses AI doing AI research"),
+    predeploy: p("Providers assess themselves before release; critical-AI providers test before launch and report to the CAC; no outside test"),
+    killSwitch: y("Under a State Council-approved emergency plan, authorities may halt a system, suspend functions, or restrict access in a major incident"),
+    verification: p("Regulators may question, inspect on site, and run technical tests; no routine outside audit"),
+    childSafety: y("Minors' modes or other protections, and no inducing addiction"),
+    preemption: n("Not applicable: a national law in a unitary state"),
+    workers: p("Equal employment and pay protections, a duty not to harm workers through algorithms, and employment monitoring"),
+  },
 };

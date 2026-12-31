@@ -37,7 +37,7 @@ AGENT = "ai-policy-landscape-source-archiver (+https://github.com/jbennygold/ai-
 SITES_AT_ONCE = 12
 LINK_ONLY = {"www.thenation.com"}
 # Published by government or public domain despite the host name.
-PUBLIC_HOSTS = {"legislation.nysenate.gov", "en.wikisource.org"}
+PUBLIC_HOSTS = {"legislation.nysenate.gov", "en.wikisource.org", "zh.wikisource.org"}
 RESTRICTED = re.compile(
     r"not\s+for\s+(?:public\s+)?(?:distribution|circulation|release)|do\s+not\s+(?:distribute|circulate|share)"
     r"|embargoed|confidential\s+(?:draft|discussion|and\s+privileged)|privileged\s+and\s+confidential"

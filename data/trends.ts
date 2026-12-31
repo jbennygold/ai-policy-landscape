@@ -73,7 +73,7 @@ export const preemptionMeta: Record<
   seeks: { label: "Seeks preemption", color: "#dc2626", order: 0 },
   silent: { label: "Silent", color: "#a8a29e", order: 1 },
   opposes: { label: "Opposes preemption", color: "#2563eb", order: 2 },
-  "not-applicable": { label: "State measure", color: "#78716c", order: 3 },
+  "not-applicable": { label: "State or non-U.S. measure", color: "#78716c", order: 3 },
 };
 
 /**
